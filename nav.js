@@ -23,7 +23,7 @@
           </a>
           <button class="burger" type="button" aria-expanded="false">Menu</button>
           <div class="links"></div>
-          <a class="cta" href="people.html#contactus">Contact Us <b>→</b></a>
+          <a class="cta" href="contact.html#contactus">Contact Us <b>→</b></a>
           <div class="drop" hidden></div>
           <div class="dim"></div>
         </div>
@@ -184,7 +184,7 @@
   /* Mobile drawer extras: "Contact Us" link and a close button */
   const mobileContact = document.createElement("a");
   mobileContact.className = "mcta";
-  mobileContact.href = "people.html#contactus";
+  mobileContact.href = "contact.html#contactus";
   mobileContact.innerHTML = 'Contact Us <span aria-hidden="true">→</span>';
   mobileContact.onclick = shut;
   links.append(mobileContact);

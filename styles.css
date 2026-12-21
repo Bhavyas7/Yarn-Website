@@ -16,8 +16,8 @@
   12. Capacity and R&D
   13. Certifications
   14. CSR
-  15. People
-  16. Other pages (people, blogs, legal)
+  15. Contact
+  16. Other pages (blogs, legal)
 
   Page-specific files (loaded after this one): capacity.css, catalog.css,
   certifications.css, csr.css, machinery.css, presence-map.css, product.css
@@ -1408,29 +1408,8 @@ html body .top .group a:hover i {
   font-size: 1.1rem;
 }
 
-/* .img */
-.img {
-  position: relative;
-  overflow: hidden;
-  display: grid;
-  place-items: center;
-  text-align: center;
-  padding: 12px;
-  aspect-ratio: 4/3;
-  border-radius: 10px;
-  color: #666;
-  font-size: 0.9rem;
-  transition: box-shadow 0.4s;
-}
-.img:hover {
-  box-shadow: 0 22px 46px -22px var(--r);
-}
-.img {
-  background: #f4f1f0;
-}
-
-/* .p-people .pg  (people, blogs and legal pages) */
-.p-people .pg {
+/* .p-plain .pg  (blogs and legal pages) */
+.p-plain .pg {
   background: none;
 }
 
@@ -2057,7 +2036,7 @@ html body .top .group a:hover i {
 #co-hero .col small {
   margin: 10px 0 0;
 }
-main > section:not(.spot):not(#ab-hero):not(#co-hero),
+main > section:not(.spot):not(#ab-hero):not(#ct-hero):not(#co-hero),
 body > section:not(.spot) {
   border-bottom: 1px solid var(--k);
 }
@@ -4305,8 +4284,9 @@ body > section:not(.spot) {
   }
 }
 
-/* #ab-hero  -  About Us */
-#ab-hero {
+/* #ab-hero, #ct-hero  -  landscape page heroes (About Us, Contact Us) */
+#ab-hero,
+#ct-hero {
   position: relative;
   padding: 0;
   height: min(78vh, 720px);
@@ -4317,14 +4297,16 @@ body > section:not(.spot) {
   align-items: flex-end;
   justify-content: center;
 }
-#ab-hero img {
+#ab-hero img,
+#ct-hero img {
   position: absolute;
   inset: 0;
   width: 100%;
   height: 100%;
   object-fit: cover;
 }
-#ab-hero:after {
+#ab-hero:after,
+#ct-hero:after {
   content: "";
   position: absolute;
   inset: 0;
@@ -4336,7 +4318,8 @@ body > section:not(.spot) {
     rgba(0, 0, 0, 0.55)
   );
 }
-#ab-hero h1 {
+#ab-hero h1,
+#ct-hero h1 {
   position: relative;
   z-index: 1;
   color: #fff;
@@ -5770,7 +5753,7 @@ html body .top .drop:not([hidden]) {
 }
 
 /* ======================================================================
-   15. PEOPLE
+   15. CONTACT
    ====================================================================== */
 
 /* .split */
@@ -5797,216 +5780,202 @@ html body .top .drop:not([hidden]) {
   }
 }
 
-/* .more */
-.more {
-  border: 1px solid var(--l);
-  background: #fff;
-  border-radius: 30px;
-  padding: 9px 18px;
-  font: inherit;
-  cursor: pointer;
-  display: inline-block;
-  margin-top: 14px;
-  border-color: var(--r);
-  color: var(--r);
+/* .p-contact  -  section spacing, matches the About page */
+.p-contact section:not(#ct-hero) {
+  padding: clamp(48px, 7vw, 96px) clamp(20px, 4.6vw, 63px);
 }
-
-/* .faces */
-.faces {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-  gap: 36px;
-  margin-top: 56px;
+.p-contact section > h2 {
+  max-width: 1240px;
+  margin: 0 auto 48px;
   text-align: center;
-}
-.faces .img {
-  aspect-ratio: 1;
-  border-radius: 50%;
-  margin-bottom: 14px;
+  font-size: clamp(1.7rem, 3.2vw, 2.6rem);
+  letter-spacing: 0.06em;
 }
 
-/* #contactus  -  Get In Touch */
-#contactus {
-  background: #131a22;
-  border-top: 1px solid rgba(255, 255, 255, 0.16);
-  padding: clamp(28px, 4.5vw, 64px);
+/* #ct-people  -  one photo and one centred fact card per contact person */
+#ct-people {
+  border-bottom: 0;
 }
-.gt {
+.ct-people {
   display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: clamp(28px, 5vw, 72px);
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(24px, 3vw, 48px);
   max-width: 1240px;
   margin: 0 auto;
-  align-items: stretch;
 }
-.gt-t {
-  color: #fff;
+.ct-person {
+  min-width: 0;
+  padding-bottom: clamp(16px, 2vw, 28px);
+}
+.ct-person .fimg {
+  aspect-ratio: 4/5;
+}
+.ct-person .fcard {
+  width: calc(100% - clamp(32px, 4vw, 56px));
+  margin: calc(-1 * clamp(56px, 7vw, 88px)) auto 0;
+}
+.ct-person .ft,
+.ct-facs .ft,
+.ct-form .ft {
+  cursor: default;
+}
+
+/* .ct-rule  -  divider between the people and the facility / form block */
+.ct-rule {
+  border: 0;
+  border-top: 1px solid var(--k);
+  margin: 0;
+}
+
+/* #contactus  -  facility boxes on the left, message form on the right */
+.ct-wrap {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: clamp(28px, 5vw, 72px);
+  align-items: stretch;
+  max-width: 1240px;
+  margin: 0 auto;
+}
+.ct-facs {
+  display: grid;
+  gap: clamp(20px, 2.4vw, 32px);
+}
+.ct-facs .fcard,
+.ct-form {
+  margin: 0;
+  width: auto;
+}
+.ct-form {
   display: flex;
   flex-direction: column;
-  justify-content: center;
 }
-.gt-t h2 {
-  font:
-    700 clamp(1.8rem, 3.2vw, 2.6rem) "Manrope",
-    "Fira Sans",
-    sans-serif;
-  letter-spacing: 0.01em;
-  color: #fff;
-  text-align: left;
-  margin: 0 0 14px;
-  max-width: none;
+.ct-facs h3 {
+  font-size: 1.35rem;
+  font-weight: 500;
+  margin-bottom: 4px;
 }
-.gt-t > p {
-  color: #d6dbe0;
-  max-width: 46ch;
-  margin-bottom: 28px;
+.ct-sub {
+  margin-bottom: 14px;
+  color: #666;
+  font-size: 0.9rem;
 }
-.gt-t dl {
+
+/* .ct-form  -  our own look for the Google Form fields */
+.ct-lead {
+  margin-bottom: 20px;
+}
+.ct-row {
   display: grid;
-  gap: 18px;
-  margin-bottom: 30px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0 16px;
 }
-.gt-t dt {
-  font-size: 0.75rem;
-  letter-spacing: 0.14em;
+.ct-field {
+  display: block;
+  margin-bottom: 18px;
+}
+.ct-grow {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+.ct-grow textarea {
+  flex: 1;
+}
+.ct-field span {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 0.68rem;
+  letter-spacing: 0.16em;
   text-transform: uppercase;
-  color: #9aa5af;
-  margin-bottom: 3px;
-}
-.gt-t dd {
-  color: #fff;
-  font-size: 1.02rem;
-  line-height: 1.6;
-}
-.gt-t dd a {
-  color: #fff;
-  text-decoration: none;
-  transition: color 0.25s;
-}
-.gt-t dd a:hover {
   color: var(--r);
 }
-.gt-b {
-  display: flex;
-  gap: 12px;
-  flex-wrap: wrap;
+.ct-field input,
+.ct-field select,
+.ct-field textarea {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid #cfcfcf;
+  border-radius: 0;
+  background: #fff;
+  color: var(--k);
+  font:
+    400 0.98rem "Manrope",
+    "Fira Sans",
+    sans-serif;
+  transition:
+    border-color 0.25s,
+    box-shadow 0.25s;
 }
-.gt-b a {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  padding: 12px 26px;
-  border-radius: 50px;
-  border: 1px solid #fff;
-  color: #fff;
-  text-decoration: none;
+.ct-field select {
+  appearance: none;
+  padding-right: 38px;
+  background:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.500l5 5 5-5' fill='none' stroke='%230b0b0b' stroke-width='1.500'/%3E%3C/svg%3E")
+      no-repeat right 14px center / 12px,
+    #fff;
+  cursor: pointer;
+}
+.ct-field textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+.ct-field input:focus,
+.ct-field select:focus,
+.ct-field textarea:focus {
+  outline: none;
+  border-color: var(--r);
+  box-shadow: 0 0 0 3px rgba(229, 9, 20, 0.14);
+}
+.ct-send {
+  align-self: flex-start;
+  padding: 13px 28px;
+  border: 1px solid var(--k);
+  background: #fff;
+  color: var(--k);
+  cursor: pointer;
+  font:
+    500 0.82rem "Manrope",
+    "Fira Sans",
+    sans-serif;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
   transition:
     background 0.25s,
-    color 0.25s,
-    border-color 0.25s;
+    border-color 0.25s,
+    color 0.25s;
 }
-.gt-b a:first-child {
-  background: #fff;
-  color: #000;
-}
-.gt-b a:hover {
+.ct-send:hover,
+.ct-send:focus-visible {
   background: var(--r);
   border-color: var(--r);
   color: #fff;
 }
-.gt-f {
-  background: #fff;
-  color: var(--k);
-  padding: clamp(26px, 4vw, 56px);
-}
-.gt-f h3 {
-  font:
-    700 clamp(1.6rem, 2.6vw, 2.2rem) "Manrope",
-    "Fira Sans",
-    sans-serif;
-  margin-bottom: 10px;
-}
-.gt-f > p {
-  margin-bottom: 22px;
-  line-height: 1.7;
-}
-.gt-f label {
-  display: block;
-}
-.gt-f input,
-.gt-f textarea {
-  display: block;
-  width: 100%;
-  border: 0;
-  border-bottom: 1px solid #5c6670;
-  border-radius: 0;
-  padding: 16px 0 12px;
-  font: inherit;
-  font-size: 0.98rem;
-  background: none;
-  color: var(--k);
-  outline: 0;
-  transition: border-color 0.25s;
-}
-.gt-f textarea {
-  min-height: 130px;
-  resize: vertical;
-}
-.gt-f input:focus,
-.gt-f textarea:focus {
-  border-bottom-color: var(--r);
-}
-.gt-f ::placeholder {
-  color: #8a8f94;
-}
-.gt-f button {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  width: 100%;
-  margin-top: 6px;
-  padding: 18px 0 0;
-  border: 0;
-  background: none;
-  font:
-    500 0.9rem "Manrope",
-    "Fira Sans",
-    sans-serif;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
-  color: var(--k);
-  cursor: pointer;
-  transition: color 0.25s;
-}
-.gt-f button:hover {
-  color: var(--r);
-}
-.gt-f button span {
-  font-size: 1.3rem;
-  transition: transform 0.3s;
-}
-.gt-f button:hover span {
-  transform: translate(3px, 3px);
-}
-.gt-ok {
+.ct-ok {
   display: none;
   margin-top: 14px;
   color: #1a7f3c;
 }
-.gt-f.sent .gt-ok {
+.ct-form.sent .ct-ok {
   display: block;
 }
-@media (max-width: 760px) {
-  .gt {
-    grid-template-columns: 1fr;
+
+@media (max-width: 900px) {
+  .ct-people {
+    grid-template-columns: minmax(0, 1fr);
+    max-width: 440px;
   }
-  .gt-t h2 {
-    font-size: 1.8rem;
+  .ct-wrap {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+@media (max-width: 560px) {
+  .ct-row {
+    grid-template-columns: minmax(0, 1fr);
   }
 }
 
 /* ======================================================================
-   16. OTHER PAGES (PEOPLE, BLOGS, LEGAL)
+   16. OTHER PAGES (BLOGS, LEGAL)
    ====================================================================== */
 
 /* .jump */
