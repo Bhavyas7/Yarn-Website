@@ -1,0 +1,1877 @@
+<!doctype html>
+<!--
+  Yarn for clothing | Filora
+
+  Shared styles : styles.css
+  Page styles   : (none)
+  Scripts       : nav.js, home.js
+
+  Sections, top to bottom:
+    #yarns           Our facilities
+    #numbers         Company Metrics
+    #making          Who We Are
+    #journey         Over The Years
+    #mvv             Mission
+    #cats            What We Sell
+    #machines        How We Make It
+    #gallery         Our factory
+    #esg             ESG & CSR
+    #certs           Certifications
+    #voices          Client Testimonials
+    #customers       Who We've Worked With
+    #reach           Looking for a reliable yarn supplier?
+    #hq              hq
+-->
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>Yarn for clothing | Filora</title>
+    <link rel="icon" href="favicon.ico" sizes="any" />
+    <script>
+      /* Yarn intro: plays once per browser tab; the home page skips it on later visits */
+      (() => {
+        const root = document.documentElement;
+        const calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
+        try {
+          if (calm || sessionStorage.getItem("introSeen")) {
+            root.classList.add("no-preload");
+            return;
+          }
+          sessionStorage.setItem("introSeen", "1");
+        } catch (e) {}
+        root.classList.add("intro");
+      })();
+    </script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@200;300;400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Saira+Stencil+One&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="p-home">
+    <!-- ===== Logo intro: the TP mark is traced by a thread, then fills (CSS in styles.css, section 05) ===== -->
+    <div class="preload" aria-hidden="true">
+      <svg viewBox="0 0 473 528">
+        <defs>
+          <linearGradient
+            id="pl-g"
+            x1="0"
+            y1="0"
+            x2="0"
+            y2="528"
+            gradientUnits="userSpaceOnUse"
+          >
+            <stop offset="0" stop-color="#d9241d" />
+            <stop offset="0.5" stop-color="#4a312d" />
+            <stop offset="1" stop-color="#d8231b" />
+          </linearGradient>
+        </defs>
+        <path
+          class="pl-t"
+          pathLength="1"
+          d="M264 0 0 0 0 76 1 77 0 83 1 84 81 84 82 85 82 118 83 119 83 281 87 272 97 257 115 239 123 233 150 218 170 211 183 208 183 85 184 84 264 84Z"
+        />
+        <path
+          class="pl-p"
+          pathLength="1"
+          d="M407 25 378 12 348 5 331 4 330 3 314 3 313 2 289 3 289 81 300 82 313 85 336 96 353 113 363 134 365 144 365 154 366 155 365 168 363 176 355 193 344 206 329 217 318 222 304 226 188 232 166 237 156 241 138 251 117 270 107 283 94 309 89 326 87 336 87 344 86 345 86 526 186 526 186 343 190 333 198 324 213 315 229 311 321 311 322 310 344 309 367 304 387 297 405 288 417 280 435 264 447 249 461 222 466 207 470 187 471 173 472 172 472 145 471 144 468 117 461 92 457 82 446 62 436 49 425 38Z"
+        />
+      </svg>
+    </div>
+    <!-- ===== Hero: photo carousel (home.js, section 2) ===== -->
+    <header
+      class="hero start"
+      id="top"
+      aria-roledescription="carousel"
+      aria-label="Filora"
+    >
+      <div class="hero-slides">
+        <div class="hero-slide on" style="--g: #7a0c12">
+          <img
+            src="images/Home-Hero-1.jpg"
+            alt=""
+            onerror="
+              var e = ['jpeg', 'png', 'webp'],
+                k = +(this.dataset.n || 0);
+              if (k < e.length) {
+                this.dataset.n = k + 1;
+                this.src = 'images/Home-Hero-1.' + e[k];
+              } else this.style.display = 'none';
+            "
+          />
+        </div>
+        <div class="hero-slide" style="--g: #33363d">
+          <img
+            src="images/Home-Hero-2.jpg"
+            alt=""
+            loading="lazy"
+            onerror="
+              var e = ['jpeg', 'png', 'webp'],
+                k = +(this.dataset.n || 0);
+              if (k < e.length) {
+                this.dataset.n = k + 1;
+                this.src = 'images/Home-Hero-2.' + e[k];
+              } else this.style.display = 'none';
+            "
+          />
+        </div>
+        <div class="hero-slide" style="--g: #5a1418">
+          <img
+            src="images/Home-Hero-3.jpg"
+            alt=""
+            loading="lazy"
+            onerror="
+              var e = ['jpeg', 'png', 'webp'],
+                k = +(this.dataset.n || 0);
+              if (k < e.length) {
+                this.dataset.n = k + 1;
+                this.src = 'images/Home-Hero-3.' + e[k];
+              } else this.style.display = 'none';
+            "
+          />
+        </div>
+        <div class="hero-slide" style="--g: #33363d">
+          <img
+            src="images/Home-Hero-4.jpg"
+            alt=""
+            loading="lazy"
+            onerror="
+              var e = ['jpeg', 'png', 'webp'],
+                k = +(this.dataset.n || 0);
+              if (k < e.length) {
+                this.dataset.n = k + 1;
+                this.src = 'images/Home-Hero-4.' + e[k];
+              } else this.style.display = 'none';
+            "
+          />
+        </div>
+      </div>
+      <div class="hero-shade"></div>
+      <div class="hero-caps">
+        <h1 class="hero-cap on">Filora</h1>
+        <p class="hero-cap">Cotton, polyester and blended yarn</p>
+        <p class="hero-cap">Modern spinning and dyeing facilities</p>
+        <p class="hero-cap">Consistent quality, lot after lot</p>
+      </div>
+      <button
+        type="button"
+        class="hero-nav hero-prev"
+        aria-label="Previous slide"
+      >
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M15 4l-8 8 8 8" />
+        </svg>
+      </button>
+      <button type="button" class="hero-nav hero-next" aria-label="Next slide">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M9 4l8 8-8 8" />
+        </svg>
+      </button>
+    </header>
+    <!-- Our facilities  (#yarns) -->
+    <section id="yarns" class="spot" aria-labelledby="spot-h">
+      <h2 id="spot-h" class="sr">Our facilities</h2>
+      <div class="bgs">
+        <div class="bg on" style="--g: #7a0c12">
+          Photo: Company One facility (landscape)
+        </div>
+        <div class="bg" style="--g: #33363d">
+          Photo: Company Two facility (landscape)
+        </div>
+        <div class="bg" style="--g: #5a1418">
+          Photo: Company Three facility (landscape)
+        </div>
+      </div>
+      <div class="cols">
+        <div class="col on">
+          <small>Spinning</small>
+          <h3>Company One</h3>
+          <a class="view-link" href="company-one.html"
+            >View Facility <b aria-hidden="true">→</b></a
+          >
+        </div>
+        <div class="col">
+          <small>Dyeing</small>
+          <h3>Company Two</h3>
+          <a class="view-link" href="company-two.html"
+            >View Facility <b aria-hidden="true">→</b></a
+          >
+        </div>
+        <div class="col">
+          <small>Trading and exports</small>
+          <h3>Company Three</h3>
+          <a class="view-link" href="company-three.html"
+            >View Facility <b aria-hidden="true">→</b></a
+          >
+        </div>
+      </div>
+      <div class="dots">
+        <button type="button" aria-label="Show Company One" class="on"></button
+        ><button type="button" aria-label="Show Company Two"></button
+        ><button type="button" aria-label="Show Company Three"></button>
+      </div>
+    </section>
+    <!-- Company Metrics  (#numbers) -->
+    <section id="numbers">
+      <h2>Company Metrics</h2>
+      <ul class="nums">
+        <li>
+          <img src="icons/facilities.png" alt="" height="60" />
+          <div>
+            <b><span data-to="3">3</span></b>
+            <h3>Number Of Facilities</h3>
+          </div>
+        </li>
+        <li>
+          <img src="icons/years.png" alt="" height="60" />
+          <div>
+            <b><span data-to="25">25</span>+</b>
+            <h3>Years In Industry</h3>
+          </div>
+        </li>
+        <li>
+          <img src="icons/spindles.png" alt="" height="60" />
+          <div>
+            <b><span data-to="200">200</span>+</b>
+            <h3>Spindle Machines</h3>
+          </div>
+        </li>
+        <li>
+          <img src="icons/capacity.png" alt="" height="60" />
+          <div>
+            <b><span data-to="500">500</span>+</b>
+            <h3>Monthly Capacity (MT)</h3>
+          </div>
+        </li>
+        <li>
+          <img src="icons/workforce.png" alt="" height="60" />
+          <div>
+            <b><span data-to="600">600</span>+</b>
+            <h3>Workforce Deployed</h3>
+          </div>
+        </li>
+        <li>
+          <img src="icons/yarn.png" alt="" height="60" />
+          <div>
+            <b><span data-to="100000">1,00,000</span>+</b>
+            <h3>Total Yarn Manufactured</h3>
+          </div>
+        </li>
+      </ul>
+      <p class="note">Sample figures, to be replaced with verified data.</p>
+    </section>
+    <!-- Who We Are  (#making) -->
+    <section id="making">
+      <h2>Who We Are</h2>
+      <div class="mgrid">
+        <article class="mcard">
+          <div
+            class="mph shim carousel"
+            aria-label="Photos: what we manufacture"
+          >
+            <div class="slide">Photo 1: what we manufacture</div>
+            <div class="slide">Photo 2: what we manufacture</div>
+            <div class="slide">Photo 3: what we manufacture</div>
+            <button
+              type="button"
+              class="prev"
+              aria-label="Previous photo"
+            ></button
+            ><button
+              type="button"
+              class="next"
+              aria-label="Next photo"
+            ></button>
+            <div class="mstats">
+              <dl>
+                <div>
+                  <dt>Yarn types</dt>
+                  <dd>4</dd>
+                </div>
+                <div>
+                  <dt>Count range</dt>
+                  <dd>00s to 00s</dd>
+                </div>
+                <div>
+                  <dt>Shades</dt>
+                  <dd>000+</dd>
+                </div>
+              </dl>
+            </div>
+          </div>
+          <button
+            type="button"
+            class="mq"
+            id="mq0"
+            aria-expanded="false"
+            aria-controls="ma0"
+          >
+            <span>What We Manufacture</span><i aria-hidden="true"></i>
+          </button>
+          <div class="ma" id="ma0" role="region" aria-labelledby="mq0">
+            <div>
+              <p>
+                Spun, twisted and dyed yarns for knitting, weaving and garment
+                making, in cotton, polyester, viscose and blends.
+              </p>
+            </div>
+          </div>
+        </article>
+        <article class="mcard">
+          <div class="mph shim carousel" aria-label="Photos: how we do it">
+            <div class="slide">Photo 1: how we do it</div>
+            <div class="slide">Photo 2: how we do it</div>
+            <div class="slide">Photo 3: how we do it</div>
+            <button
+              type="button"
+              class="prev"
+              aria-label="Previous photo"
+            ></button
+            ><button
+              type="button"
+              class="next"
+              aria-label="Next photo"
+            ></button>
+            <div class="mstats">
+              <dl>
+                <div>
+                  <dt>Process stages</dt>
+                  <dd>4</dd>
+                </div>
+                <div>
+                  <dt>Monthly output</dt>
+                  <dd>000 t</dd>
+                </div>
+                <div>
+                  <dt>Lot checks</dt>
+                  <dd>00</dd>
+                </div>
+              </dl>
+            </div>
+          </div>
+          <button
+            type="button"
+            class="mq"
+            id="mq1"
+            aria-expanded="false"
+            aria-controls="ma1"
+          >
+            <span>How We Do It</span><i aria-hidden="true"></i>
+          </button>
+          <div class="ma" id="ma1" role="region" aria-labelledby="mq1">
+            <div>
+              <p>
+                Raw fibre is opened, spun and twisted, then dyed in packages and
+                wound onto cones. Every lot is checked and traced along the way.
+              </p>
+            </div>
+          </div>
+        </article>
+        <hr />
+        <article class="mcard">
+          <div
+            class="mph shim carousel"
+            aria-label="Photos: what sets us apart"
+          >
+            <div class="slide">Photo 1: what sets us apart</div>
+            <div class="slide">Photo 2: what sets us apart</div>
+            <div class="slide">Photo 3: what sets us apart</div>
+            <button
+              type="button"
+              class="prev"
+              aria-label="Previous photo"
+            ></button
+            ><button
+              type="button"
+              class="next"
+              aria-label="Next photo"
+            ></button>
+            <div class="mstats">
+              <dl>
+                <div>
+                  <dt>Companies</dt>
+                  <dd>3</dd>
+                </div>
+                <div>
+                  <dt>Facilities</dt>
+                  <dd>3</dd>
+                </div>
+                <div>
+                  <dt>Years of work</dt>
+                  <dd>00</dd>
+                </div>
+              </dl>
+            </div>
+          </div>
+          <button
+            type="button"
+            class="mq"
+            id="mq2"
+            aria-expanded="false"
+            aria-controls="ma2"
+          >
+            <span>What Sets Us Apart</span><i aria-hidden="true"></i>
+          </button>
+          <div class="ma" id="ma2" role="region" aria-labelledby="mq2">
+            <div>
+              <p>
+                Three companies under one roof keep spinning, dyeing and supply
+                closely linked, so shades stay consistent from sample to bulk.
+              </p>
+            </div>
+          </div>
+        </article>
+        <article class="mcard">
+          <div class="mph shim carousel" aria-label="Photos: how we grew">
+            <div class="slide">Photo 1: how we grew</div>
+            <div class="slide">Photo 2: how we grew</div>
+            <div class="slide">Photo 3: how we grew</div>
+            <button
+              type="button"
+              class="prev"
+              aria-label="Previous photo"
+            ></button
+            ><button
+              type="button"
+              class="next"
+              aria-label="Next photo"
+            ></button>
+            <div class="mstats">
+              <dl>
+                <div>
+                  <dt>Founded</dt>
+                  <dd>0000</dd>
+                </div>
+                <div>
+                  <dt>Facilities added</dt>
+                  <dd>0</dd>
+                </div>
+                <div>
+                  <dt>Markets reached</dt>
+                  <dd>00</dd>
+                </div>
+              </dl>
+            </div>
+          </div>
+          <button
+            type="button"
+            class="mq"
+            id="mq3"
+            aria-expanded="false"
+            aria-controls="ma3"
+          >
+            <span>How We Grew</span><i aria-hidden="true"></i>
+          </button>
+          <div class="ma" id="ma3" role="region" aria-labelledby="mq3">
+            <div>
+              <p>
+                From a single spinning unit to three companies serving buyers
+                across regions, one careful step at a time.
+              </p>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="mlink">
+        <a class="plink" href="about.html"
+          >About Us <span aria-hidden="true">→</span></a
+        >
+      </p>
+    </section>
+
+    <!-- Over The Years  (#journey) -->
+    <section id="journey">
+      <h2>Over The Years</h2>
+      <p class="lede">
+        From one small unit to a group of three companies, this is how we grew,
+        year by year. Every step added capacity, colour range or care for the
+        people who buy our yarn.
+      </p>
+      <div class="jwrap">
+        <button
+          type="button"
+          class="jbtn jprev"
+          aria-label="Previous year"
+        ></button>
+        <div class="jtrack">
+          <article class="jitem">
+            <b class="yr">2005</b>
+            <h3>Beginning</h3>
+            <p>Started production with one small spinning unit.</p>
+          </article>
+          <article class="jitem">
+            <b class="yr">2008</b>
+            <h3>First expansion</h3>
+            <p>Added machines and a second shift to meet demand.</p>
+          </article>
+          <article class="jitem">
+            <b class="yr">2010</b>
+            <h3>Dyeing in-house</h3>
+            <p>Began colouring yarn in our own dye house.</p>
+          </article>
+          <article class="jitem">
+            <b class="yr">2013</b>
+            <h3>New markets</h3>
+            <p>Opened supply to buyers beyond the home region.</p>
+          </article>
+          <article class="jitem">
+            <b class="yr">2015</b>
+            <h3>Capacity growth</h3>
+            <p>Doubled spinning capacity with newer machines.</p>
+          </article>
+          <article class="jitem">
+            <b class="yr">2018</b>
+            <h3>Quality systems</h3>
+            <p>Introduced lot testing and shade approval.</p>
+          </article>
+          <article class="jitem">
+            <b class="yr">2020</b>
+            <h3>Staying steady</h3>
+            <p>Kept the mills running and customers supplied.</p>
+          </article>
+          <article class="jitem">
+            <b class="yr">2023</b>
+            <h3>Sustainability</h3>
+            <p>Started recycling water and tracking energy use.</p>
+          </article>
+          <article class="jitem">
+            <b class="yr">2026</b>
+            <h3>Today</h3>
+            <p>Three companies working as one yarn group.</p>
+          </article>
+        </div>
+        <button
+          type="button"
+          class="jbtn jnext"
+          aria-label="Next year"
+        ></button>
+      </div>
+      <div class="jcta">
+        <a class="plink" href="about.html#team"
+          >People Who Made It Happen <span aria-hidden="true">→</span></a
+        >
+      </div>
+    </section>
+    <!-- Mission  (#mvv) -->
+    <section id="mvv">
+      <div
+        class="mvbg"
+        role="img"
+        aria-label="Photo: our facility landscape"
+      ></div>
+      <div class="mvbox">
+        <div class="mv-slides">
+          <div class="mv-s on">
+            <svg class="rib" viewBox="0 0 40 70" aria-hidden="true">
+              <path d="M0 0h17v70L8.500 58 0 70z" />
+              <path d="M23 16h17v54l-8.500-12L23 70z" />
+            </svg>
+            <h2>Mission</h2>
+            <p>
+              To become the number one yarn maker by market share in the
+              industry. We will get there by investing in better machines and
+              skilled people, and by keeping quality steady lot after lot.
+            </p>
+            <p>
+              We grow together with the garment makers we supply, treating every
+              order as a long-term partnership.
+            </p>
+          </div>
+          <div class="mv-s">
+            <svg class="rib" viewBox="0 0 40 70" aria-hidden="true">
+              <path d="M0 0h17v70L8.500 58 0 70z" />
+              <path d="M23 16h17v54l-8.500-12L23 70z" />
+            </svg>
+            <h2>Vision</h2>
+            <p>
+              To be the most trusted name in coloured yarn, known for consistent
+              shades, dependable delivery and fair dealing.
+            </p>
+            <p>
+              We want every buyer to feel that their yarn was made with care,
+              from the first fibre to the final cone.
+            </p>
+          </div>
+          <div class="mv-s">
+            <svg class="rib" viewBox="0 0 40 70" aria-hidden="true">
+              <path d="M0 0h17v70L8.500 58 0 70z" />
+              <path d="M23 16h17v54l-8.500-12L23 70z" />
+            </svg>
+            <h2>Values</h2>
+            <p>
+              Quality that stays steady, honest dealing and respect for every
+              customer, big or small.
+            </p>
+            <p>
+              Care for our people, responsibility towards the environment, and
+              the discipline to keep every promise we make.
+            </p>
+          </div>
+        </div>
+        <div class="mv-foot">
+          <a class="mv-link" href="about.html"
+            >More About Us <span aria-hidden="true">&rarr;</span></a
+          >
+          <div class="mv-dots">
+            <button type="button" class="on" aria-label="Show Mission"></button
+            ><button type="button" class="" aria-label="Show Vision"></button
+            ><button type="button" class="" aria-label="Show Values"></button>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- What We Sell  (#cats) -->
+    <section id="cats">
+      <svg width="0" height="0" style="position: absolute" aria-hidden="true">
+        <defs>
+          <symbol id="i-shirt" viewBox="0 0 24 24">
+            <path d="M8 3 3 6l2 4 2-1v12h10V9l2 1 2-4-5-3q-4 3-8 0z" />
+          </symbol>
+          <symbol id="i-tee" viewBox="0 0 24 24">
+            <path
+              d="M8 3 2 7l2.500 4L7 9.500V21h10V9.500l2.500 1.500L22 7l-6-4q-4 3-8 0z"
+            />
+          </symbol>
+          <symbol id="i-pants" viewBox="0 0 24 24">
+            <path d="M7 3h10l1 18h-5l-1-11-1 11H6z" />
+          </symbol>
+          <symbol id="i-jacket" viewBox="0 0 24 24">
+            <path d="M8 3 3 6v15h18V6l-5-3-4 3zM12 6v15M7 14h2M15 14h2" />
+          </symbol>
+          <symbol id="i-sweater" viewBox="0 0 24 24">
+            <path d="M8 3 3 8v12h5v-8h8v8h5V8l-5-5q-4 4-8 0z" />
+          </symbol>
+          <symbol id="i-sock" viewBox="0 0 24 24">
+            <path d="M9 3h6v9l6 4q1 4-3 5l-7-2q-2-1-2-4z" />
+          </symbol>
+        </defs>
+      </svg>
+      <h2>What We Sell</h2>
+      <div class="cgrid">
+        <figure class="cat">
+          <div class="cph shim" tabindex="0">
+            <div class="cdet">
+              <h4>Applications</h4>
+              <ul>
+                <li>
+                  <i
+                    ><svg viewBox="0 0 24 24" aria-hidden="true">
+                      <use href="#i-shirt" /></svg></i
+                  ><span>Shirts</span>
+                </li>
+                <li>
+                  <i
+                    ><svg viewBox="0 0 24 24" aria-hidden="true">
+                      <use href="#i-pants" /></svg></i
+                  ><span>Jeans</span>
+                </li>
+                <li>
+                  <i
+                    ><svg viewBox="0 0 24 24" aria-hidden="true">
+                      <use href="#i-jacket" /></svg></i
+                  ><span>Jackets</span>
+                </li>
+              </ul>
+            </div>
+            <a
+              class="cq"
+              href="mailto:hello@yourbrand.example?subject=Quote request"
+              >Get a Quote</a
+            >
+          </div>
+          <figcaption>
+            <button
+              type="button"
+              class="mq"
+              id="cq0"
+              aria-expanded="false"
+              aria-controls="ca0"
+            >
+              <span>Weaving Yarn</span><i aria-hidden="true"></i>
+            </button>
+            <div class="ma" id="ca0" role="region" aria-labelledby="cq0">
+              <div>
+                <p>
+                  Woven-grade yarns with the strength and evenness needed for
+                  shirting, denim and outerwear fabrics.
+                </p>
+                <dl class="cst">
+                  <div>
+                    <dt>Count range</dt>
+                    <dd>00s to 00s</dd>
+                  </div>
+                  <div>
+                    <dt>Shades</dt>
+                    <dd>000+</dd>
+                  </div>
+                  <div>
+                    <dt>Monthly output</dt>
+                    <dd>000 t</dd>
+                  </div>
+                </dl>
+              </div>
+            </div>
+          </figcaption>
+        </figure>
+        <figure class="cat">
+          <div class="cph shim" tabindex="0">
+            <div class="cdet">
+              <h4>Applications</h4>
+              <ul>
+                <li>
+                  <i
+                    ><svg viewBox="0 0 24 24" aria-hidden="true">
+                      <use href="#i-tee" /></svg></i
+                  ><span>Sportswear</span>
+                </li>
+                <li>
+                  <i
+                    ><svg viewBox="0 0 24 24" aria-hidden="true">
+                      <use href="#i-jacket" /></svg></i
+                  ><span>Jackets</span>
+                </li>
+                <li>
+                  <i
+                    ><svg viewBox="0 0 24 24" aria-hidden="true">
+                      <use href="#i-shirt" /></svg></i
+                  ><span>Uniforms</span>
+                </li>
+              </ul>
+            </div>
+            <a
+              class="cq"
+              href="mailto:hello@yourbrand.example?subject=Quote request"
+              >Get a Quote</a
+            >
+          </div>
+          <figcaption>
+            <button
+              type="button"
+              class="mq"
+              id="cq1"
+              aria-expanded="false"
+              aria-controls="ca1"
+            >
+              <span>Polyester Yarn</span><i aria-hidden="true"></i>
+            </button>
+            <div class="ma" id="ca1" role="region" aria-labelledby="cq1">
+              <div>
+                <p>
+                  Durable, colour-fast polyester yarns for sportswear, uniforms
+                  and outerwear, in steady lots.
+                </p>
+                <dl class="cst">
+                  <div>
+                    <dt>Count range</dt>
+                    <dd>00s to 00s</dd>
+                  </div>
+                  <div>
+                    <dt>Shades</dt>
+                    <dd>000+</dd>
+                  </div>
+                  <div>
+                    <dt>Monthly output</dt>
+                    <dd>000 t</dd>
+                  </div>
+                </dl>
+              </div>
+            </div>
+          </figcaption>
+        </figure>
+        <figure class="cat">
+          <div class="cph shim" tabindex="0">
+            <div class="cdet">
+              <h4>Applications</h4>
+              <ul>
+                <li>
+                  <i
+                    ><svg viewBox="0 0 24 24" aria-hidden="true">
+                      <use href="#i-tee" /></svg></i
+                  ><span>T-shirts</span>
+                </li>
+                <li>
+                  <i
+                    ><svg viewBox="0 0 24 24" aria-hidden="true">
+                      <use href="#i-sweater" /></svg></i
+                  ><span>Sweaters</span>
+                </li>
+                <li>
+                  <i
+                    ><svg viewBox="0 0 24 24" aria-hidden="true">
+                      <use href="#i-sock" /></svg></i
+                  ><span>Socks</span>
+                </li>
+              </ul>
+            </div>
+            <a
+              class="cq"
+              href="mailto:hello@yourbrand.example?subject=Quote request"
+              >Get a Quote</a
+            >
+          </div>
+          <figcaption>
+            <button
+              type="button"
+              class="mq"
+              id="cq2"
+              aria-expanded="false"
+              aria-controls="ca2"
+            >
+              <span>Knitting Yarn</span><i aria-hidden="true"></i>
+            </button>
+            <div class="ma" id="ca2" role="region" aria-labelledby="cq2">
+              <div>
+                <p>
+                  Soft, even yarns made for knitwear, T-shirts and socks, with
+                  consistent shades from lot to lot.
+                </p>
+                <dl class="cst">
+                  <div>
+                    <dt>Count range</dt>
+                    <dd>00s to 00s</dd>
+                  </div>
+                  <div>
+                    <dt>Shades</dt>
+                    <dd>000+</dd>
+                  </div>
+                  <div>
+                    <dt>Monthly output</dt>
+                    <dd>000 t</dd>
+                  </div>
+                </dl>
+              </div>
+            </div>
+          </figcaption>
+        </figure>
+      </div>
+      <p class="mlink">
+        <a class="plink" href="products.html"
+          >View Products <span aria-hidden="true">→</span></a
+        >
+      </p>
+    </section>
+    <!-- How We Make It  (#machines) -->
+    <section id="machines">
+      <h2>How We Make It</h2>
+      <p class="mintro">
+        Every kilogram of our yarn passes through specialised machines, each
+        chosen for one job. Twisting, binding and wrapping are done on modern
+        lines that run day and night, with tension and speed checked at every
+        stage. This is how we keep output high and quality the same from the
+        first cone to the last. Here are the three machines that matter most.
+      </p>
+      <div class="mks">
+        <a class="mk" href="machinery-quality.html"
+          ><img
+            src="images/Home-TFO-BG.jpg"
+            alt=""
+            loading="lazy"
+            onerror="
+              var e = ['jpeg', 'png', 'webp'],
+                k = +(this.dataset.n || 0);
+              if (k < e.length) {
+                this.dataset.n = k + 1;
+                this.src = 'images/Home-TFO-BG.' + e[k];
+              }
+            "
+          /><span class="mk-b"
+            ><span class="mk-h"
+              ><h3>How does TFO help make yarn output multiply rapidly?</h3>
+              <i class="mk-a" aria-hidden="true"
+                ><svg viewBox="0 0 24 24">
+                  <path d="M5 12h14M13 6l6 6-6 6" /></svg></i></span
+            ><span class="mk-d"></span>
+            <p>
+              The TFO machine twists two or more yarns together in a single
+              step. Each machine runs many spindles at once, so output per shift
+              rises sharply while twist stays even.
+            </p></span
+          ></a
+        ><a class="mk" href="machinery-quality.html"
+          ><img
+            src="images/Home-Intermingle-BG.jpg"
+            alt=""
+            loading="lazy"
+            onerror="
+              var e = ['jpeg', 'png', 'webp'],
+                k = +(this.dataset.n || 0);
+              if (k < e.length) {
+                this.dataset.n = k + 1;
+                this.src = 'images/Home-Intermingle-BG.' + e[k];
+              }
+            "
+          /><span class="mk-b"
+            ><span class="mk-h"
+              ><h3>Why the Intermingle Machine is the most efficient?</h3>
+              <i class="mk-a" aria-hidden="true"
+                ><svg viewBox="0 0 24 24">
+                  <path d="M5 12h14M13 6l6 6-6 6" /></svg></i></span
+            ><span class="mk-d"></span>
+            <p>
+              Air jets bind the filaments of a yarn together without extra
+              twisting. The result is a compact, strong yarn made at high speed
+              with very little waste.
+            </p></span
+          ></a
+        ><a class="mk" href="machinery-quality.html"
+          ><img
+            src="images/Home-SNZ-BG.jpg"
+            alt=""
+            loading="lazy"
+            onerror="
+              var e = ['jpeg', 'png', 'webp'],
+                k = +(this.dataset.n || 0);
+              if (k < e.length) {
+                this.dataset.n = k + 1;
+                this.src = 'images/Home-SNZ-BG.' + e[k];
+              }
+            "
+          /><span class="mk-b"
+            ><span class="mk-h"
+              ><h3>
+                How does the SNZ Machine wrap our core yarn the right way?
+              </h3>
+              <i class="mk-a" aria-hidden="true"
+                ><svg viewBox="0 0 24 24">
+                  <path d="M5 12h14M13 6l6 6-6 6" /></svg></i></span
+            ><span class="mk-d"></span>
+            <p>
+              The SNZ machine wraps a covering yarn around a core yarn with
+              steady tension, so every cone has the same stretch, strength and
+              look.
+            </p></span
+          ></a
+        >
+      </div>
+      <p class="mlink">
+        <a class="plink" href="machinery-quality.html"
+          >View Machinery <span aria-hidden="true">→</span></a
+        >
+      </p>
+    </section>
+    <!-- Our factory  (#gallery) -->
+    <section id="gallery" class="gal" aria-label="Our factory">
+      <div class="gal-imgs">
+        <img
+          class="on"
+          src="images/Home-Factory-KK.jpg"
+          alt=""
+          loading="lazy"
+          onerror="
+            var e = ['jpeg', 'png', 'webp'],
+              k = +(this.dataset.n || 0);
+            if (k < e.length) {
+              this.dataset.n = k + 1;
+              this.src = 'images/Home-Factory-KK.' + e[k];
+            }
+          "
+        /><img
+          class=""
+          src="images/Home-Factory-Worker-1.jpg"
+          alt=""
+          loading="lazy"
+          onerror="
+            var e = ['jpeg', 'png', 'webp'],
+              k = +(this.dataset.n || 0);
+            if (k < e.length) {
+              this.dataset.n = k + 1;
+              this.src = 'images/Home-Factory-Worker-1.' + e[k];
+            }
+          "
+        />
+      </div>
+      <div class="gal-shade"></div>
+      <a class="gal-link" href="machinery-quality.html"
+        >View Our Infrastructure <span aria-hidden="true">→</span></a
+      >
+      <div class="gal-lines">
+        <button type="button" class="on" aria-label="Show image 1"></button
+        ><button type="button" aria-label="Show image 2"></button>
+      </div>
+    </section>
+    <!-- ESG & CSR  (#esg) -->
+    <section id="esg">
+      <h2>ESG &amp; CSR</h2>
+      <div class="esgrid">
+        <div class="esgtxt">
+          <h3>Filora</h3>
+          <p>
+            Filora is a coloured-yarn manufacturer that treats the environment
+            as part of the production line, not an afterthought. Every one of
+            our three facilities is run on one idea: use less, waste less and
+            return what we take.
+          </p>
+          <p>
+            Dyeing is the most water-hungry step in making yarn, so our dye
+            houses run closed-loop treatment. Process water is collected,
+            treated on site and reused, and only treated water leaves the plant.
+            We use package dyeing with low liquor ratios, which cuts water,
+            steam and chemicals for every kilogram of yarn.
+          </p>
+          <p>
+            Fibre waste from spinning and winding is sorted at source and sent
+            back as recycled content, and we make yarn from recycled polyester
+            as well. Our boilers and stacks are monitored for emissions, part of
+            our power comes from rooftop solar, and machines are scheduled to
+            avoid idle running.
+          </p>
+          <p>
+            People are part of the same promise. Our floors are covered by
+            documented safety drills, regular training and protective equipment
+            at every station, so the people who make our yarn go home safe.
+          </p>
+        </div>
+        <div class="esgbox">
+          <ul>
+            <li>
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M5 7h14M9 7V4h6v3M7 7l1 13h8l1-13M10 11v5M14 11v5" />
+              </svg>
+              <div>
+                <b><span class="cnt" data-to="1200">0</span>+</b
+                ><span>Waste Collected (t)</span>
+              </div>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  d="M12 3s6 6.500 6 11a6 6 0 0 1-12 0c0-4.500 6-11 6-11z"
+                />
+              </svg>
+              <div>
+                <b><span class="cnt" data-to="25000">0</span>+</b
+                ><span>Water Avoided (kL)</span>
+              </div>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  d="M4 12a8 8 0 0 1 13.500-5.800M20 12a8 8 0 0 1-13.500 5.800M17.500 3v3.500H14M6.500 21v-3.500H10"
+                />
+              </svg>
+              <div>
+                <b><span class="cnt" data-to="60">0</span>%</b
+                ><span>Material Recycled</span>
+              </div>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  d="M7 18a4 4 0 0 1-.5-8A5.500 5.500 0 0 1 17 8.500 4.500 4.500 0 0 1 17 18z"
+                />
+                <path d="M9 14l2 2 4-4" />
+              </svg>
+              <div>
+                <b><span class="cnt" data-to="800">0</span>+</b
+                ><span>CO₂ Reduced (t)</span>
+              </div>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 3l8 3v6c0 5-3.500 8-8 9-4.500-1-8-4-8-9V6z" />
+                <path d="M8.500 12l2.500 2.500 4.500-5" />
+              </svg>
+              <div>
+                <b><span class="cnt" data-to="2000">0</span>+</b
+                ><span>Safety Training Hours</span>
+              </div>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M3 9h11a3 3 0 1 0-3-3M3 14h15a3 3 0 1 1-3 3M3 19h7" />
+              </svg>
+              <div>
+                <b><span class="cnt" data-to="35">0</span>%</b
+                ><span>Air Emissions Cut</span>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <p class="note">Sample figures, to be replaced with verified data.</p>
+    </section>
+    <!-- Certifications  (#certs) -->
+    <section id="certs">
+      <h2>Certifications</h2>
+      <ul class="docs">
+        <li>
+          <button
+            type="button"
+            class="doc"
+            data-src="images/cert-iso-9001.png"
+            data-t="ISO 9001:2015"
+          >
+            <span class="pg2"
+              ><img
+                src="images/cert-iso-9001.png"
+                alt="ISO 9001:2015 certificate"
+                loading="lazy"
+              /><em>Click to enlarge</em></span
+            >
+          </button>
+          <h3>ISO 9001:2015</h3>
+          <p>Quality Management</p>
+        </li>
+        <li>
+          <button
+            type="button"
+            class="doc"
+            data-src="images/cert-iso-45001.png"
+            data-t="ISO 45001:2018"
+          >
+            <span class="pg2"
+              ><img
+                src="images/cert-iso-45001.png"
+                alt="ISO 45001:2018 certificate"
+                loading="lazy"
+              /><em>Click to enlarge</em></span
+            >
+          </button>
+          <h3>ISO 45001:2018</h3>
+          <p>Health and Safety</p>
+        </li>
+        <li>
+          <button
+            type="button"
+            class="doc"
+            data-src="images/cert-oeko-tex.png"
+            data-t="OEKO-TEX Standard 100"
+          >
+            <span class="pg2"
+              ><img
+                src="images/cert-oeko-tex.png"
+                alt="OEKO-TEX Standard 100 certificate"
+                loading="lazy"
+              /><em>Click to enlarge</em></span
+            >
+          </button>
+          <h3>OEKO-TEX Standard 100</h3>
+          <p>Safe textiles</p>
+        </li>
+      </ul>
+      <p class="note">
+        Sample documents, to be replaced with your scanned certificates.
+      </p>
+      <div class="lb" hidden>
+        <div class="lb-bar">
+          <span class="lb-t"></span>
+          <div>
+            <button type="button" class="lb-z" aria-label="Zoom">+</button
+            ><button type="button" class="lb-x" aria-label="Close">×</button>
+          </div>
+        </div>
+        <div class="lb-v"><img alt="" /></div>
+      </div>
+    </section>
+    <!-- Client Testimonials  (#voices) -->
+    <section id="voices">
+      <h2>Client Testimonials</h2>
+      <div class="vx">
+        <div class="vx-l">
+          <div class="vx-btns">
+            <button
+              type="button"
+              class="vx-b vx-p"
+              aria-label="Previous testimonial"
+            >
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M15 4l-8 8 8 8" />
+              </svg></button
+            ><button
+              type="button"
+              class="vx-b vx-n"
+              aria-label="Next testimonial"
+            >
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M9 4l8 8-8 8" />
+              </svg>
+            </button>
+          </div>
+          <span class="vx-c"><b>01</b> / 04</span>
+        </div>
+        <div class="vx-r" aria-live="polite">
+          <article class="vx-s on">
+            <blockquote>
+              “Consistent shades from the first lot to the last, and deliveries
+              that arrive when promised.”
+            </blockquote>
+            <dl>
+              <div>
+                <dt>Client</dt>
+                <dd>Partner One</dd>
+              </div>
+              <div>
+                <dt>Sector</dt>
+                <dd>Garment manufacturer</dd>
+              </div>
+              <div>
+                <dt>Supplied</dt>
+                <dd>Dyed polyester yarn</dd>
+              </div>
+              <div>
+                <dt>Partner since</dt>
+                <dd>2018</dd>
+              </div>
+            </dl>
+          </article>
+          <article class="vx-s">
+            <blockquote>
+              “A dependable yarn partner. Their team answers quickly and solves
+              problems before they reach our floor.”
+            </blockquote>
+            <dl>
+              <div>
+                <dt>Client</dt>
+                <dd>Partner Two</dd>
+              </div>
+              <div>
+                <dt>Sector</dt>
+                <dd>Knitwear exporter</dd>
+              </div>
+              <div>
+                <dt>Supplied</dt>
+                <dd>Knitting yarn</dd>
+              </div>
+              <div>
+                <dt>Partner since</dt>
+                <dd>2020</dd>
+              </div>
+            </dl>
+          </article>
+          <article class="vx-s">
+            <blockquote>
+              “The quality of their dyed yarn has cut rework in our knitting
+              units and kept our customers happy.”
+            </blockquote>
+            <dl>
+              <div>
+                <dt>Client</dt>
+                <dd>Partner Three</dd>
+              </div>
+              <div>
+                <dt>Sector</dt>
+                <dd>Denim weaver</dd>
+              </div>
+              <div>
+                <dt>Supplied</dt>
+                <dd>Weaving yarn</dd>
+              </div>
+              <div>
+                <dt>Partner since</dt>
+                <dd>2016</dd>
+              </div>
+            </dl>
+          </article>
+          <article class="vx-s">
+            <blockquote>
+              “Clear communication, fair dealing and yarn we can trust. We plan
+              our seasons around them.”
+            </blockquote>
+            <dl>
+              <div>
+                <dt>Client</dt>
+                <dd>Partner Four</dd>
+              </div>
+              <div>
+                <dt>Sector</dt>
+                <dd>Hosiery maker</dd>
+              </div>
+              <div>
+                <dt>Supplied</dt>
+                <dd>Core-spun yarn</dd>
+              </div>
+              <div>
+                <dt>Partner since</dt>
+                <dd>2021</dd>
+              </div>
+            </dl>
+          </article>
+        </div>
+      </div>
+      <p class="note">
+        Sample testimonials and names, to be replaced with real partner and
+        customer feedback.
+      </p>
+    </section>
+    <!-- Who We've Worked With  (#customers) -->
+    <section id="customers">
+      <h2>Who We've Worked With</h2>
+      <p class="lede">
+        Garment makers, weavers and knitters across India rely on us for steady,
+        dependable yarn.
+      </p>
+      <div class="lmarq" aria-label="Customer logos">
+        <div class="ltk">
+          <span class="lgo" style="--b: #e4572e"><i></i>Brand One</span
+          ><span class="lgo" style="--b: #2e86ab"><i></i>Brand Two</span
+          ><span class="lgo" style="--b: #3a9d5d"><i></i>Brand Three</span
+          ><span class="lgo" style="--b: #f2a900"><i></i>Brand Four</span
+          ><span class="lgo" style="--b: #7b4fd1"><i></i>Brand Five</span
+          ><span class="lgo" style="--b: #d6336c"><i></i>Brand Six</span
+          ><span class="lgo" style="--b: #1c7c7d"><i></i>Brand Seven</span
+          ><span class="lgo" style="--b: #e50914"><i></i>Brand Eight</span
+          ><span class="lgo" style="--b: #e4572e"><i></i>Brand One</span
+          ><span class="lgo" style="--b: #2e86ab"><i></i>Brand Two</span
+          ><span class="lgo" style="--b: #3a9d5d"><i></i>Brand Three</span
+          ><span class="lgo" style="--b: #f2a900"><i></i>Brand Four</span
+          ><span class="lgo" style="--b: #7b4fd1"><i></i>Brand Five</span
+          ><span class="lgo" style="--b: #d6336c"><i></i>Brand Six</span
+          ><span class="lgo" style="--b: #1c7c7d"><i></i>Brand Seven</span
+          ><span class="lgo" style="--b: #e50914"><i></i>Brand Eight</span>
+        </div>
+      </div>
+    </section>
+    <!-- Looking for a reliable yarn supplier?  (#reach) -->
+    <section id="reach">
+      <div class="split2">
+        <div class="sp left">
+          <div class="fill"></div>
+          <div class="in">
+            <i class="sico"
+              ><svg
+                width="34"
+                height="34"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="#fff"
+                stroke-width="1.6"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <rect x="3" y="8" width="18" height="12" rx="2" />
+                <path d="M9 8V6a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2M3 13h18" /></svg
+            ></i>
+            <h2>Looking for a reliable yarn supplier?</h2>
+            <p>
+              Tell us the yarn type, count, shade and quantity you need. Our
+              sales team will reply with samples and a clear timeline.
+            </p>
+            <a
+              class="sbtn"
+              href="mailto:hello@yourbrand.example?subject=Customer enquiry"
+              >Contact us as a customer <span aria-hidden="true">→</span></a
+            >
+          </div>
+        </div>
+        <div class="orb" aria-hidden="true">OR</div>
+        <div class="sp right">
+          <div class="fill"></div>
+          <div class="in">
+            <i class="sico"
+              ><svg
+                width="34"
+                height="34"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="#fff"
+                stroke-width="1.6"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <circle cx="9" cy="8" r="3.2" />
+                <path
+                  d="M3 20c0-4 3-6 6-6s6 2 6 6M16 5a3 3 0 0 1 0 6M18 14c2 .6 3 2.500 3 6"
+                /></svg
+            ></i>
+            <h2>Interested in becoming a partner?</h2>
+            <p>
+              We work with suppliers, logistics providers, machinery vendors and
+              trade organisations. Tell us about your business.
+            </p>
+            <a
+              class="sbtn"
+              href="mailto:hello@yourbrand.example?subject=Partner enquiry"
+              >Enquire as a partner <span aria-hidden="true">→</span></a
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- hq  (#hq) -->
+    <section id="hq">
+      <iframe
+        title="Our location"
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3722.710040079365!2d72.96639530998765!3d21.08424018579113!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be05b58242bb7a5%3A0x1643bba7c3584450!2sGB%20dyed%20yarn!5e0!3m2!1sen!2sus!4v1797705803034!5m2!1sen!2sus"
+        loading="lazy"
+        referrerpolicy="strict-origin-when-cross-origin"
+        allowfullscreen
+      ></iframe>
+    </section>
+    <!-- ===== Footer (same markup on every page) ===== -->
+    <footer class="foot" id="contact">
+      <div class="foot-top">
+        <h2>
+          For Discussing Custom Yarn Requirement Queries, Sample Requests, Or
+          Any Specific Inquiries. We Are Here For You.
+        </h2>
+        <a
+          class="qlink"
+          href="mailto:hello@yourbrand.example?subject=Quote request"
+          >Get a Quote <span aria-hidden="true">→</span></a
+        >
+      </div>
+      <div class="foot-grid">
+        <div class="brandcol">
+          <b
+            ><svg
+              width="52"
+              height="52"
+              viewBox="0 0 36 36"
+              fill="none"
+              stroke="#e50914"
+              stroke-width="2"
+              stroke-linecap="round"
+              aria-hidden="true"
+            >
+              <path
+                d="M9 31V10c0-9 18-7 18-1M9 18h13M5 26c8-9 18 8 27-3"
+              /></svg
+            >filora</b
+          ><span class="since">since 0000</span>
+          <ul class="reachlist">
+            <li>
+              <i class="fa-solid fa-location-dot" aria-hidden="true"></i
+              ><span
+                >Building and street, Area, City,<br />State, India, PIN
+                code</span
+              >
+            </li>
+            <li>
+              <i class="fa-solid fa-phone" aria-hidden="true"></i
+              ><a href="tel:+910000000000">+91 00000 00000</a>
+            </li>
+            <li>
+              <i class="fa-solid fa-envelope" aria-hidden="true"></i
+              ><a href="mailto:hello@yourbrand.example"
+                >hello@yourbrand.example</a
+              >
+            </li>
+          </ul>
+        </div>
+        <nav aria-label="Products">
+          <h3>Products</h3>
+          <ul>
+            <li><a href="products.html#cotton">Cotton Yarn</a></li>
+            <li><a href="products.html#polyester">Polyester Yarn</a></li>
+            <li><a href="products.html#viscose">Viscose Yarn</a></li>
+            <li><a href="products.html#blends">Blended Yarn</a></li>
+            <li><a href="products.html#nylon">Nylon Yarn</a></li>
+          </ul>
+        </nav>
+        <nav aria-label="About Us">
+          <h3>About Us</h3>
+          <ul>
+            <li><a href="group-companies.html">Group Companies</a></li>
+            <li><a href="about.html#journey">History</a></li>
+            <li><a href="people.html">People</a></li>
+          </ul>
+        </nav>
+        <nav aria-label="Infrastructure">
+          <h3>Infrastructure</h3>
+          <ul>
+            <li><a href="machinery-quality.html">Manufacturing</a></li>
+            <li><a href="machinery-quality.html#mq-machinery">Machinery</a></li>
+            <li><a href="capacity-rd.html#pc-capacity">Capacity</a></li>
+            <li>
+              <a href="machinery-quality.html#quality">Quality Control</a>
+            </li>
+            <li><a href="capacity-rd.html#rd">R&amp;D</a></li>
+            <li>
+              <a href="certifications.html">Certifications</a>
+            </li>
+          </ul>
+        </nav>
+        <nav aria-label="Other Links">
+          <h3>Other Links</h3>
+          <ul>
+            <li><a href="csr.html">CSR</a></li>
+            <li><a href="blogs.html">Blogs</a></li>
+            <li><a href="privacy-policy.html">Privacy Policy</a></li>
+            <li><a href="terms-of-service.html">Terms &amp; Service</a></li>
+            <li><a href="mailto:hello@yourbrand.example">Contact Us</a></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="foot-base">
+        <span>© 2026 Filora. All rights reserved.</span>
+        <div class="social">
+          <a
+            href="https://wa.me/910000000000"
+            aria-label="WhatsApp"
+            target="_blank"
+            rel="noopener"
+            ><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></a
+          ><a
+            href="https://youtube.com/"
+            aria-label="YouTube"
+            target="_blank"
+            rel="noopener"
+            ><i class="fa-brands fa-youtube" aria-hidden="true"></i></a
+          ><a
+            href="https://instagram.com/"
+            aria-label="Instagram"
+            target="_blank"
+            rel="noopener"
+            ><i class="fa-brands fa-instagram" aria-hidden="true"></i></a
+          ><a
+            href="https://linkedin.com/"
+            aria-label="LinkedIn"
+            target="_blank"
+            rel="noopener"
+            ><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></a
+          ><a
+            href="https://x.com/"
+            aria-label="X"
+            target="_blank"
+            rel="noopener"
+            ><i class="fa-brands fa-x-twitter" aria-hidden="true"></i></a
+          ><a
+            href="https://facebook.com/"
+            aria-label="Facebook"
+            target="_blank"
+            rel="noopener"
+            ><i class="fa-brands fa-facebook-f" aria-hidden="true"></i
+          ></a>
+        </div>
+        <span class="made"
+          ><svg
+            width="20"
+            height="20"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="#e50914"
+            stroke-width="1.5"
+            stroke-linecap="round"
+            aria-hidden="true"
+          >
+            <path
+              d="M12 1v22M12 5c-7 4-7 10 0 14 7-4 7-10 0-14M7 10l10 3M7.5 13.5l9 2.500M8 7.500l9 2.500"
+            /></svg
+          >Spindled Together By BS Studios</span
+        >
+      </div>
+    </footer>
+    <!-- ===== Scripts ===== -->
+    <script src="nav.js"></script>
+    <script src="home.js"></script>
+    <script>
+      /* ------------------------------------------------------------ */
+      /* Facility spotlight: rotates automatically (3s phones, 5s      */
+      /* larger screens); hovering a company shows its photo           */
+      /* ------------------------------------------------------------ */
+      (() => {
+        const photos = [...document.querySelectorAll(".spot .bg")];
+        const columns = [...document.querySelectorAll(".spot .col")];
+        const dots = [...document.querySelectorAll(".spot .dots button")];
+        const phone = matchMedia("(max-width: 760px)");
+        const reduceMotion = matchMedia("(prefers-reduced-motion: reduce)");
+        let current = 0;
+        let timer;
+
+        const show = (index) => {
+          current = index;
+          [photos, columns, dots].forEach((group) => {
+            group.forEach((el, n) => el.classList.toggle("on", n === index));
+          });
+        };
+
+        const play = () => {
+          clearInterval(timer);
+          if (reduceMotion.matches) return;
+          timer = setInterval(
+            () => show((current + 1) % columns.length),
+            phone.matches ? 3000 : 5000,
+          );
+        };
+
+        columns.forEach((column, index) => {
+          column.onpointerenter = (e) => {
+            if (e.pointerType !== "mouse") return;
+            clearInterval(timer);
+            show(index);
+          };
+          column.onpointerleave = (e) => {
+            if (e.pointerType === "mouse") play();
+          };
+          column.onfocusin = () => {
+            clearInterval(timer);
+            show(index);
+          };
+          column.onfocusout = play;
+        });
+
+        dots.forEach((dot, index) => {
+          dot.onclick = () => {
+            show(index);
+            play();
+          };
+        });
+
+        phone.onchange = play;
+        play();
+      })();
+
+      /* ------------------------------------------------------------ */
+      /* Photo carousels: add as many .slide blocks as needed (text or  */
+      /* <img>); slides glide sideways, auto-advance every 5 seconds    */
+      /* ------------------------------------------------------------ */
+      document.querySelectorAll(".carousel").forEach((carousel) => {
+        const slides = [...carousel.querySelectorAll(".slide")];
+        const count = slides.length;
+        let current = 0;
+        let timer;
+
+        // position every slide relative to the current one
+        const place = () => {
+          slides.forEach((slide, k) => {
+            let offset = (k - current + count) % count;
+            if (count > 2 && offset === count - 1) offset = -1; // waits on the left
+            // a slide that jumps across the track moves without animating
+            slide.style.transition =
+              Math.abs(offset - (slide.offset ?? offset)) > 1 ? "none" : "";
+            slide.style.transform = "translateX(" + offset * 100 + "%)";
+            slide.offset = offset;
+          });
+        };
+
+        const go = (direction) => {
+          current = (current + direction + count) % count;
+          place();
+        };
+
+        const play = () => {
+          clearInterval(timer);
+          if (
+            count < 2 ||
+            matchMedia("(prefers-reduced-motion: reduce)").matches
+          )
+            return;
+          timer = setInterval(() => {
+            if (carousel.offsetParent) go(1); // only while visible
+          }, 5000);
+        };
+
+        carousel.querySelector(".prev").onclick = () => {
+          go(-1);
+          play();
+        };
+        carousel.querySelector(".next").onclick = () => {
+          go(1);
+          play();
+        };
+
+        place();
+        play();
+      });
+
+      /* ------------------------------------------------------------ */
+      /* Our journey: chevrons move one year at a time; after the last */
+      /* year the track glides back to the start                       */
+      /* ------------------------------------------------------------ */
+      (() => {
+        const track = document.querySelector(".jtrack");
+        const RETURN_DELAY = 10000; // ms resting at the end before returning
+        let returnTimer;
+
+        const step = (direction) => {
+          const yearWidth = track.querySelector(".jitem").offsetWidth;
+          track.scrollBy({ left: direction * yearWidth, behavior: "smooth" });
+        };
+
+        const atEnd = () =>
+          track.scrollLeft + track.clientWidth >= track.scrollWidth - 3;
+
+        document.querySelector(".jprev").onclick = () => step(-1);
+        document.querySelector(".jnext").onclick = () => step(1);
+
+        track.addEventListener(
+          "scroll",
+          () => {
+            clearTimeout(returnTimer);
+            if (!atEnd()) return;
+            returnTimer = setTimeout(() => {
+              if (atEnd()) track.scrollTo({ left: 0, behavior: "smooth" });
+            }, RETURN_DELAY);
+          },
+          { passive: true },
+        );
+      })();
+
+      /* ------------------------------------------------------------ */
+      /* Testimonials: previous / next, rotates every 6 seconds        */
+      /* ------------------------------------------------------------ */
+      (() => {
+        const slides = [...document.querySelectorAll(".vx-s")];
+        const counter = document.querySelector(".vx-c b");
+        const box = document.querySelector(".vx");
+        if (!slides.length) return;
+
+        let current = 0;
+        let timer;
+
+        const show = (index) => {
+          current = (index + slides.length) % slides.length;
+          slides.forEach((slide, n) =>
+            slide.classList.toggle("on", n === current),
+          );
+          counter.textContent = String(current + 1).padStart(2, "0");
+        };
+
+        const play = () => {
+          clearInterval(timer);
+          if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+          timer = setInterval(() => show(current + 1), 6000);
+        };
+
+        document.querySelector(".vx-p").onclick = () => {
+          show(current - 1);
+          play();
+        };
+        document.querySelector(".vx-n").onclick = () => {
+          show(current + 1);
+          play();
+        };
+
+        // pause while the visitor is pointing at, or focused inside, the box
+        box.onmouseenter = () => clearInterval(timer);
+        box.onmouseleave = play;
+        box.addEventListener("focusin", () => clearInterval(timer));
+        box.addEventListener("focusout", play);
+
+        show(0);
+        play();
+      })();
+
+      /* ------------------------------------------------------------ */
+      /* Counters: every [data-to] number counts up from 0 once it     */
+      /* scrolls into view (instant for reduced-motion visitors)       */
+      /* ------------------------------------------------------------ */
+      (() => {
+        const DURATION = 1700; // ms
+
+        const targets = document.querySelectorAll("[data-to]");
+        const format = (n) => n.toLocaleString("en-IN");
+
+        // no animation: show the final numbers straight away
+        if (
+          matchMedia("(prefers-reduced-motion: reduce)").matches ||
+          !("IntersectionObserver" in window)
+        ) {
+          targets.forEach((el) => (el.textContent = format(+el.dataset.to)));
+          return;
+        }
+
+        const countUp = (el) => {
+          const target = +el.dataset.to;
+          let start;
+
+          const frame = (now) => {
+            start ??= now;
+            const progress = Math.min(1, (now - start) / DURATION);
+            const eased = 1 - Math.pow(1 - progress, 3); // ease-out
+            el.textContent = format(Math.round(target * eased));
+            if (progress < 1) requestAnimationFrame(frame);
+          };
+          requestAnimationFrame(frame);
+        };
+
+        const observer = new IntersectionObserver(
+          (entries) => {
+            entries.forEach((entry) => {
+              if (!entry.isIntersecting) return;
+              observer.unobserve(entry.target);
+              countUp(entry.target);
+            });
+          },
+          { threshold: 0.5 },
+        );
+
+        targets.forEach((el) => {
+          el.textContent = "0";
+          observer.observe(el);
+        });
+      })();
+
+      /* ------------------------------------------------------------ */
+      /* Certificate lightbox: open, click image to zoom, Esc to close */
+      /* ------------------------------------------------------------ */
+      (() => {
+        const box = document.querySelector(".lb");
+        if (!box) return;
+
+        const image = box.querySelector("img");
+        const title = box.querySelector(".lb-t");
+        const viewer = box.querySelector(".lb-v");
+        const closeButton = box.querySelector(".lb-x");
+
+        const open = (button) => {
+          image.src = button.dataset.src;
+          image.alt = button.dataset.t;
+          title.textContent = button.dataset.t;
+          box.classList.remove("zoom");
+          box.hidden = false;
+          document.body.style.overflow = "hidden";
+          closeButton.focus();
+          viewer.scrollTo(0, 0);
+        };
+
+        const close = () => {
+          box.hidden = true;
+          document.body.style.overflow = "";
+        };
+
+        document.querySelectorAll(".doc").forEach((button) => {
+          button.onclick = () => open(button);
+        });
+
+        closeButton.onclick = close;
+        box.querySelector(".lb-z").onclick = () => box.classList.toggle("zoom");
+
+        // clicking the image toggles zoom, centred on the clicked point
+        image.onclick = (e) => {
+          const zoomed = box.classList.toggle("zoom");
+          if (!zoomed) return;
+          const rect = image.getBoundingClientRect();
+          requestAnimationFrame(() => {
+            viewer.scrollLeft =
+              (e.offsetX / rect.width) * image.scrollWidth -
+              viewer.clientWidth / 2;
+            viewer.scrollTop =
+              (e.offsetY / rect.height) * image.scrollHeight -
+              viewer.clientHeight / 2;
+          });
+        };
+
+        box.onclick = (e) => {
+          if (e.target === box || e.target === viewer) close();
+        };
+
+        addEventListener("keydown", (e) => {
+          if (e.key === "Escape" && !box.hidden) close();
+        });
+      })();
+    </script>
+  </body>
+</html>

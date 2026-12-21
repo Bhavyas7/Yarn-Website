@@ -1,0 +1,1004 @@
+<!doctype html>
+<!--
+  Company One | Filora
+
+  Shared styles : styles.css
+  Page styles   : (none)
+  Scripts       : nav.js, company.js
+
+  Sections, top to bottom:
+    #co-hero         Company One
+    #co-about        Company One
+    #numbers         Facility Metrics
+    #co-prod         What We Manufacture
+    #co-list         Our Products
+    #co-infra        Our Infrastructure
+    #co-proc         How The Floor Runs
+    #co-gal          Inside Our Facility
+-->
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>Company One | Filora</title>
+    <link rel="icon" href="favicon.ico" sizes="any" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@200;300;400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+  </head>
+  <body class="p-company">
+    <!-- ===== Page content ===== -->
+    <main>
+      <!-- Company One  (#co-hero) -->
+      <section id="co-hero" class="spot" aria-label="Company One">
+        <div class="bgs">
+          <div class="bg on" style="--g: #7a0c12">
+            <img
+              src="images/Company-One-Hero.jpg"
+              alt="Company One"
+              loading="lazy"
+              onerror="
+                var e = ['jpeg', 'png', 'webp'],
+                  k = +(this.dataset.n || 0);
+                if (k < e.length) {
+                  this.dataset.n = k + 1;
+                  this.src = 'images/Company-One-Hero.' + e[k];
+                } else this.style.display = 'none';
+              "
+            />
+          </div>
+        </div>
+        <div class="cols">
+          <div class="col on">
+            <h1>Company One</h1>
+            <small>Location, State</small>
+          </div>
+        </div>
+      </section>
+      <!-- Company One  (#co-about) -->
+      <section id="co-about">
+        <div class="co-t">
+          <h2>Company One</h2>
+          <p>
+            Company One is our spinning unit. Fibre is blended, carded and drawn
+            with close control, so counts stay even and the yarn runs well on
+            the looms and knitting machines that follow. Every lot is tested in
+            our lab for strength, count and evenness before it is packed.
+          </p>
+          <p>
+            The unit runs round the clock on modern ring spinning frames and
+            auto-coners, supported by a trained team of operators and
+            technicians. Steady raw-material sourcing and regular machine upkeep
+            let us keep deliveries on time, even for large and repeat orders.
+          </p>
+          <p>
+            Customers value us for consistency. A count that was approved once
+            is the count they receive the next time, and our team is always
+            ready to share test reports, samples and technical guidance on
+            request.
+          </p>
+          <p class="co-extra">
+            Our people are central to that record. Operators, mechanics and lab
+            staff are trained in-house and rotate across stages, so every team
+            understands how its work affects the next. Regular safety and
+            quality briefings keep standards the same on every shift.
+          </p>
+          <p class="co-extra">
+            We also invest steadily in the plant itself. Machines are serviced
+            on a fixed schedule and older equipment is replaced before it
+            affects quality, which keeps breakdowns rare and output predictable
+            through the year.
+          </p>
+        </div>
+        <div class="fac">
+          <div class="fimg shim">
+            <img
+              src="images/Company-One-Facility.jpg"
+              alt=""
+              loading="lazy"
+              onerror="
+                var e = ['jpeg', 'png', 'webp'],
+                  k = +(this.dataset.n || 0);
+                if (k < e.length) {
+                  this.dataset.n = k + 1;
+                  this.src = 'images/Company-One-Facility.' + e[k];
+                } else this.style.display = 'none';
+              "
+            />
+          </div>
+          <div class="fcard">
+            <div class="ftabs" role="tablist">
+              <button type="button" class="ft on">Facility</button
+              ><button type="button" class="ft">Head Contact</button>
+            </div>
+            <dl class="fp on">
+              <div>
+                <dt>Address</dt>
+                <dd>
+                  Building and street, Area,<br />City, State, India, PIN code
+                </dd>
+              </div>
+              <div>
+                <dt>Phone</dt>
+                <dd><a href="tel:+910000000000">+91 00000 00000</a></dd>
+              </div>
+              <div>
+                <dt>Email</dt>
+                <dd>
+                  <a href="mailto:hello@yourbrand.example"
+                    >hello@yourbrand.example</a
+                  >
+                </dd>
+              </div>
+            </dl>
+            <dl class="fp">
+              <div>
+                <dt>Name</dt>
+                <dd>Name Surname</dd>
+              </div>
+              <div>
+                <dt>Role</dt>
+                <dd>Head of Spinning</dd>
+              </div>
+              <div>
+                <dt>Phone</dt>
+                <dd><a href="tel:+910000000000">+91 00000 00000</a></dd>
+              </div>
+              <div>
+                <dt>Email</dt>
+                <dd>
+                  <a href="mailto:hello@yourbrand.example"
+                    >hello@yourbrand.example</a
+                  >
+                </dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+      </section>
+      <!-- Facility Metrics  (#numbers) -->
+      <section id="numbers">
+        <h2>Facility Metrics</h2>
+        <ul class="nums">
+          <li>
+            <img src="icons/capacity.png" alt="" height="60" />
+            <div>
+              <b><span data-to="500">500</span>+</b>
+              <h3>Monthly Capacity (MT)</h3>
+            </div>
+          </li>
+          <li>
+            <img src="icons/spindles.png" alt="" height="60" />
+            <div>
+              <b><span data-to="200">200</span>+</b>
+              <h3>Spindle Machines</h3>
+            </div>
+          </li>
+          <li>
+            <img src="icons/workforce.png" alt="" height="60" />
+            <div>
+              <b><span data-to="300">300</span>+</b>
+              <h3>People Employed</h3>
+            </div>
+          </li>
+          <li>
+            <img src="icons/years.png" alt="" height="60" />
+            <div>
+              <b><span data-to="20">20</span>+</b>
+              <h3>Years Of Operation</h3>
+            </div>
+          </li>
+        </ul>
+        <p class="note">Sample figures, to be replaced with verified data.</p>
+      </section>
+      <!-- What We Manufacture  (#co-prod) -->
+      <section id="co-prod">
+        <h2>What We Manufacture</h2>
+        <div class="tabs">
+          <div class="tsel" role="tablist">
+            <button type="button" class="tp on" data-i="0">
+              <b>01</b><span>Materials</span></button
+            ><button type="button" class="tp" data-i="1">
+              <b>02</b><span>Fabrics</span></button
+            ><button type="button" class="tp" data-i="2">
+              <b>03</b><span>Processes</span></button
+            ><button type="button" class="tp" data-i="3">
+              <b>04</b><span>Range</span>
+            </button>
+          </div>
+          <div class="tpans">
+            <div class="tpan on">
+              <div class="tphoto shim">
+                <img
+                  src="images/Company-One-Product-1.jpg"
+                  alt=""
+                  loading="lazy"
+                  onerror="
+                    var e = ['jpeg', 'png', 'webp'],
+                      k = +(this.dataset.n || 0);
+                    if (k < e.length) {
+                      this.dataset.n = k + 1;
+                      this.src = 'images/Company-One-Product-1.' + e[k];
+                    } else this.style.display = 'none';
+                  "
+                /><span class="tlab">01</span>
+              </div>
+              <div class="tbody">
+                <h3>Materials</h3>
+                <p>
+                  Cotton, polyester and viscose fibres, bought from approved
+                  suppliers and tested on arrival.
+                </p>
+                <ol class="chips">
+                  <li>Cotton</li>
+                  <li>Polyester</li>
+                  <li>Viscose</li>
+                </ol>
+              </div>
+            </div>
+            <div class="tpan">
+              <div class="tphoto shim">
+                <img
+                  src="images/Company-One-Product-2.jpg"
+                  alt=""
+                  loading="lazy"
+                  onerror="
+                    var e = ['jpeg', 'png', 'webp'],
+                      k = +(this.dataset.n || 0);
+                    if (k < e.length) {
+                      this.dataset.n = k + 1;
+                      this.src = 'images/Company-One-Product-2.' + e[k];
+                    } else this.style.display = 'none';
+                  "
+                /><span class="tlab">02</span>
+              </div>
+              <div class="tbody">
+                <h3>Fabrics</h3>
+                <p>
+                  Yarn suited to weaving, knitting, denim, shirting and home
+                  textiles.
+                </p>
+                <ol class="chips">
+                  <li>Weaving</li>
+                  <li>Knitting</li>
+                  <li>Denim</li>
+                  <li>Shirting</li>
+                  <li>Home textiles</li>
+                </ol>
+              </div>
+            </div>
+            <div class="tpan">
+              <div class="tphoto shim">
+                <img
+                  src="images/Company-One-Product-3.jpg"
+                  alt=""
+                  loading="lazy"
+                  onerror="
+                    var e = ['jpeg', 'png', 'webp'],
+                      k = +(this.dataset.n || 0);
+                    if (k < e.length) {
+                      this.dataset.n = k + 1;
+                      this.src = 'images/Company-One-Product-3.' + e[k];
+                    } else this.style.display = 'none';
+                  "
+                /><span class="tlab">03</span>
+              </div>
+              <div class="tbody">
+                <h3>Processes</h3>
+                <p>From bale to cone, with a lab check at every stage.</p>
+                <ol class="steps">
+                  <li>Blow room</li>
+                  <li>Carding</li>
+                  <li>Drawing</li>
+                  <li>Combing</li>
+                  <li>Roving</li>
+                  <li>Ring spinning</li>
+                  <li>Auto-coning</li>
+                </ol>
+              </div>
+            </div>
+            <div class="tpan">
+              <div class="tphoto shim">
+                <img
+                  src="images/Company-One-Product-4.jpg"
+                  alt=""
+                  loading="lazy"
+                  onerror="
+                    var e = ['jpeg', 'png', 'webp'],
+                      k = +(this.dataset.n || 0);
+                    if (k < e.length) {
+                      this.dataset.n = k + 1;
+                      this.src = 'images/Company-One-Product-4.' + e[k];
+                    } else this.style.display = 'none';
+                  "
+                /><span class="tlab">04</span>
+              </div>
+              <div class="tbody">
+                <h3>Range</h3>
+                <p>
+                  Counts from coarse to fine in carded and combed qualities,
+                  single and doubled.
+                </p>
+                <ol class="chips">
+                  <li>Carded</li>
+                  <li>Combed</li>
+                  <li>Single</li>
+                  <li>Doubled</li>
+                </ol>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Our Products  (#co-list) -->
+      <section id="co-list">
+        <h2>Our Products</h2>
+        <p class="rnote">
+          Each bar shows the range we make, measured on the scale of its own
+          group.
+        </p>
+        <div class="rgrid">
+          <article class="rc">
+            <header>
+              <h3>Cotton Yarn</h3>
+              <small>Count (Ne)</small>
+            </header>
+            <ul>
+              <li>
+                <span class="rl">Carded, single</span
+                ><span class="rb"><i style="left: 16.7%; width: 50%"></i></span
+                ><span class="rv2">10 – 40</span>
+              </li>
+              <li>
+                <span class="rl">Combed, single</span
+                ><span class="rb"><i style="left: 40%; width: 60%"></i></span
+                ><span class="rv2">24 – 60</span>
+              </li>
+              <li>
+                <span class="rl">Doubled</span
+                ><span class="rb"
+                  ><i style="left: 33.3%; width: 66.7%"></i></span
+                ><span class="rv2">20 – 60</span>
+              </li>
+            </ul>
+            <!-- ===== Footer (same markup on every page) ===== -->
+            <footer><span>0</span><span>60</span></footer>
+          </article>
+          <article class="rc">
+            <header>
+              <h3>Polyester And Blended Yarn</h3>
+              <small>Count (Ne)</small>
+            </header>
+            <ul>
+              <li>
+                <span class="rl">Polyester spun</span
+                ><span class="rb"
+                  ><i style="left: 33.3%; width: 33.3%"></i></span
+                ><span class="rv2">20 – 40</span>
+              </li>
+              <li>
+                <span class="rl">Polyester / cotton blend</span
+                ><span class="rb"
+                  ><i style="left: 33.3%; width: 33.3%"></i></span
+                ><span class="rv2">20 – 40</span>
+              </li>
+              <li>
+                <span class="rl">Viscose blend</span
+                ><span class="rb"
+                  ><i style="left: 33.3%; width: 33.3%"></i></span
+                ><span class="rv2">20 – 40</span>
+              </li>
+            </ul>
+            <footer><span>0</span><span>60</span></footer>
+          </article>
+        </div>
+      </section>
+      <!-- Our Infrastructure  (#co-infra) -->
+      <section id="co-infra">
+        <h2>Our Infrastructure</h2>
+        <div class="mgrid2">
+          <article class="mc2">
+            <div class="mphoto shim">
+              <img
+                src="images/Company-One-Machine-1.jpg"
+                alt=""
+                loading="lazy"
+                onerror="
+                  var e = ['jpeg', 'png', 'webp'],
+                    k = +(this.dataset.n || 0);
+                  if (k < e.length) {
+                    this.dataset.n = k + 1;
+                    this.src = 'images/Company-One-Machine-1.' + e[k];
+                  } else this.style.display = 'none';
+                "
+              /><span class="mqty">x 24</span>
+            </div>
+            <h3>Ring Spinning Frames</h3>
+            <p>
+              Our main spinning line turns roving into yarn with tight control
+              of twist and tension.
+            </p>
+            <dl>
+              <div>
+                <dt>Spindles</dt>
+                <dd>24,000</dd>
+              </div>
+              <div>
+                <dt>Count range</dt>
+                <dd>Ne 10s to 60s</dd>
+              </div>
+              <div>
+                <dt>Speed</dt>
+                <dd>Up to 18,000 rpm</dd>
+              </div>
+            </dl>
+          </article>
+          <article class="mc2">
+            <div class="mphoto shim">
+              <img
+                src="images/Company-One-Machine-2.jpg"
+                alt=""
+                loading="lazy"
+                onerror="
+                  var e = ['jpeg', 'png', 'webp'],
+                    k = +(this.dataset.n || 0);
+                  if (k < e.length) {
+                    this.dataset.n = k + 1;
+                    this.src = 'images/Company-One-Machine-2.' + e[k];
+                  } else this.style.display = 'none';
+                "
+              /><span class="mqty">x 12</span>
+            </div>
+            <h3>Auto-Coners</h3>
+            <p>
+              Yarn is wound from bobbins to cones with electronic clearing to
+              remove faults.
+            </p>
+            <dl>
+              <div>
+                <dt>Heads</dt>
+                <dd>240</dd>
+              </div>
+              <div>
+                <dt>Cone weight</dt>
+                <dd>1.0 to 2.5 kg</dd>
+              </div>
+              <div>
+                <dt>Clearing</dt>
+                <dd>Electronic</dd>
+              </div>
+            </dl>
+          </article>
+          <article class="mc2">
+            <div class="mphoto shim">
+              <img
+                src="images/Company-One-Machine-3.jpg"
+                alt=""
+                loading="lazy"
+                onerror="
+                  var e = ['jpeg', 'png', 'webp'],
+                    k = +(this.dataset.n || 0);
+                  if (k < e.length) {
+                    this.dataset.n = k + 1;
+                    this.src = 'images/Company-One-Machine-3.' + e[k];
+                  } else this.style.display = 'none';
+                "
+              /><span class="mqty">x 18</span>
+            </div>
+            <h3>Carding And Combing</h3>
+            <p>
+              Fibre is opened, cleaned and aligned before spinning for an even,
+              strong yarn.
+            </p>
+            <dl>
+              <div>
+                <dt>Cards</dt>
+                <dd>12 sets</dd>
+              </div>
+              <div>
+                <dt>Combers</dt>
+                <dd>6 sets</dd>
+              </div>
+              <div>
+                <dt>Output</dt>
+                <dd>Sliver 70 kg/hr</dd>
+              </div>
+            </dl>
+          </article>
+        </div>
+        <dl class="istats">
+          <div>
+            <dd>00,000 sq ft</dd>
+            <dt>Shop Floor Area</dt>
+          </div>
+          <div>
+            <dd>00</dd>
+            <dt>Machines</dt>
+          </div>
+          <div>
+            <dd>3</dd>
+            <dt>Shifts Per Day</dt>
+          </div>
+          <div>
+            <dd>100%</dd>
+            <dt>Power Backup</dt>
+          </div>
+        </dl>
+      </section>
+      <!-- How The Floor Runs  (#co-proc) -->
+      <section id="co-proc">
+        <div class="pwrap">
+          <aside class="pside">
+            <small>Company One</small>
+            <h2>How The Floor Runs</h2>
+            <p>
+              Company One runs one connected spinning line, from raw fibre bale
+              to finished cone. Material moves in a single direction through
+              each stage, with lab checks in between, so every cone can be
+              traced back to the lot it came from.
+            </p>
+            <div class="pcount">
+              <b>7</b><span>stages from start to finish</span>
+            </div>
+          </aside>
+          <ol class="ptl">
+            <li>
+              <span class="tn">01</span>
+              <div class="tb">
+                <h3>Blow Room</h3>
+                <p>
+                  Compressed bales are opened and the fibre is loosened, cleaned
+                  of dust and trash, and blended from several bales so that the
+                  lot starts uniform.
+                </p>
+                <div class="tm2">
+                  <span><em>Machine</em>Blow room line</span
+                  ><span><em>Spec</em>Cleaning efficiency 85%</span>
+                </div>
+              </div>
+            </li>
+            <li>
+              <span class="tn">02</span>
+              <div class="tb">
+                <h3>Carding</h3>
+                <p>
+                  Rotating wire-covered cylinders separate the tufts into single
+                  fibres and lay them parallel, forming a soft, continuous rope
+                  called a sliver.
+                </p>
+                <div class="tm2">
+                  <span><em>Machine</em>Carding machines</span
+                  ><span><em>Spec</em>Delivery 120 m/min</span>
+                </div>
+              </div>
+            </li>
+            <li>
+              <span class="tn">03</span>
+              <div class="tb">
+                <h3>Drawing</h3>
+                <p>
+                  Several slivers are fed together and stretched between sets of
+                  rollers, which evens out thick and thin places and straightens
+                  the fibre further.
+                </p>
+                <div class="tm2">
+                  <span><em>Machine</em>Draw frames</span
+                  ><span><em>Spec</em>Delivery 400 m/min</span>
+                </div>
+              </div>
+            </li>
+            <li>
+              <span class="tn">04</span>
+              <div class="tb">
+                <h3>Combing</h3>
+                <p>
+                  Short fibres and remaining impurities are combed out, leaving
+                  a cleaner, longer-fibre sliver that spins into finer and
+                  stronger yarn.
+                </p>
+                <div class="tm2">
+                  <span><em>Machine</em>Combers</span
+                  ><span><em>Spec</em>400 nips per min</span>
+                </div>
+              </div>
+            </li>
+            <li>
+              <span class="tn">05</span>
+              <div class="tb">
+                <h3>Roving</h3>
+                <p>
+                  The sliver is drawn thinner and given a light twist so that it
+                  holds together as roving and can be wound onto bobbins for
+                  spinning.
+                </p>
+                <div class="tm2">
+                  <span><em>Machine</em>Roving frames</span
+                  ><span><em>Spec</em>Hank 0.8 to 2.0</span>
+                </div>
+              </div>
+            </li>
+            <li>
+              <span class="tn">06</span>
+              <div class="tb">
+                <h3>Ring Spinning</h3>
+                <p>
+                  Roving is drawn down to the required count and twisted by the
+                  spinning ring and traveller, which gives the yarn its strength
+                  and finish.
+                </p>
+                <div class="tm2">
+                  <span><em>Machine</em>Ring frames</span
+                  ><span><em>Spec</em>Ne 10s to 60s</span>
+                </div>
+              </div>
+            </li>
+            <li>
+              <span class="tn">07</span>
+              <div class="tb">
+                <h3>Auto-Coning</h3>
+                <p>
+                  Yarn is rewound from small bobbins onto large cones.
+                  Electronic clearers cut out faults and splice the ends, so
+                  each cone runs cleanly on the customer’s machines.
+                </p>
+                <div class="tm2">
+                  <span><em>Machine</em>Auto-coners</span
+                  ><span><em>Spec</em>Cone 1.0 to 2.5 kg</span>
+                </div>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </section>
+      <!-- Inside Our Facility  (#co-gal) -->
+      <section id="co-gal">
+        <h2>Inside Our Facility</h2>
+        <div class="g12">
+          <div class="gi2 shim">
+            <img
+              src="images/Company-One-Gallery-1.jpg"
+              alt=""
+              loading="lazy"
+              onerror="
+                var e = ['jpeg', 'png', 'webp'],
+                  k = +(this.dataset.n || 0);
+                if (k < e.length) {
+                  this.dataset.n = k + 1;
+                  this.src = 'images/Company-One-Gallery-1.' + e[k];
+                } else this.style.display = 'none';
+              "
+            />
+          </div>
+          <div class="gi2 shim">
+            <img
+              src="images/Company-One-Gallery-2.jpg"
+              alt=""
+              loading="lazy"
+              onerror="
+                var e = ['jpeg', 'png', 'webp'],
+                  k = +(this.dataset.n || 0);
+                if (k < e.length) {
+                  this.dataset.n = k + 1;
+                  this.src = 'images/Company-One-Gallery-2.' + e[k];
+                } else this.style.display = 'none';
+              "
+            />
+          </div>
+          <div class="gi2 shim">
+            <img
+              src="images/Company-One-Gallery-3.jpg"
+              alt=""
+              loading="lazy"
+              onerror="
+                var e = ['jpeg', 'png', 'webp'],
+                  k = +(this.dataset.n || 0);
+                if (k < e.length) {
+                  this.dataset.n = k + 1;
+                  this.src = 'images/Company-One-Gallery-3.' + e[k];
+                } else this.style.display = 'none';
+              "
+            />
+          </div>
+          <div class="gi2 shim">
+            <img
+              src="images/Company-One-Gallery-4.jpg"
+              alt=""
+              loading="lazy"
+              onerror="
+                var e = ['jpeg', 'png', 'webp'],
+                  k = +(this.dataset.n || 0);
+                if (k < e.length) {
+                  this.dataset.n = k + 1;
+                  this.src = 'images/Company-One-Gallery-4.' + e[k];
+                } else this.style.display = 'none';
+              "
+            />
+          </div>
+          <div class="gi2 shim">
+            <img
+              src="images/Company-One-Gallery-5.jpg"
+              alt=""
+              loading="lazy"
+              onerror="
+                var e = ['jpeg', 'png', 'webp'],
+                  k = +(this.dataset.n || 0);
+                if (k < e.length) {
+                  this.dataset.n = k + 1;
+                  this.src = 'images/Company-One-Gallery-5.' + e[k];
+                } else this.style.display = 'none';
+              "
+            />
+          </div>
+          <div class="gi2 shim">
+            <img
+              src="images/Company-One-Gallery-6.jpg"
+              alt=""
+              loading="lazy"
+              onerror="
+                var e = ['jpeg', 'png', 'webp'],
+                  k = +(this.dataset.n || 0);
+                if (k < e.length) {
+                  this.dataset.n = k + 1;
+                  this.src = 'images/Company-One-Gallery-6.' + e[k];
+                } else this.style.display = 'none';
+              "
+            />
+          </div>
+          <div class="gi2 shim">
+            <img
+              src="images/Company-One-Gallery-7.jpg"
+              alt=""
+              loading="lazy"
+              onerror="
+                var e = ['jpeg', 'png', 'webp'],
+                  k = +(this.dataset.n || 0);
+                if (k < e.length) {
+                  this.dataset.n = k + 1;
+                  this.src = 'images/Company-One-Gallery-7.' + e[k];
+                } else this.style.display = 'none';
+              "
+            />
+          </div>
+          <div class="gi2 shim">
+            <img
+              src="images/Company-One-Gallery-8.jpg"
+              alt=""
+              loading="lazy"
+              onerror="
+                var e = ['jpeg', 'png', 'webp'],
+                  k = +(this.dataset.n || 0);
+                if (k < e.length) {
+                  this.dataset.n = k + 1;
+                  this.src = 'images/Company-One-Gallery-8.' + e[k];
+                } else this.style.display = 'none';
+              "
+            />
+          </div>
+          <div class="gi2 shim">
+            <img
+              src="images/Company-One-Gallery-9.jpg"
+              alt=""
+              loading="lazy"
+              onerror="
+                var e = ['jpeg', 'png', 'webp'],
+                  k = +(this.dataset.n || 0);
+                if (k < e.length) {
+                  this.dataset.n = k + 1;
+                  this.src = 'images/Company-One-Gallery-9.' + e[k];
+                } else this.style.display = 'none';
+              "
+            />
+          </div>
+          <div class="gi2 shim">
+            <img
+              src="images/Company-One-Gallery-10.jpg"
+              alt=""
+              loading="lazy"
+              onerror="
+                var e = ['jpeg', 'png', 'webp'],
+                  k = +(this.dataset.n || 0);
+                if (k < e.length) {
+                  this.dataset.n = k + 1;
+                  this.src = 'images/Company-One-Gallery-10.' + e[k];
+                } else this.style.display = 'none';
+              "
+            />
+          </div>
+          <div class="gi2 shim">
+            <img
+              src="images/Company-One-Gallery-11.jpg"
+              alt=""
+              loading="lazy"
+              onerror="
+                var e = ['jpeg', 'png', 'webp'],
+                  k = +(this.dataset.n || 0);
+                if (k < e.length) {
+                  this.dataset.n = k + 1;
+                  this.src = 'images/Company-One-Gallery-11.' + e[k];
+                } else this.style.display = 'none';
+              "
+            />
+          </div>
+          <div class="gi2 shim">
+            <img
+              src="images/Company-One-Gallery-12.jpg"
+              alt=""
+              loading="lazy"
+              onerror="
+                var e = ['jpeg', 'png', 'webp'],
+                  k = +(this.dataset.n || 0);
+                if (k < e.length) {
+                  this.dataset.n = k + 1;
+                  this.src = 'images/Company-One-Gallery-12.' + e[k];
+                } else this.style.display = 'none';
+              "
+            />
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="foot" id="contact">
+      <div class="foot-top">
+        <h2>
+          For Discussing Custom Yarn Requirement Queries, Sample Requests, Or
+          Any Specific Inquiries. We Are Here For You.
+        </h2>
+        <a
+          class="qlink"
+          href="mailto:hello@yourbrand.example?subject=Quote request"
+          >Get a Quote <span aria-hidden="true">→</span></a
+        >
+      </div>
+      <div class="foot-grid">
+        <div class="brandcol">
+          <b
+            ><svg
+              width="52"
+              height="52"
+              viewBox="0 0 36 36"
+              fill="none"
+              stroke="#e50914"
+              stroke-width="2"
+              stroke-linecap="round"
+              aria-hidden="true"
+            >
+              <path
+                d="M9 31V10c0-9 18-7 18-1M9 18h13M5 26c8-9 18 8 27-3"
+              /></svg
+            >filora</b
+          ><span class="since">since 0000</span>
+          <ul class="reachlist">
+            <li>
+              <i class="fa-solid fa-location-dot" aria-hidden="true"></i
+              ><span
+                >Building and street, Area, City,<br />State, India, PIN
+                code</span
+              >
+            </li>
+            <li>
+              <i class="fa-solid fa-phone" aria-hidden="true"></i
+              ><a href="tel:+910000000000">+91 00000 00000</a>
+            </li>
+            <li>
+              <i class="fa-solid fa-envelope" aria-hidden="true"></i
+              ><a href="mailto:hello@yourbrand.example"
+                >hello@yourbrand.example</a
+              >
+            </li>
+          </ul>
+        </div>
+        <nav aria-label="Products">
+          <h3>Products</h3>
+          <ul>
+            <li><a href="products.html#cotton">Cotton Yarn</a></li>
+            <li><a href="products.html#polyester">Polyester Yarn</a></li>
+            <li><a href="products.html#viscose">Viscose Yarn</a></li>
+            <li><a href="products.html#blends">Blended Yarn</a></li>
+            <li><a href="products.html#nylon">Nylon Yarn</a></li>
+          </ul>
+        </nav>
+        <nav aria-label="About Us">
+          <h3>About Us</h3>
+          <ul>
+            <li><a href="group-companies.html">Group Companies</a></li>
+            <li><a href="about.html#journey">History</a></li>
+            <li><a href="people.html">People</a></li>
+          </ul>
+        </nav>
+        <nav aria-label="Infrastructure">
+          <h3>Infrastructure</h3>
+          <ul>
+            <li><a href="machinery-quality.html">Manufacturing</a></li>
+            <li><a href="machinery-quality.html#mq-machinery">Machinery</a></li>
+            <li><a href="capacity-rd.html#pc-capacity">Capacity</a></li>
+            <li>
+              <a href="machinery-quality.html#quality">Quality Control</a>
+            </li>
+            <li><a href="capacity-rd.html#rd">R&amp;D</a></li>
+            <li><a href="certifications.html">Certifications</a></li>
+          </ul>
+        </nav>
+        <nav aria-label="Other Links">
+          <h3>Other Links</h3>
+          <ul>
+            <li><a href="csr.html">CSR</a></li>
+            <li><a href="blogs.html">Blogs</a></li>
+            <li><a href="privacy-policy.html">Privacy Policy</a></li>
+            <li><a href="terms-of-service.html">Terms &amp; Service</a></li>
+            <li><a href="mailto:hello@yourbrand.example">Contact Us</a></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="foot-base">
+        <span>© 2026 Filora. All rights reserved.</span>
+        <div class="social">
+          <a
+            href="https://wa.me/910000000000"
+            aria-label="WhatsApp"
+            target="_blank"
+            rel="noopener"
+            ><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></a
+          ><a
+            href="https://youtube.com/"
+            aria-label="YouTube"
+            target="_blank"
+            rel="noopener"
+            ><i class="fa-brands fa-youtube" aria-hidden="true"></i></a
+          ><a
+            href="https://instagram.com/"
+            aria-label="Instagram"
+            target="_blank"
+            rel="noopener"
+            ><i class="fa-brands fa-instagram" aria-hidden="true"></i></a
+          ><a
+            href="https://linkedin.com/"
+            aria-label="LinkedIn"
+            target="_blank"
+            rel="noopener"
+            ><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></a
+          ><a
+            href="https://x.com/"
+            aria-label="X"
+            target="_blank"
+            rel="noopener"
+            ><i class="fa-brands fa-x-twitter" aria-hidden="true"></i></a
+          ><a
+            href="https://facebook.com/"
+            aria-label="Facebook"
+            target="_blank"
+            rel="noopener"
+            ><i class="fa-brands fa-facebook-f" aria-hidden="true"></i
+          ></a>
+        </div>
+        <span class="made"
+          ><svg
+            width="20"
+            height="20"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="#e50914"
+            stroke-width="1.5"
+            stroke-linecap="round"
+            aria-hidden="true"
+          >
+            <path
+              d="M12 1v22M12 5c-7 4-7 10 0 14 7-4 7-10 0-14M7 10l10 3M7.5 13.5l9 2.500M8 7.500l9 2.500"
+            /></svg
+          >Spindled Together By BS Studios</span
+        >
+      </div>
+    </footer>
+    <!-- ===== Scripts ===== -->
+    <script src="nav.js"></script>
+    <script src="company.js"></script>
+  </body>
+</html>

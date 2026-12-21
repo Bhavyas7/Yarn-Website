@@ -1,0 +1,1038 @@
+<!doctype html>
+<!--
+  Company Three | Filora
+
+  Shared styles : styles.css
+  Page styles   : (none)
+  Scripts       : nav.js, company.js
+
+  Sections, top to bottom:
+    #co-hero         Company Three
+    #co-about        Company Three
+    #numbers         Facility Metrics
+    #co-prod         What We Manufacture
+    #co-list         Our Products
+    #co-infra        Our Infrastructure
+    #co-proc         How The Floor Runs
+    #co-gal          Inside Our Facility
+-->
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>Company Three | Filora</title>
+    <link rel="icon" href="favicon.ico" sizes="any" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@200;300;400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+  </head>
+  <body class="p-company">
+    <!-- ===== Page content ===== -->
+    <main>
+      <!-- Company Three  (#co-hero) -->
+      <section id="co-hero" class="spot" aria-label="Company Three">
+        <div class="bgs">
+          <div class="bg on" style="--g: #5a1418">
+            <img
+              src="images/Company-Three-Hero.jpg"
+              alt="Company Three"
+              loading="lazy"
+              onerror="
+                var e = ['jpeg', 'png', 'webp'],
+                  k = +(this.dataset.n || 0);
+                if (k < e.length) {
+                  this.dataset.n = k + 1;
+                  this.src = 'images/Company-Three-Hero.' + e[k];
+                } else this.style.display = 'none';
+              "
+            />
+          </div>
+        </div>
+        <div class="cols">
+          <div class="col on">
+            <h1>Company Three</h1>
+            <small>Location, State</small>
+          </div>
+        </div>
+      </section>
+      <!-- Company Three  (#co-about) -->
+      <section id="co-about">
+        <div class="co-t">
+          <h2>Company Three</h2>
+          <p>
+            Company Three looks after trading and exports. It plans orders,
+            packs and ships to buyers in India and overseas, and keeps customers
+            informed from booking to delivery. It is also the first point of
+            contact for samples, new requirements and export documentation.
+          </p>
+          <p>
+            We keep stock of popular counts and shades so that urgent
+            requirements can be met quickly. Our team handles transport, packing
+            standards and paperwork, and stays in touch with the customer until
+            the cones are delivered and accepted.
+          </p>
+          <p>
+            Because we work closely with our spinning and dyeing companies, we
+            can quote with confidence on quality and delivery dates, and pass
+            customer feedback straight back to the people who make the yarn.
+          </p>
+          <p class="co-extra">
+            Our people are central to that record. Planners, packers and
+            customer coordinators are trained to handle every order the same
+            careful way, from booking to delivery. Regular briefings keep
+            everyone current on customer requirements and export rules.
+          </p>
+          <p class="co-extra">
+            We also invest steadily in our systems and space. Stock is tracked
+            by lot and shade, the warehouse is kept clean and dry, and packing
+            lines are upgraded as volumes grow, so large orders can be handled
+            without delay.
+          </p>
+        </div>
+        <div class="fac">
+          <div class="fimg shim">
+            <img
+              src="images/Company-Three-Facility.jpg"
+              alt=""
+              loading="lazy"
+              onerror="
+                var e = ['jpeg', 'png', 'webp'],
+                  k = +(this.dataset.n || 0);
+                if (k < e.length) {
+                  this.dataset.n = k + 1;
+                  this.src = 'images/Company-Three-Facility.' + e[k];
+                } else this.style.display = 'none';
+              "
+            />
+          </div>
+          <div class="fcard">
+            <div class="ftabs" role="tablist">
+              <button type="button" class="ft on">Facility</button
+              ><button type="button" class="ft">Head Contact</button>
+            </div>
+            <dl class="fp on">
+              <div>
+                <dt>Address</dt>
+                <dd>
+                  Building and street, Area,<br />City, State, India, PIN code
+                </dd>
+              </div>
+              <div>
+                <dt>Phone</dt>
+                <dd><a href="tel:+910000000000">+91 00000 00000</a></dd>
+              </div>
+              <div>
+                <dt>Email</dt>
+                <dd>
+                  <a href="mailto:hello@yourbrand.example"
+                    >hello@yourbrand.example</a
+                  >
+                </dd>
+              </div>
+            </dl>
+            <dl class="fp">
+              <div>
+                <dt>Name</dt>
+                <dd>Name Surname</dd>
+              </div>
+              <div>
+                <dt>Role</dt>
+                <dd>Head of Trading</dd>
+              </div>
+              <div>
+                <dt>Phone</dt>
+                <dd><a href="tel:+910000000000">+91 00000 00000</a></dd>
+              </div>
+              <div>
+                <dt>Email</dt>
+                <dd>
+                  <a href="mailto:hello@yourbrand.example"
+                    >hello@yourbrand.example</a
+                  >
+                </dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+      </section>
+      <!-- Facility Metrics  (#numbers) -->
+      <section id="numbers">
+        <h2>Facility Metrics</h2>
+        <ul class="nums">
+          <li>
+            <img src="icons/capacity.png" alt="" height="60" />
+            <div>
+              <b><span data-to="350">350</span>+</b>
+              <h3>Monthly Dispatch (MT)</h3>
+            </div>
+          </li>
+          <li>
+            <img src="icons/facilities.png" alt="" height="60" />
+            <div>
+              <b><span data-to="25">25</span>+</b>
+              <h3>Cities Served</h3>
+            </div>
+          </li>
+          <li>
+            <img src="icons/workforce.png" alt="" height="60" />
+            <div>
+              <b><span data-to="60">60</span>+</b>
+              <h3>People Employed</h3>
+            </div>
+          </li>
+          <li>
+            <img src="icons/years.png" alt="" height="60" />
+            <div>
+              <b><span data-to="12">12</span>+</b>
+              <h3>Years Of Operation</h3>
+            </div>
+          </li>
+        </ul>
+        <p class="note">Sample figures, to be replaced with verified data.</p>
+      </section>
+      <!-- What We Manufacture  (#co-prod) -->
+      <section id="co-prod">
+        <h2>What We Manufacture</h2>
+        <div class="tabs">
+          <div class="tsel" role="tablist">
+            <button type="button" class="tp on" data-i="0">
+              <b>01</b><span>Materials</span></button
+            ><button type="button" class="tp" data-i="1">
+              <b>02</b><span>Fabrics</span></button
+            ><button type="button" class="tp" data-i="2">
+              <b>03</b><span>Processes</span></button
+            ><button type="button" class="tp" data-i="3">
+              <b>04</b><span>Range</span>
+            </button>
+          </div>
+          <div class="tpans">
+            <div class="tpan on">
+              <div class="tphoto shim">
+                <img
+                  src="images/Company-Three-Product-1.jpg"
+                  alt=""
+                  loading="lazy"
+                  onerror="
+                    var e = ['jpeg', 'png', 'webp'],
+                      k = +(this.dataset.n || 0);
+                    if (k < e.length) {
+                      this.dataset.n = k + 1;
+                      this.src = 'images/Company-Three-Product-1.' + e[k];
+                    } else this.style.display = 'none';
+                  "
+                /><span class="tlab">01</span>
+              </div>
+              <div class="tbody">
+                <h3>Materials</h3>
+                <p>
+                  Yarn from our own group companies, plus approved partner mills
+                  for special requirements.
+                </p>
+                <ol class="chips">
+                  <li>Cotton</li>
+                  <li>Polyester</li>
+                  <li>Viscose</li>
+                  <li>Nylon</li>
+                  <li>Blends</li>
+                </ol>
+              </div>
+            </div>
+            <div class="tpan">
+              <div class="tphoto shim">
+                <img
+                  src="images/Company-Three-Product-2.jpg"
+                  alt=""
+                  loading="lazy"
+                  onerror="
+                    var e = ['jpeg', 'png', 'webp'],
+                      k = +(this.dataset.n || 0);
+                    if (k < e.length) {
+                      this.dataset.n = k + 1;
+                      this.src = 'images/Company-Three-Product-2.' + e[k];
+                    } else this.style.display = 'none';
+                  "
+                /><span class="tlab">02</span>
+              </div>
+              <div class="tbody">
+                <h3>Fabrics</h3>
+                <p>
+                  Yarn for knitting, weaving, embroidery, trims and technical
+                  textiles.
+                </p>
+                <ol class="chips">
+                  <li>Knitting</li>
+                  <li>Weaving</li>
+                  <li>Embroidery</li>
+                  <li>Trims</li>
+                  <li>Technical textiles</li>
+                </ol>
+              </div>
+            </div>
+            <div class="tpan">
+              <div class="tphoto shim">
+                <img
+                  src="images/Company-Three-Product-3.jpg"
+                  alt=""
+                  loading="lazy"
+                  onerror="
+                    var e = ['jpeg', 'png', 'webp'],
+                      k = +(this.dataset.n || 0);
+                    if (k < e.length) {
+                      this.dataset.n = k + 1;
+                      this.src = 'images/Company-Three-Product-3.' + e[k];
+                    } else this.style.display = 'none';
+                  "
+                /><span class="tlab">03</span>
+              </div>
+              <div class="tbody">
+                <h3>Processes</h3>
+                <p>
+                  From order to delivered cone, each step is planned and
+                  tracked.
+                </p>
+                <ol class="steps">
+                  <li>Order planning</li>
+                  <li>Quality check</li>
+                  <li>Packing</li>
+                  <li>Labelling</li>
+                  <li>Documentation</li>
+                  <li>Shipping</li>
+                </ol>
+              </div>
+            </div>
+            <div class="tpan">
+              <div class="tphoto shim">
+                <img
+                  src="images/Company-Three-Product-4.jpg"
+                  alt=""
+                  loading="lazy"
+                  onerror="
+                    var e = ['jpeg', 'png', 'webp'],
+                      k = +(this.dataset.n || 0);
+                    if (k < e.length) {
+                      this.dataset.n = k + 1;
+                      this.src = 'images/Company-Three-Product-4.' + e[k];
+                    } else this.style.display = 'none';
+                  "
+                /><span class="tlab">04</span>
+              </div>
+              <div class="tbody">
+                <h3>Range</h3>
+                <p>
+                  Raw white, dope dyed and dyed yarn across five fibre types.
+                </p>
+                <ol class="chips">
+                  <li>Raw white</li>
+                  <li>Dope dyed</li>
+                  <li>Dyed</li>
+                </ol>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Our Products  (#co-list) -->
+      <section id="co-list">
+        <h2>Our Products</h2>
+        <p class="rnote">
+          Each bar shows the range we make, measured on the scale of its own
+          group.
+        </p>
+        <div class="rgrid">
+          <article class="rc">
+            <header>
+              <h3>Polyester Yarn</h3>
+              <small>Denier</small>
+            </header>
+            <ul>
+              <li>
+                <span class="rl">Plain</span
+                ><span class="rb"><i style="left: 2.4%; width: 97.6%"></i></span
+                ><span class="rv2">60 – 2,500</span>
+              </li>
+              <li>
+                <span class="rl">Slub</span
+                ><span class="rb"><i style="left: 4.4%; width: 95.6%"></i></span
+                ><span class="rv2">110 – 2,500</span>
+              </li>
+              <li>
+                <span class="rl">T&T</span
+                ><span class="rb"><i style="left: 2.4%; width: 57.6%"></i></span
+                ><span class="rv2">60 – 1,500</span>
+              </li>
+              <li>
+                <span class="rl">Dark slub</span
+                ><span class="rb"><i style="left: 4.4%; width: 55.6%"></i></span
+                ><span class="rv2">110 – 1,500</span>
+              </li>
+              <li>
+                <span class="rl">Neps</span
+                ><span class="rb"><i style="left: 4.4%; width: 55.6%"></i></span
+                ><span class="rv2">110 – 1,500</span>
+              </li>
+              <li>
+                <span class="rl">Long slub</span
+                ><span class="rb"><i style="left: 4.4%; width: 95.6%"></i></span
+                ><span class="rv2">110 – 2,500</span>
+              </li>
+            </ul>
+            <!-- ===== Footer (same markup on every page) ===== -->
+            <footer><span>0</span><span>2,500</span></footer>
+          </article>
+          <article class="rc">
+            <header>
+              <h3>Nylon Yarn</h3>
+              <small>Denier</small>
+            </header>
+            <ul>
+              <li>
+                <span class="rl">Plain</span
+                ><span class="rb"><i style="left: 17.5%; width: 80%"></i></span
+                ><span class="rv2">70 – 390</span>
+              </li>
+              <li>
+                <span class="rl">Slub</span
+                ><span class="rb"><i style="left: 17.5%; width: 80%"></i></span
+                ><span class="rv2">70 – 390</span>
+              </li>
+              <li>
+                <span class="rl">Neps</span
+                ><span class="rb"><i style="left: 35%; width: 62.5%"></i></span
+                ><span class="rv2">140 – 390</span>
+              </li>
+              <li>
+                <span class="rl">Long slub</span
+                ><span class="rb"><i style="left: 35%; width: 62.5%"></i></span
+                ><span class="rv2">140 – 390</span>
+              </li>
+            </ul>
+            <footer><span>0</span><span>400</span></footer>
+          </article>
+          <article class="rc">
+            <header>
+              <h3>Viscose Yarn</h3>
+              <small>Denier</small>
+            </header>
+            <ul>
+              <li>
+                <span class="rl">Plain</span
+                ><span class="rb"
+                  ><i style="left: 18.8%; width: 71.2%"></i></span
+                ><span class="rv2">75 – 360</span>
+              </li>
+              <li>
+                <span class="rl">Slub</span
+                ><span class="rb"
+                  ><i style="left: 37.5%; width: 52.5%"></i></span
+                ><span class="rv2">150 – 360</span>
+              </li>
+            </ul>
+            <footer><span>0</span><span>400</span></footer>
+          </article>
+        </div>
+      </section>
+      <!-- Our Infrastructure  (#co-infra) -->
+      <section id="co-infra">
+        <h2>Our Infrastructure</h2>
+        <div class="mgrid2">
+          <article class="mc2">
+            <div class="mphoto shim">
+              <img
+                src="images/Company-Three-Machine-1.jpg"
+                alt=""
+                loading="lazy"
+                onerror="
+                  var e = ['jpeg', 'png', 'webp'],
+                    k = +(this.dataset.n || 0);
+                  if (k < e.length) {
+                    this.dataset.n = k + 1;
+                    this.src = 'images/Company-Three-Machine-1.' + e[k];
+                  } else this.style.display = 'none';
+                "
+              /><span class="mqty">x 6</span>
+            </div>
+            <h3>Packing Lines</h3>
+            <p>
+              Cones are counted, wrapped and boxed in cartons or on pallets as
+              the customer requires.
+            </p>
+            <dl>
+              <div>
+                <dt>Output</dt>
+                <dd>12 tonnes a day</dd>
+              </div>
+              <div>
+                <dt>Packing</dt>
+                <dd>Carton, pallet, export</dd>
+              </div>
+              <div>
+                <dt>Labelling</dt>
+                <dd>Lot and shade</dd>
+              </div>
+            </dl>
+          </article>
+          <article class="mc2">
+            <div class="mphoto shim">
+              <img
+                src="images/Company-Three-Machine-2.jpg"
+                alt=""
+                loading="lazy"
+                onerror="
+                  var e = ['jpeg', 'png', 'webp'],
+                    k = +(this.dataset.n || 0);
+                  if (k < e.length) {
+                    this.dataset.n = k + 1;
+                    this.src = 'images/Company-Three-Machine-2.' + e[k];
+                  } else this.style.display = 'none';
+                "
+              /><span class="mqty">x 10</span>
+            </div>
+            <h3>Rewinding And Winding</h3>
+            <p>
+              Yarn is rewound on request to meet cone weight and package type
+              needs.
+            </p>
+            <dl>
+              <div>
+                <dt>Heads</dt>
+                <dd>100</dd>
+              </div>
+              <div>
+                <dt>Cone weight</dt>
+                <dd>0.5 to 3.0 kg</dd>
+              </div>
+              <div>
+                <dt>Types</dt>
+                <dd>Parallel, tapered</dd>
+              </div>
+            </dl>
+          </article>
+          <article class="mc2">
+            <div class="mphoto shim">
+              <img
+                src="images/Company-Three-Machine-3.jpg"
+                alt=""
+                loading="lazy"
+                onerror="
+                  var e = ['jpeg', 'png', 'webp'],
+                    k = +(this.dataset.n || 0);
+                  if (k < e.length) {
+                    this.dataset.n = k + 1;
+                    this.src = 'images/Company-Three-Machine-3.' + e[k];
+                  } else this.style.display = 'none';
+                "
+              /><span class="mqty">x 3</span>
+            </div>
+            <h3>Warehouse And Stock</h3>
+            <p>
+              Yarn is stored by count and shade in a dry, clean and
+              well-organised warehouse.
+            </p>
+            <dl>
+              <div>
+                <dt>Capacity</dt>
+                <dd>00,000 sq ft</dd>
+              </div>
+              <div>
+                <dt>Racking</dt>
+                <dd>Palletised</dd>
+              </div>
+              <div>
+                <dt>Tracking</dt>
+                <dd>By lot</dd>
+              </div>
+            </dl>
+          </article>
+        </div>
+        <dl class="istats">
+          <div>
+            <dd>00,000 sq ft</dd>
+            <dt>Warehouse Area</dt>
+          </div>
+          <div>
+            <dd>000</dd>
+            <dt>Dispatches A Month</dt>
+          </div>
+          <div>
+            <dd>00</dd>
+            <dt>Countries Served</dt>
+          </div>
+          <div>
+            <dd>00%</dd>
+            <dt>On-Time Delivery</dt>
+          </div>
+        </dl>
+      </section>
+      <!-- How The Floor Runs  (#co-proc) -->
+      <section id="co-proc">
+        <div class="pwrap">
+          <aside class="pside">
+            <small>Company Three</small>
+            <h2>How The Floor Runs</h2>
+            <p>
+              Company Three connects our mills to the customer. Every order
+              moves through a fixed sequence of planning, checking, packing and
+              documentation, so the right yarn reaches the right buyer on the
+              promised date, with the paperwork ready.
+            </p>
+            <div class="pcount">
+              <b>7</b><span>stages from start to finish</span>
+            </div>
+          </aside>
+          <ol class="ptl">
+            <li>
+              <span class="tn">01</span>
+              <div class="tb">
+                <h3>Enquiry</h3>
+                <p>
+                  The requirement is noted, including count, shade and quantity,
+                  and a quote with a delivery date is prepared for the customer.
+                </p>
+                <div class="tm2">
+                  <span><em>Machine</em>Sales desk</span
+                  ><span><em>Spec</em>Quote in 24 hours</span>
+                </div>
+              </div>
+            </li>
+            <li>
+              <span class="tn">02</span>
+              <div class="tb">
+                <h3>Sampling</h3>
+                <p>
+                  Samples are drawn from stock or from a trial lot and sent for
+                  approval, and the customer’s comments are recorded against the
+                  order.
+                </p>
+                <div class="tm2">
+                  <span><em>Machine</em>Sample room</span
+                  ><span><em>Spec</em>Ready in 3 to 5 days</span>
+                </div>
+              </div>
+            </li>
+            <li>
+              <span class="tn">03</span>
+              <div class="tb">
+                <h3>Order Planning</h3>
+                <p>
+                  Planners match the confirmed order to ready stock or to
+                  production at our spinning and dyeing companies, and fix the
+                  dispatch date.
+                </p>
+                <div class="tm2">
+                  <span><em>Machine</em>Planning team</span
+                  ><span><em>Spec</em>Daily review</span>
+                </div>
+              </div>
+            </li>
+            <li>
+              <span class="tn">04</span>
+              <div class="tb">
+                <h3>Quality Check</h3>
+                <p>
+                  Each lot is tested for count, strength and shade before it is
+                  packed, and a report is attached to the lot record.
+                </p>
+                <div class="tm2">
+                  <span><em>Machine</em>Testing lab</span
+                  ><span><em>Spec</em>Per-lot report</span>
+                </div>
+              </div>
+            </li>
+            <li>
+              <span class="tn">05</span>
+              <div class="tb">
+                <h3>Packing</h3>
+                <p>
+                  Cones are counted, wrapped and packed in cartons or on
+                  pallets, and labelled by count, shade and lot for easy
+                  tracing.
+                </p>
+                <div class="tm2">
+                  <span><em>Machine</em>Packing lines</span
+                  ><span><em>Spec</em>12 tonnes a day</span>
+                </div>
+              </div>
+            </li>
+            <li>
+              <span class="tn">06</span>
+              <div class="tb">
+                <h3>Documentation</h3>
+                <p>
+                  Invoices, packing lists and export papers are prepared and
+                  checked so that the consignment clears customs without delay.
+                </p>
+                <div class="tm2">
+                  <span><em>Machine</em>Export desk</span
+                  ><span><em>Spec</em>Same day</span>
+                </div>
+              </div>
+            </li>
+            <li>
+              <span class="tn">07</span>
+              <div class="tb">
+                <h3>Dispatch</h3>
+                <p>
+                  Goods are loaded with approved transporters and followed until
+                  delivery, and the customer is kept informed along the way.
+                </p>
+                <div class="tm2">
+                  <span><em>Machine</em>Logistics partners</span
+                  ><span><em>Spec</em>Tracked end to end</span>
+                </div>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </section>
+      <!-- Inside Our Facility  (#co-gal) -->
+      <section id="co-gal">
+        <h2>Inside Our Facility</h2>
+        <div class="g12">
+          <div class="gi2 shim">
+            <img
+              src="images/Company-Three-Gallery-1.jpg"
+              alt=""
+              loading="lazy"
+              onerror="
+                var e = ['jpeg', 'png', 'webp'],
+                  k = +(this.dataset.n || 0);
+                if (k < e.length) {
+                  this.dataset.n = k + 1;
+                  this.src = 'images/Company-Three-Gallery-1.' + e[k];
+                } else this.style.display = 'none';
+              "
+            />
+          </div>
+          <div class="gi2 shim">
+            <img
+              src="images/Company-Three-Gallery-2.jpg"
+              alt=""
+              loading="lazy"
+              onerror="
+                var e = ['jpeg', 'png', 'webp'],
+                  k = +(this.dataset.n || 0);
+                if (k < e.length) {
+                  this.dataset.n = k + 1;
+                  this.src = 'images/Company-Three-Gallery-2.' + e[k];
+                } else this.style.display = 'none';
+              "
+            />
+          </div>
+          <div class="gi2 shim">
+            <img
+              src="images/Company-Three-Gallery-3.jpg"
+              alt=""
+              loading="lazy"
+              onerror="
+                var e = ['jpeg', 'png', 'webp'],
+                  k = +(this.dataset.n || 0);
+                if (k < e.length) {
+                  this.dataset.n = k + 1;
+                  this.src = 'images/Company-Three-Gallery-3.' + e[k];
+                } else this.style.display = 'none';
+              "
+            />
+          </div>
+          <div class="gi2 shim">
+            <img
+              src="images/Company-Three-Gallery-4.jpg"
+              alt=""
+              loading="lazy"
+              onerror="
+                var e = ['jpeg', 'png', 'webp'],
+                  k = +(this.dataset.n || 0);
+                if (k < e.length) {
+                  this.dataset.n = k + 1;
+                  this.src = 'images/Company-Three-Gallery-4.' + e[k];
+                } else this.style.display = 'none';
+              "
+            />
+          </div>
+          <div class="gi2 shim">
+            <img
+              src="images/Company-Three-Gallery-5.jpg"
+              alt=""
+              loading="lazy"
+              onerror="
+                var e = ['jpeg', 'png', 'webp'],
+                  k = +(this.dataset.n || 0);
+                if (k < e.length) {
+                  this.dataset.n = k + 1;
+                  this.src = 'images/Company-Three-Gallery-5.' + e[k];
+                } else this.style.display = 'none';
+              "
+            />
+          </div>
+          <div class="gi2 shim">
+            <img
+              src="images/Company-Three-Gallery-6.jpg"
+              alt=""
+              loading="lazy"
+              onerror="
+                var e = ['jpeg', 'png', 'webp'],
+                  k = +(this.dataset.n || 0);
+                if (k < e.length) {
+                  this.dataset.n = k + 1;
+                  this.src = 'images/Company-Three-Gallery-6.' + e[k];
+                } else this.style.display = 'none';
+              "
+            />
+          </div>
+          <div class="gi2 shim">
+            <img
+              src="images/Company-Three-Gallery-7.jpg"
+              alt=""
+              loading="lazy"
+              onerror="
+                var e = ['jpeg', 'png', 'webp'],
+                  k = +(this.dataset.n || 0);
+                if (k < e.length) {
+                  this.dataset.n = k + 1;
+                  this.src = 'images/Company-Three-Gallery-7.' + e[k];
+                } else this.style.display = 'none';
+              "
+            />
+          </div>
+          <div class="gi2 shim">
+            <img
+              src="images/Company-Three-Gallery-8.jpg"
+              alt=""
+              loading="lazy"
+              onerror="
+                var e = ['jpeg', 'png', 'webp'],
+                  k = +(this.dataset.n || 0);
+                if (k < e.length) {
+                  this.dataset.n = k + 1;
+                  this.src = 'images/Company-Three-Gallery-8.' + e[k];
+                } else this.style.display = 'none';
+              "
+            />
+          </div>
+          <div class="gi2 shim">
+            <img
+              src="images/Company-Three-Gallery-9.jpg"
+              alt=""
+              loading="lazy"
+              onerror="
+                var e = ['jpeg', 'png', 'webp'],
+                  k = +(this.dataset.n || 0);
+                if (k < e.length) {
+                  this.dataset.n = k + 1;
+                  this.src = 'images/Company-Three-Gallery-9.' + e[k];
+                } else this.style.display = 'none';
+              "
+            />
+          </div>
+          <div class="gi2 shim">
+            <img
+              src="images/Company-Three-Gallery-10.jpg"
+              alt=""
+              loading="lazy"
+              onerror="
+                var e = ['jpeg', 'png', 'webp'],
+                  k = +(this.dataset.n || 0);
+                if (k < e.length) {
+                  this.dataset.n = k + 1;
+                  this.src = 'images/Company-Three-Gallery-10.' + e[k];
+                } else this.style.display = 'none';
+              "
+            />
+          </div>
+          <div class="gi2 shim">
+            <img
+              src="images/Company-Three-Gallery-11.jpg"
+              alt=""
+              loading="lazy"
+              onerror="
+                var e = ['jpeg', 'png', 'webp'],
+                  k = +(this.dataset.n || 0);
+                if (k < e.length) {
+                  this.dataset.n = k + 1;
+                  this.src = 'images/Company-Three-Gallery-11.' + e[k];
+                } else this.style.display = 'none';
+              "
+            />
+          </div>
+          <div class="gi2 shim">
+            <img
+              src="images/Company-Three-Gallery-12.jpg"
+              alt=""
+              loading="lazy"
+              onerror="
+                var e = ['jpeg', 'png', 'webp'],
+                  k = +(this.dataset.n || 0);
+                if (k < e.length) {
+                  this.dataset.n = k + 1;
+                  this.src = 'images/Company-Three-Gallery-12.' + e[k];
+                } else this.style.display = 'none';
+              "
+            />
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="foot" id="contact">
+      <div class="foot-top">
+        <h2>
+          For Discussing Custom Yarn Requirement Queries, Sample Requests, Or
+          Any Specific Inquiries. We Are Here For You.
+        </h2>
+        <a
+          class="qlink"
+          href="mailto:hello@yourbrand.example?subject=Quote request"
+          >Get a Quote <span aria-hidden="true">→</span></a
+        >
+      </div>
+      <div class="foot-grid">
+        <div class="brandcol">
+          <b
+            ><svg
+              width="52"
+              height="52"
+              viewBox="0 0 36 36"
+              fill="none"
+              stroke="#e50914"
+              stroke-width="2"
+              stroke-linecap="round"
+              aria-hidden="true"
+            >
+              <path
+                d="M9 31V10c0-9 18-7 18-1M9 18h13M5 26c8-9 18 8 27-3"
+              /></svg
+            >filora</b
+          ><span class="since">since 0000</span>
+          <ul class="reachlist">
+            <li>
+              <i class="fa-solid fa-location-dot" aria-hidden="true"></i
+              ><span
+                >Building and street, Area, City,<br />State, India, PIN
+                code</span
+              >
+            </li>
+            <li>
+              <i class="fa-solid fa-phone" aria-hidden="true"></i
+              ><a href="tel:+910000000000">+91 00000 00000</a>
+            </li>
+            <li>
+              <i class="fa-solid fa-envelope" aria-hidden="true"></i
+              ><a href="mailto:hello@yourbrand.example"
+                >hello@yourbrand.example</a
+              >
+            </li>
+          </ul>
+        </div>
+        <nav aria-label="Products">
+          <h3>Products</h3>
+          <ul>
+            <li><a href="products.html#cotton">Cotton Yarn</a></li>
+            <li><a href="products.html#polyester">Polyester Yarn</a></li>
+            <li><a href="products.html#viscose">Viscose Yarn</a></li>
+            <li><a href="products.html#blends">Blended Yarn</a></li>
+            <li><a href="products.html#nylon">Nylon Yarn</a></li>
+          </ul>
+        </nav>
+        <nav aria-label="About Us">
+          <h3>About Us</h3>
+          <ul>
+            <li><a href="group-companies.html">Group Companies</a></li>
+            <li><a href="about.html#journey">History</a></li>
+            <li><a href="people.html">People</a></li>
+          </ul>
+        </nav>
+        <nav aria-label="Infrastructure">
+          <h3>Infrastructure</h3>
+          <ul>
+            <li><a href="machinery-quality.html">Manufacturing</a></li>
+            <li><a href="machinery-quality.html#mq-machinery">Machinery</a></li>
+            <li><a href="capacity-rd.html#pc-capacity">Capacity</a></li>
+            <li>
+              <a href="machinery-quality.html#quality">Quality Control</a>
+            </li>
+            <li><a href="capacity-rd.html#rd">R&amp;D</a></li>
+            <li><a href="certifications.html">Certifications</a></li>
+          </ul>
+        </nav>
+        <nav aria-label="Other Links">
+          <h3>Other Links</h3>
+          <ul>
+            <li><a href="csr.html">CSR</a></li>
+            <li><a href="blogs.html">Blogs</a></li>
+            <li><a href="privacy-policy.html">Privacy Policy</a></li>
+            <li><a href="terms-of-service.html">Terms &amp; Service</a></li>
+            <li><a href="mailto:hello@yourbrand.example">Contact Us</a></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="foot-base">
+        <span>© 2026 Filora. All rights reserved.</span>
+        <div class="social">
+          <a
+            href="https://wa.me/910000000000"
+            aria-label="WhatsApp"
+            target="_blank"
+            rel="noopener"
+            ><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></a
+          ><a
+            href="https://youtube.com/"
+            aria-label="YouTube"
+            target="_blank"
+            rel="noopener"
+            ><i class="fa-brands fa-youtube" aria-hidden="true"></i></a
+          ><a
+            href="https://instagram.com/"
+            aria-label="Instagram"
+            target="_blank"
+            rel="noopener"
+            ><i class="fa-brands fa-instagram" aria-hidden="true"></i></a
+          ><a
+            href="https://linkedin.com/"
+            aria-label="LinkedIn"
+            target="_blank"
+            rel="noopener"
+            ><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></a
+          ><a
+            href="https://x.com/"
+            aria-label="X"
+            target="_blank"
+            rel="noopener"
+            ><i class="fa-brands fa-x-twitter" aria-hidden="true"></i></a
+          ><a
+            href="https://facebook.com/"
+            aria-label="Facebook"
+            target="_blank"
+            rel="noopener"
+            ><i class="fa-brands fa-facebook-f" aria-hidden="true"></i
+          ></a>
+        </div>
+        <span class="made"
+          ><svg
+            width="20"
+            height="20"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="#e50914"
+            stroke-width="1.5"
+            stroke-linecap="round"
+            aria-hidden="true"
+          >
+            <path
+              d="M12 1v22M12 5c-7 4-7 10 0 14 7-4 7-10 0-14M7 10l10 3M7.5 13.5l9 2.500M8 7.500l9 2.500"
+            /></svg
+          >Spindled Together By BS Studios</span
+        >
+      </div>
+    </footer>
+    <!-- ===== Scripts ===== -->
+    <script src="nav.js"></script>
+    <script src="company.js"></script>
+  </body>
+</html>

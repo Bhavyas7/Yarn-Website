@@ -1,0 +1,685 @@
+<!doctype html>
+<!--
+  About | Filora
+
+  Shared styles : styles.css
+  Page styles   : (none)
+  Scripts       : nav.js, about.js
+
+  Sections, top to bottom:
+    #ab-hero         About Us
+    #ab-co           About The Company
+    #journey         Over The Years
+    #ab-purpose      What Keeps Us Going
+    #vm              VISION
+    #team            Meet The Team
+    #ab-gal          Our Gallery
+-->
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>About | Filora</title>
+    <link rel="icon" href="favicon.ico" sizes="any" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@200;300;400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+  </head>
+  <body class="p-about">
+    <!-- ===== Page content ===== -->
+    <main>
+      <!-- About Us  (#ab-hero) -->
+      <section id="ab-hero" aria-label="About Us">
+        <img
+          src="images/About-Hero.jpg"
+          alt="Our facility"
+          loading="lazy"
+          onerror="
+            var e = ['jpeg', 'png', 'webp'],
+              k = +(this.dataset.n || 0);
+            if (k < e.length) {
+              this.dataset.n = k + 1;
+              this.src = 'images/About-Hero.' + e[k];
+            } else this.style.display = 'none';
+          "
+        />
+        <h1>About Us</h1>
+      </section>
+      <!-- About The Company  (#ab-co) -->
+      <section id="ab-co">
+        <h2>About The Company</h2>
+        <p class="ab-lead">
+          We are a clothing-yarn manufacturer built around steady quality and
+          honest dealing. From one small spinning unit we have grown into a
+          group of three companies that spin, dye and trade yarn for garment
+          makers. Our aim is simple: the right shade, the right count and the
+          right delivery date, lot after lot, for every customer we serve.
+        </p>
+        <div class="ab-cols">
+          <div>
+            <p>
+              <b>Company One</b> is our spinning unit. It turns fibre into fine,
+              even yarn on modern machines, with every lot tested for strength
+              and count before it moves to the next stage. The unit runs round
+              the clock to keep supply steady for weavers and knitters.
+            </p>
+          </div>
+          <div>
+            <p>
+              <b>Company Two</b> is our dyeing house. It colours yarn on the
+              package with controlled recipes, so a shade approved once can be
+              matched again in later orders. Water is treated and reused on
+              site, and every batch is checked against the approved sample.
+            </p>
+          </div>
+          <div>
+            <p>
+              <b>Company Three</b> looks after trading and exports. It plans
+              orders, packs and ships to buyers in India and overseas, and keeps
+              customers informed from booking to delivery. It is also the first
+              point of contact for samples and new requirements.
+            </p>
+          </div>
+        </div>
+      </section>
+      <!-- Over The Years  (#journey) -->
+      <section id="journey">
+        <h2>Over The Years</h2>
+        <p class="lede">
+          From one small unit to a group of three companies, this is how we
+          grew, year by year. Every step added capacity, colour range or care
+          for the people who buy our yarn.
+        </p>
+        <div class="jwrap">
+          <button
+            type="button"
+            class="jbtn jprev"
+            aria-label="Previous year"
+          ></button>
+          <div class="jtrack">
+            <article class="jitem">
+              <b class="yr">2005</b>
+              <h3>Beginning</h3>
+              <p>Started production with one small spinning unit.</p>
+            </article>
+            <article class="jitem">
+              <b class="yr">2008</b>
+              <h3>First expansion</h3>
+              <p>Added machines and a second shift to meet demand.</p>
+            </article>
+            <article class="jitem">
+              <b class="yr">2010</b>
+              <h3>Dyeing in-house</h3>
+              <p>Began colouring yarn in our own dye house.</p>
+            </article>
+            <article class="jitem">
+              <b class="yr">2013</b>
+              <h3>New markets</h3>
+              <p>Opened supply to buyers beyond the home region.</p>
+            </article>
+            <article class="jitem">
+              <b class="yr">2015</b>
+              <h3>Capacity growth</h3>
+              <p>Doubled spinning capacity with newer machines.</p>
+            </article>
+            <article class="jitem">
+              <b class="yr">2018</b>
+              <h3>Quality systems</h3>
+              <p>Introduced lot testing and shade approval.</p>
+            </article>
+            <article class="jitem">
+              <b class="yr">2020</b>
+              <h3>Staying steady</h3>
+              <p>Kept the mills running and customers supplied.</p>
+            </article>
+            <article class="jitem">
+              <b class="yr">2023</b>
+              <h3>Sustainability</h3>
+              <p>Started recycling water and tracking energy use.</p>
+            </article>
+            <article class="jitem">
+              <b class="yr">2026</b>
+              <h3>Today</h3>
+              <p>Three companies working as one yarn group.</p>
+            </article>
+          </div>
+          <button
+            type="button"
+            class="jbtn jnext"
+            aria-label="Next year"
+          ></button>
+        </div>
+        <div class="jcta">
+          <a class="plink" href="#team"
+            >People Who Made It Happen <span aria-hidden="true">→</span></a
+          >
+        </div>
+      </section>
+      <!-- What Keeps Us Going  (#ab-purpose) -->
+      <section id="ab-purpose">
+        <div class="ab-pl">
+          <h2>What Keeps Us Going</h2>
+          <p>
+            We make yarn because clothing starts with it. Every cone that leaves
+            our mill is a promise to the people who weave, knit and wear it, so
+            we keep our standards high and our word simple.
+          </p>
+          <p>
+            Behind that promise are people and machines that run every day,
+            improve a little each year and take pride in work that does not need
+            to be redone. That steady effort is what keeps us going, and what we
+            want our customers to rely on.
+          </p>
+          <a class="plink" href="#team"
+            >Meet The Team <span aria-hidden="true">→</span></a
+          >
+        </div>
+        <figure class="ab-engine">
+          <div class="ab-eimg shim">
+            <img
+              src="images/About-Engine.jpg"
+              alt="Our engine"
+              loading="lazy"
+              onerror="
+                var e = ['jpeg', 'png', 'webp'],
+                  k = +(this.dataset.n || 0);
+                if (k < e.length) {
+                  this.dataset.n = k + 1;
+                  this.src = 'images/About-Engine.' + e[k];
+                } else this.style.display = 'none';
+              "
+            />
+          </div>
+          <figcaption>Our Engine</figcaption>
+        </figure>
+      </section>
+      <!-- VISION  (#vm) -->
+      <section id="vm">
+        <div class="vmin">
+          <div class="vm">
+            <div>
+              <h2 class="hollow">VISION</h2>
+              <p>
+                To be the most trusted name in coloured yarn, known for
+                consistent shades, dependable delivery and fair dealing. We want
+                every buyer to feel that their yarn was made with care, from the
+                first fibre to the final cone.
+              </p>
+            </div>
+            <div>
+              <h2 class="hollow">MISSION</h2>
+              <p>
+                To become the number one yarn maker by market share in the
+                industry. We will get there by investing in better machines and
+                people, keeping quality steady lot after lot, and growing
+                together with the garment makers we supply.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Meet The Team  (#team) -->
+      <section id="team">
+        <h2>Meet The Team</h2>
+        <p class="ab-lead">
+          The people behind the yarn come from the spinning floor, the dye
+          house, the laboratory and the sales desk. Many have been with us for
+          years, and together they decide how we run, what we invest in and how
+          we treat our customers. Here are the people who lead the work every
+          day.
+        </p>
+        <div class="tmwrap">
+          <div class="tmtrack">
+            <article class="tm">
+              <div class="tm-i shim">
+                <img
+                  src="images/Team-1.jpg"
+                  alt="Name Surname"
+                  loading="lazy"
+                  onerror="
+                    var e = ['jpeg', 'png', 'webp'],
+                      k = +(this.dataset.n || 0);
+                    if (k < e.length) {
+                      this.dataset.n = k + 1;
+                      this.src = 'images/Team-1.' + e[k];
+                    } else this.style.display = 'none';
+                  "
+                /><span class="pos"><i></i>Chairman</span>
+              </div>
+              <h3>Name Surname</h3>
+            </article>
+            <article class="tm">
+              <div class="tm-i shim">
+                <img
+                  src="images/Team-2.jpg"
+                  alt="Name Surname"
+                  loading="lazy"
+                  onerror="
+                    var e = ['jpeg', 'png', 'webp'],
+                      k = +(this.dataset.n || 0);
+                    if (k < e.length) {
+                      this.dataset.n = k + 1;
+                      this.src = 'images/Team-2.' + e[k];
+                    } else this.style.display = 'none';
+                  "
+                /><span class="pos"><i></i>Managing Director</span>
+              </div>
+              <h3>Name Surname</h3>
+            </article>
+            <article class="tm">
+              <div class="tm-i shim">
+                <img
+                  src="images/Team-3.jpg"
+                  alt="Name Surname"
+                  loading="lazy"
+                  onerror="
+                    var e = ['jpeg', 'png', 'webp'],
+                      k = +(this.dataset.n || 0);
+                    if (k < e.length) {
+                      this.dataset.n = k + 1;
+                      this.src = 'images/Team-3.' + e[k];
+                    } else this.style.display = 'none';
+                  "
+                /><span class="pos"><i></i>Director</span>
+              </div>
+              <h3>Name Surname</h3>
+            </article>
+            <article class="tm">
+              <div class="tm-i shim">
+                <img
+                  src="images/Team-4.jpg"
+                  alt="Name Surname"
+                  loading="lazy"
+                  onerror="
+                    var e = ['jpeg', 'png', 'webp'],
+                      k = +(this.dataset.n || 0);
+                    if (k < e.length) {
+                      this.dataset.n = k + 1;
+                      this.src = 'images/Team-4.' + e[k];
+                    } else this.style.display = 'none';
+                  "
+                /><span class="pos"><i></i>Director</span>
+              </div>
+              <h3>Name Surname</h3>
+            </article>
+            <article class="tm">
+              <div class="tm-i shim">
+                <img
+                  src="images/Team-5.jpg"
+                  alt="Name Surname"
+                  loading="lazy"
+                  onerror="
+                    var e = ['jpeg', 'png', 'webp'],
+                      k = +(this.dataset.n || 0);
+                    if (k < e.length) {
+                      this.dataset.n = k + 1;
+                      this.src = 'images/Team-5.' + e[k];
+                    } else this.style.display = 'none';
+                  "
+                /><span class="pos"><i></i>Head of Spinning</span>
+              </div>
+              <h3>Name Surname</h3>
+            </article>
+            <article class="tm">
+              <div class="tm-i shim">
+                <img
+                  src="images/Team-6.jpg"
+                  alt="Name Surname"
+                  loading="lazy"
+                  onerror="
+                    var e = ['jpeg', 'png', 'webp'],
+                      k = +(this.dataset.n || 0);
+                    if (k < e.length) {
+                      this.dataset.n = k + 1;
+                      this.src = 'images/Team-6.' + e[k];
+                    } else this.style.display = 'none';
+                  "
+                /><span class="pos"><i></i>Head of Dyeing</span>
+              </div>
+              <h3>Name Surname</h3>
+            </article>
+            <article class="tm">
+              <div class="tm-i shim">
+                <img
+                  src="images/Team-7.jpg"
+                  alt="Name Surname"
+                  loading="lazy"
+                  onerror="
+                    var e = ['jpeg', 'png', 'webp'],
+                      k = +(this.dataset.n || 0);
+                    if (k < e.length) {
+                      this.dataset.n = k + 1;
+                      this.src = 'images/Team-7.' + e[k];
+                    } else this.style.display = 'none';
+                  "
+                /><span class="pos"><i></i>Quality Lead</span>
+              </div>
+              <h3>Name Surname</h3>
+            </article>
+            <article class="tm">
+              <div class="tm-i shim">
+                <img
+                  src="images/Team-8.jpg"
+                  alt="Name Surname"
+                  loading="lazy"
+                  onerror="
+                    var e = ['jpeg', 'png', 'webp'],
+                      k = +(this.dataset.n || 0);
+                    if (k < e.length) {
+                      this.dataset.n = k + 1;
+                      this.src = 'images/Team-8.' + e[k];
+                    } else this.style.display = 'none';
+                  "
+                /><span class="pos"><i></i>Head of Sales</span>
+              </div>
+              <h3>Name Surname</h3>
+            </article>
+          </div>
+          <div class="tmbtns">
+            <button
+              type="button"
+              class="tmb tprev"
+              aria-label="Previous"
+            ></button
+            ><button type="button" class="tmb tnext" aria-label="Next"></button>
+          </div>
+        </div>
+      </section>
+      <!-- Our Gallery  (#ab-gal) -->
+      <section id="ab-gal">
+        <h2>Our Gallery</h2>
+        <div class="gimgs">
+          <div class="gi shim">
+            <img
+              src="images/About-Gallery-1.jpg"
+              alt=""
+              loading="lazy"
+              onerror="
+                var e = ['jpeg', 'png', 'webp'],
+                  k = +(this.dataset.n || 0);
+                if (k < e.length) {
+                  this.dataset.n = k + 1;
+                  this.src = 'images/About-Gallery-1.' + e[k];
+                } else this.style.display = 'none';
+              "
+            />
+          </div>
+          <div class="gi shim">
+            <img
+              src="images/About-Gallery-2.jpg"
+              alt=""
+              loading="lazy"
+              onerror="
+                var e = ['jpeg', 'png', 'webp'],
+                  k = +(this.dataset.n || 0);
+                if (k < e.length) {
+                  this.dataset.n = k + 1;
+                  this.src = 'images/About-Gallery-2.' + e[k];
+                } else this.style.display = 'none';
+              "
+            />
+          </div>
+          <div class="gi shim">
+            <img
+              src="images/About-Gallery-3.jpg"
+              alt=""
+              loading="lazy"
+              onerror="
+                var e = ['jpeg', 'png', 'webp'],
+                  k = +(this.dataset.n || 0);
+                if (k < e.length) {
+                  this.dataset.n = k + 1;
+                  this.src = 'images/About-Gallery-3.' + e[k];
+                } else this.style.display = 'none';
+              "
+            />
+          </div>
+          <div class="gi shim">
+            <img
+              src="images/About-Gallery-4.jpg"
+              alt=""
+              loading="lazy"
+              onerror="
+                var e = ['jpeg', 'png', 'webp'],
+                  k = +(this.dataset.n || 0);
+                if (k < e.length) {
+                  this.dataset.n = k + 1;
+                  this.src = 'images/About-Gallery-4.' + e[k];
+                } else this.style.display = 'none';
+              "
+            />
+          </div>
+          <div class="gi shim">
+            <img
+              src="images/About-Gallery-5.jpg"
+              alt=""
+              loading="lazy"
+              onerror="
+                var e = ['jpeg', 'png', 'webp'],
+                  k = +(this.dataset.n || 0);
+                if (k < e.length) {
+                  this.dataset.n = k + 1;
+                  this.src = 'images/About-Gallery-5.' + e[k];
+                } else this.style.display = 'none';
+              "
+            />
+          </div>
+          <div class="gi shim">
+            <img
+              src="images/About-Gallery-6.jpg"
+              alt=""
+              loading="lazy"
+              onerror="
+                var e = ['jpeg', 'png', 'webp'],
+                  k = +(this.dataset.n || 0);
+                if (k < e.length) {
+                  this.dataset.n = k + 1;
+                  this.src = 'images/About-Gallery-6.' + e[k];
+                } else this.style.display = 'none';
+              "
+            />
+          </div>
+          <div class="gi shim">
+            <img
+              src="images/About-Gallery-7.jpg"
+              alt=""
+              loading="lazy"
+              onerror="
+                var e = ['jpeg', 'png', 'webp'],
+                  k = +(this.dataset.n || 0);
+                if (k < e.length) {
+                  this.dataset.n = k + 1;
+                  this.src = 'images/About-Gallery-7.' + e[k];
+                } else this.style.display = 'none';
+              "
+            />
+          </div>
+          <div class="gi shim">
+            <img
+              src="images/About-Gallery-8.jpg"
+              alt=""
+              loading="lazy"
+              onerror="
+                var e = ['jpeg', 'png', 'webp'],
+                  k = +(this.dataset.n || 0);
+                if (k < e.length) {
+                  this.dataset.n = k + 1;
+                  this.src = 'images/About-Gallery-8.' + e[k];
+                } else this.style.display = 'none';
+              "
+            />
+          </div>
+        </div>
+        <div class="jcta">
+          <a class="plink" href="group-companies.html"
+            >View Facility <span aria-hidden="true">→</span></a
+          >
+        </div>
+      </section>
+    </main>
+    <!-- ===== Footer (same markup on every page) ===== -->
+    <footer class="foot" id="contact">
+      <div class="foot-top">
+        <h2>
+          For Discussing Custom Yarn Requirement Queries, Sample Requests, Or
+          Any Specific Inquiries. We Are Here For You.
+        </h2>
+        <a
+          class="qlink"
+          href="mailto:hello@yourbrand.example?subject=Quote request"
+          >Get a Quote <span aria-hidden="true">→</span></a
+        >
+      </div>
+      <div class="foot-grid">
+        <div class="brandcol">
+          <b
+            ><svg
+              width="52"
+              height="52"
+              viewBox="0 0 36 36"
+              fill="none"
+              stroke="#e50914"
+              stroke-width="2"
+              stroke-linecap="round"
+              aria-hidden="true"
+            >
+              <path
+                d="M9 31V10c0-9 18-7 18-1M9 18h13M5 26c8-9 18 8 27-3"
+              /></svg
+            >filora</b
+          ><span class="since">since 0000</span>
+          <ul class="reachlist">
+            <li>
+              <i class="fa-solid fa-location-dot" aria-hidden="true"></i
+              ><span
+                >Building and street, Area, City,<br />State, India, PIN
+                code</span
+              >
+            </li>
+            <li>
+              <i class="fa-solid fa-phone" aria-hidden="true"></i
+              ><a href="tel:+910000000000">+91 00000 00000</a>
+            </li>
+            <li>
+              <i class="fa-solid fa-envelope" aria-hidden="true"></i
+              ><a href="mailto:hello@yourbrand.example"
+                >hello@yourbrand.example</a
+              >
+            </li>
+          </ul>
+        </div>
+        <nav aria-label="Products">
+          <h3>Products</h3>
+          <ul>
+            <li><a href="products.html#cotton">Cotton Yarn</a></li>
+            <li><a href="products.html#polyester">Polyester Yarn</a></li>
+            <li><a href="products.html#viscose">Viscose Yarn</a></li>
+            <li><a href="products.html#blends">Blended Yarn</a></li>
+            <li><a href="products.html#nylon">Nylon Yarn</a></li>
+          </ul>
+        </nav>
+        <nav aria-label="About Us">
+          <h3>About Us</h3>
+          <ul>
+            <li><a href="group-companies.html">Group Companies</a></li>
+            <li><a href="about.html#journey">History</a></li>
+            <li><a href="people.html">People</a></li>
+          </ul>
+        </nav>
+        <nav aria-label="Infrastructure">
+          <h3>Infrastructure</h3>
+          <ul>
+            <li><a href="machinery-quality.html">Manufacturing</a></li>
+            <li><a href="machinery-quality.html#mq-machinery">Machinery</a></li>
+            <li><a href="capacity-rd.html#pc-capacity">Capacity</a></li>
+            <li>
+              <a href="machinery-quality.html#quality">Quality Control</a>
+            </li>
+            <li><a href="capacity-rd.html#rd">R&amp;D</a></li>
+            <li><a href="certifications.html">Certifications</a></li>
+          </ul>
+        </nav>
+        <nav aria-label="Other Links">
+          <h3>Other Links</h3>
+          <ul>
+            <li><a href="csr.html">CSR</a></li>
+            <li><a href="blogs.html">Blogs</a></li>
+            <li><a href="privacy-policy.html">Privacy Policy</a></li>
+            <li><a href="terms-of-service.html">Terms &amp; Service</a></li>
+            <li><a href="mailto:hello@yourbrand.example">Contact Us</a></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="foot-base">
+        <span>© 2026 Filora. All rights reserved.</span>
+        <div class="social">
+          <a
+            href="https://wa.me/910000000000"
+            aria-label="WhatsApp"
+            target="_blank"
+            rel="noopener"
+            ><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></a
+          ><a
+            href="https://youtube.com/"
+            aria-label="YouTube"
+            target="_blank"
+            rel="noopener"
+            ><i class="fa-brands fa-youtube" aria-hidden="true"></i></a
+          ><a
+            href="https://instagram.com/"
+            aria-label="Instagram"
+            target="_blank"
+            rel="noopener"
+            ><i class="fa-brands fa-instagram" aria-hidden="true"></i></a
+          ><a
+            href="https://linkedin.com/"
+            aria-label="LinkedIn"
+            target="_blank"
+            rel="noopener"
+            ><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></a
+          ><a
+            href="https://x.com/"
+            aria-label="X"
+            target="_blank"
+            rel="noopener"
+            ><i class="fa-brands fa-x-twitter" aria-hidden="true"></i></a
+          ><a
+            href="https://facebook.com/"
+            aria-label="Facebook"
+            target="_blank"
+            rel="noopener"
+            ><i class="fa-brands fa-facebook-f" aria-hidden="true"></i
+          ></a>
+        </div>
+        <span class="made"
+          ><svg
+            width="20"
+            height="20"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="#e50914"
+            stroke-width="1.5"
+            stroke-linecap="round"
+            aria-hidden="true"
+          >
+            <path
+              d="M12 1v22M12 5c-7 4-7 10 0 14 7-4 7-10 0-14M7 10l10 3M7.5 13.5l9 2.500M8 7.500l9 2.500"
+            /></svg
+          >Spindled Together By BS Studios</span
+        >
+      </div>
+    </footer>
+    <!-- ===== Scripts ===== -->
+    <script src="nav.js"></script>
+    <script src="about.js"></script>
+  </body>
+</html>

@@ -1,0 +1,429 @@
+/*
+  Our Presence section (group-companies page)
+  Everything is scoped under .presence.
+
+  Sections: map, zoomed state, facility card, list, scroll reveal, responsive
+*/
+.presence {
+  --pm-red: var(--r, #e50914);
+  --pm-ink: #161616;
+  --pm-grey: #6b6b6b;
+  --pm-pad: clamp(22px, 4.6vw, 63px);
+  background: #fff;
+  color: var(--pm-ink);
+  font-family: "Manrope", "Fira Sans", sans-serif;
+  padding: 112px 0 128px;
+}
+.presence * {
+  box-sizing: border-box;
+}
+.presence .pm-in {
+  max-width: calc(1270px + 2 * var(--pm-pad));
+  margin: 0 auto;
+  padding: 0 var(--pm-pad);
+  display: grid;
+  grid-template-columns: 0.82fr 1.36fr 0.82fr;
+  gap: clamp(24px, 3vw, 48px);
+  align-items: center;
+}
+.presence .pm-title {
+  font-size: clamp(1.7rem, 3.2vw, 2.6rem);
+  letter-spacing: 0.06em;
+  text-align: left;
+  margin: 0 0 28px;
+}
+.presence .pm-lead {
+  font-size: 0.95rem;
+  line-height: 1.9;
+  text-align: justify;
+  hyphens: auto;
+  margin: 0 0 18px;
+}
+/* Map */
+.presence .pm-map {
+  position: relative;
+}
+.presence .pm-svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: hidden;
+  border-radius: 14px;
+}
+.presence .pm-g {
+  transform-origin: 0 0;
+  transition: transform 0.9s cubic-bezier(0.65, 0, 0.25, 1);
+}
+.presence .pm-outline {
+  stroke: #bdb8b0;
+  stroke-width: 2.2;
+  stroke-linejoin: round;
+}
+.presence .pm-fill {
+  stroke: #fff;
+  stroke-width: 0.8;
+  stroke-linejoin: round;
+}
+.presence .pm-routes path {
+  fill: none;
+  stroke: var(--pm-red);
+  stroke-width: 1.3;
+  stroke-dasharray: 5 4;
+  opacity: 0.5;
+  vector-effect: non-scaling-stroke;
+  transition: opacity 0.6s;
+}
+.presence .pm-rm {
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+}
+.presence.pm-in-view .pm-rm {
+  animation: pm-draw 1.5s 0.35s cubic-bezier(0.2, 0.7, 0.2, 1) forwards;
+}
+@keyframes pm-draw {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+.presence .pm-pin {
+  cursor: pointer;
+  outline: none;
+}
+.presence .pm-in2 {
+  transform-origin: 0 0;
+  transition: transform 0.9s cubic-bezier(0.65, 0, 0.25, 1);
+}
+.presence .pm-dot {
+  fill: var(--pm-red);
+  stroke: #fff;
+  stroke-width: 1.5;
+  vector-effect: non-scaling-stroke;
+}
+.presence .pm-halo {
+  fill: var(--pm-red);
+  opacity: 0.18;
+  transition: opacity 0.4s;
+}
+.presence .pm-ring {
+  fill: none;
+  stroke: var(--pm-red);
+  stroke-width: 1;
+  vector-effect: non-scaling-stroke;
+  transform-origin: 0 0;
+  animation: pm-pulse 2.6s ease-out infinite;
+  animation-delay: var(--d, 0s);
+}
+@keyframes pm-pulse {
+  0% {
+    transform: scale(0.5);
+    opacity: 0.7;
+  }
+  100% {
+    transform: scale(2.4);
+    opacity: 0;
+  }
+}
+.presence .pm-hit {
+  fill: transparent;
+}
+.presence .pm-lab {
+  transition: opacity 0.4s;
+  pointer-events: none;
+  paint-order: stroke fill;
+  stroke: #fff;
+  stroke-width: 3.5px;
+  stroke-linejoin: round;
+}
+.presence .pm-lab .n {
+  font:
+    800 13px "Manrope",
+    "Fira Sans",
+    sans-serif;
+  fill: var(--pm-ink);
+}
+.presence .pm-lab .c {
+  font:
+    600 10.5px "Manrope",
+    "Fira Sans",
+    sans-serif;
+  fill: #8a8a8a;
+}
+.presence .pm-pin:focus-visible .pm-dot {
+  stroke: var(--pm-ink);
+  stroke-width: 2.5;
+}
+/* Zoomed state (a facility is selected) */
+.presence .pm-zoom .pm-lab {
+  opacity: 0;
+}
+.presence .pm-zoom .pm-ring {
+  animation: none;
+  opacity: 0;
+}
+.presence .pm-zoom .pm-routes path {
+  opacity: 0.18;
+}
+.presence .pm-zoom .pm-in2 {
+  transform: scale(0.3);
+}
+.presence .pm-zoom .pm-pin.on .pm-in2 {
+  transform: scale(0.42);
+}
+.presence .pm-zoom .pm-pin.on .pm-halo {
+  opacity: 0.3;
+}
+.presence .pm-zoom .pm-pin:not(.on) .pm-dot {
+  fill: #9a9a9a;
+}
+.presence .pm-zoom .pm-pin:not(.on) .pm-halo {
+  opacity: 0;
+}
+/* Facility card */
+.presence .pm-card {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 232px;
+  margin: -20px 0 0 -116px;
+  transform: translateY(calc(-100% + 14px));
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 14px 40px rgba(0, 0, 0, 0.18);
+  transition:
+    opacity 0.3s,
+    transform 0.3s,
+    visibility 0s 0.3s;
+  z-index: 3;
+}
+.presence .pm-card.on {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+  transform: translateY(-100%);
+  transition:
+    opacity 0.4s,
+    transform 0.4s;
+}
+.presence .pm-card:after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: -7px;
+  width: 14px;
+  height: 14px;
+  margin-left: -7px;
+  background: #fff;
+  transform: rotate(45deg);
+  border-radius: 0 0 3px 0;
+}
+.presence .pm-cimg {
+  height: 126px;
+  border-radius: 12px 12px 0 0;
+  background: linear-gradient(110deg, #eee 30%, #f7f7f7 50%, #eee 70%);
+  background-size: 200% 100%;
+  animation: pm-sh 1.8s linear infinite;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  position: relative;
+}
+@keyframes pm-sh {
+  to {
+    background-position: -200% 0;
+  }
+}
+.presence .pm-cimg svg {
+  width: 34px;
+  height: 34px;
+  fill: none;
+  stroke: #bbb;
+  stroke-width: 1.5;
+}
+.presence .pm-cimg img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.presence .pm-cb {
+  padding: 14px 16px 16px;
+  position: relative;
+  z-index: 1;
+  background: #fff;
+  border-radius: 0 0 12px 12px;
+}
+.presence .pm-cp {
+  font-size: 0.62rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--pm-red);
+  margin: 0 0 4px;
+}
+.presence .pm-cn {
+  font-size: 1.05rem;
+  font-weight: 800;
+  margin: 0 0 3px;
+  color: var(--pm-ink);
+}
+.presence .pm-cr {
+  font-size: 0.78rem;
+  color: var(--pm-grey);
+  margin: 0 0 10px;
+}
+.presence .pm-cl {
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--pm-red);
+  text-decoration: none;
+}
+.presence .pm-cl span {
+  display: inline-block;
+  transition: transform 0.25s;
+}
+.presence .pm-cl:hover span {
+  transform: translateX(4px);
+}
+/* Facility list */
+.presence .pm-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.presence .pm-item {
+  display: grid;
+  grid-template-columns: 34px minmax(0, 1fr);
+  align-items: center;
+  gap: 6px;
+  padding: 22px 6px 22px 16px;
+  border-bottom: 1px solid var(--k, #000);
+  cursor: pointer;
+  outline: none;
+}
+.presence .pm-no {
+  font-size: 0.72rem;
+  letter-spacing: 0.16em;
+  color: var(--pm-red);
+  align-self: start;
+  padding-top: 5px;
+}
+.presence .pm-tx {
+  min-width: 0;
+}
+.presence .pm-tx b {
+  display: block;
+  font:
+    400 1.3rem/1.25 "Manrope",
+    "Fira Sans",
+    sans-serif;
+  letter-spacing: 0.05em;
+  color: var(--pm-ink);
+  margin-bottom: 8px;
+  transition: color 0.3s;
+}
+.presence .pm-tx h3 {
+  font:
+    600 0.7rem/1.4 "Manrope",
+    "Fira Sans",
+    sans-serif;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--pm-red);
+  margin: 0 0 4px;
+  white-space: nowrap;
+}
+.presence .pm-tx span {
+  display: block;
+  font-size: 0.85rem;
+  color: var(--pm-grey);
+  white-space: nowrap;
+}
+.presence .pm-item.on .pm-tx b,
+.presence .pm-item:focus-visible .pm-tx b {
+  color: var(--pm-red);
+}
+/* Scroll reveal (columns are hidden only once JS has run) */
+.presence.pm-js .pm-col {
+  opacity: 0;
+  transform: translateY(26px);
+  transition:
+    opacity 0.8s ease,
+    transform 0.8s ease;
+}
+.presence.pm-js.pm-in-view .pm-col {
+  opacity: 1;
+  transform: none;
+}
+.presence.pm-js.pm-in-view .pm-col:nth-child(2) {
+  transition-delay: 0.1s;
+}
+.presence.pm-js.pm-in-view .pm-col:nth-child(3) {
+  transition-delay: 0.2s;
+}
+@media (max-width: 1199px) {
+  .presence .pm-in {
+    grid-template-columns: 1fr;
+    gap: 36px;
+  }
+  .presence .pm-mapcol {
+    order: 2;
+    justify-self: center;
+    width: min(430px, 82vw);
+  }
+  .presence .pm-listcol {
+    order: 3;
+  }
+}
+@media (max-width: 899px) {
+  .presence .pm-card {
+    width: 260px;
+    margin-left: -130px;
+    margin-top: -16px;
+    display: grid;
+    grid-template-columns: 76px 1fr;
+    align-items: stretch;
+  }
+  .presence .pm-cimg {
+    height: auto;
+    min-height: 76px;
+    border-radius: 12px 0 0 12px;
+  }
+  .presence .pm-cb {
+    padding: 10px 12px;
+    border-radius: 0 12px 12px 0;
+  }
+  .presence .pm-cn {
+    font-size: 0.95rem;
+  }
+  .presence .pm-cr {
+    margin-bottom: 6px;
+  }
+}
+@media (max-width: 719px) {
+  .presence {
+    padding: 72px 0 80px;
+  }
+  .presence .pm-in {
+    padding: 0 22px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .presence .pm-g,
+  .presence .pm-in2,
+  .presence.pm-js .pm-col,
+  .presence .pm-card {
+    transition: none !important;
+  }
+  .presence .pm-ring,
+  .presence .pm-cimg {
+    animation: none;
+  }
+  .presence .pm-rm {
+    stroke-dashoffset: 0;
+    animation: none !important;
+  }
+}

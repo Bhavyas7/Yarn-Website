@@ -1,0 +1,476 @@
+<!doctype html>
+<!--
+  Corporate Social Responsibility | Filora
+
+  Shared styles : styles.css
+  Page styles   : csr.css
+  Scripts       : nav.js, csr.js
+
+  Sections, top to bottom:
+    #co-hero         Corporate Social Responsibility
+    #esg             ESG
+    #events          Events
+-->
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>Corporate Social Responsibility | Filora</title>
+    <link rel="icon" href="favicon.ico" sizes="any" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@200;300;400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="csr.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+  </head>
+  <body class="p-csr">
+    <!-- ===== Page content ===== -->
+    <main>
+      <!-- Corporate Social Responsibility  (#co-hero) -->
+      <section
+        id="co-hero"
+        class="spot"
+        aria-label="Corporate Social Responsibility"
+      >
+        <div class="bgs">
+          <div class="bg on" style="--g: #7a0c12">
+            <img
+              src="images/CSR-Hero.jpg"
+              alt="Corporate Social Responsibility"
+              onerror="
+                var e = ['jpeg', 'png', 'webp'],
+                  k = +(this.dataset.n || 0);
+                if (k < e.length) {
+                  this.dataset.n = k + 1;
+                  this.src = 'images/CSR-Hero.' + e[k];
+                } else this.style.display = 'none';
+              "
+            />
+          </div>
+        </div>
+        <div class="cols">
+          <div class="col on">
+            <h1>Corporate Social Responsibility</h1>
+            <small>Caring Beyond The Mill</small>
+          </div>
+        </div>
+      </section>
+      <!-- ESG  (#esg) -->
+      <section id="esg">
+        <div class="cs-wrap">
+          <h2 class="cs-title">ESG</h2>
+          <p class="cs-lead">
+            Being a good manufacturer means caring about the environment, the
+            people who work with us and the way we do business. These three
+            areas guide our everyday decisions.
+          </p>
+          <div class="cs-pils">
+            <article class="cs-pil">
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke-width="1.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M5 19c0-8 5-14 15-14 0 9-5 14-13 14" />
+                <path d="M5 19c3-5 6-8 10-10" /></svg
+              ><span class="cs-lbl">Environmental</span>
+              <h3>Caring For The Planet</h3>
+              <ul>
+                <li>We work to use less water and energy in our processes.</li>
+                <li>Yarn and fibre waste is reused wherever we can.</li>
+                <li>Chemicals and effluent are handled with care.</li>
+                <li>
+                  We are moving towards recycled and responsibly grown fibre.
+                </li>
+              </ul>
+            </article>
+            <article class="cs-pil">
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke-width="1.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <circle cx="9" cy="8" r="3" />
+                <path d="M3 20c0-3.5 2.7-6 6-6s6 2.5 6 6" />
+                <circle cx="17" cy="9" r="2.4" />
+                <path d="M16 14c3 0 5 2 5 5" /></svg
+              ><span class="cs-lbl">Social</span>
+              <h3>Looking After People</h3>
+              <ul>
+                <li>Safe, fair and healthy workplaces for everyone.</li>
+                <li>Training and skill development for our workforce.</li>
+                <li>Fair wages and reasonable working hours.</li>
+                <li>Support for local schools and health camps.</li>
+              </ul>
+            </article>
+            <article class="cs-pil">
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke-width="1.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M12 3l7 3v5c0 5-3 8-7 10-4-2-7-5-7-10V6z" />
+                <path d="M9 12l2 2 4-4" /></svg
+              ><span class="cs-lbl">Governance</span>
+              <h3>Doing Business Fairly</h3>
+              <ul>
+                <li>Honest and ethical conduct in every dealing.</li>
+                <li>Clear records and transparent reporting.</li>
+                <li>A code of conduct for suppliers and customers.</li>
+                <li>Regular audits of our own practices.</li>
+              </ul>
+            </article>
+          </div>
+          <div class="cs-end">
+            <a class="plink" href="people.html#contactus"
+              >Contact Us <span aria-hidden="true">→</span></a
+            >
+          </div>
+        </div>
+      </section>
+      <!-- Events  (#events) -->
+      <section id="events">
+        <div class="cs-wrap">
+          <h2 class="cs-title">Events</h2>
+          <div class="cs-tabs" role="tablist">
+            <button type="button" class="cs-tab on" data-f="All">All</button
+            ><button type="button" class="cs-tab" data-f="Environment">
+              Environment</button
+            ><button type="button" class="cs-tab" data-f="Community">
+              Community</button
+            ><button type="button" class="cs-tab" data-f="Safety">
+              Safety
+            </button>
+          </div>
+          <div class="cs-evgrid">
+            <article class="cs-ev" data-cat="Environment">
+              <div class="cs-ph">
+                <img
+                  src="images/ESG-1.jpg"
+                  alt="Tree Plantation Drive"
+                  loading="lazy"
+                  onerror="
+                    var e = ['jpeg', 'png', 'webp'],
+                      k = +(this.dataset.n || 0);
+                    if (k < e.length) {
+                      this.dataset.n = k + 1;
+                      this.src = 'images/ESG-1.' + e[k];
+                    } else this.style.display = 'none';
+                  "
+                />
+              </div>
+              <div class="cs-bd">
+                <span class="cs-meta"
+                  >Environment &middot; Date to be added</span
+                >
+                <h3>Tree Plantation Drive</h3>
+                <p>
+                  Staff and local volunteers planted saplings around the mill
+                  and nearby community spaces.
+                </p>
+              </div>
+            </article>
+            <article class="cs-ev" data-cat="Community">
+              <div class="cs-ph">
+                <img
+                  src="images/ESG-2.jpg"
+                  alt="Blood Donation Camp"
+                  loading="lazy"
+                  onerror="
+                    var e = ['jpeg', 'png', 'webp'],
+                      k = +(this.dataset.n || 0);
+                    if (k < e.length) {
+                      this.dataset.n = k + 1;
+                      this.src = 'images/ESG-2.' + e[k];
+                    } else this.style.display = 'none';
+                  "
+                />
+              </div>
+              <div class="cs-bd">
+                <span class="cs-meta">Community &middot; Date to be added</span>
+                <h3>Blood Donation Camp</h3>
+                <p>
+                  A camp held with a local hospital, open to employees and their
+                  families.
+                </p>
+              </div>
+            </article>
+            <article class="cs-ev" data-cat="Safety">
+              <div class="cs-ph">
+                <img
+                  src="images/ESG-3.jpg"
+                  alt="Safety Week"
+                  loading="lazy"
+                  onerror="
+                    var e = ['jpeg', 'png', 'webp'],
+                      k = +(this.dataset.n || 0);
+                    if (k < e.length) {
+                      this.dataset.n = k + 1;
+                      this.src = 'images/ESG-3.' + e[k];
+                    } else this.style.display = 'none';
+                  "
+                />
+              </div>
+              <div class="cs-bd">
+                <span class="cs-meta">Safety &middot; Date to be added</span>
+                <h3>Safety Week</h3>
+                <p>
+                  A week of drills, talks and demonstrations on safe working
+                  practice.
+                </p>
+              </div>
+            </article>
+            <article class="cs-ev" data-cat="Community">
+              <div class="cs-ph">
+                <img
+                  src="images/ESG-4.jpg"
+                  alt="School Support Programme"
+                  loading="lazy"
+                  onerror="
+                    var e = ['jpeg', 'png', 'webp'],
+                      k = +(this.dataset.n || 0);
+                    if (k < e.length) {
+                      this.dataset.n = k + 1;
+                      this.src = 'images/ESG-4.' + e[k];
+                    } else this.style.display = 'none';
+                  "
+                />
+              </div>
+              <div class="cs-bd">
+                <span class="cs-meta">Community &middot; Date to be added</span>
+                <h3>School Support Programme</h3>
+                <p>
+                  Books, uniforms and learning material for children from nearby
+                  schools.
+                </p>
+              </div>
+            </article>
+            <article class="cs-ev" data-cat="Environment">
+              <div class="cs-ph">
+                <img
+                  src="images/ESG-5.jpg"
+                  alt="Clean-Up Drive"
+                  loading="lazy"
+                  onerror="
+                    var e = ['jpeg', 'png', 'webp'],
+                      k = +(this.dataset.n || 0);
+                    if (k < e.length) {
+                      this.dataset.n = k + 1;
+                      this.src = 'images/ESG-5.' + e[k];
+                    } else this.style.display = 'none';
+                  "
+                />
+              </div>
+              <div class="cs-bd">
+                <span class="cs-meta"
+                  >Environment &middot; Date to be added</span
+                >
+                <h3>Clean-Up Drive</h3>
+                <p>
+                  Teams cleared waste from the roads and open areas around our
+                  factories.
+                </p>
+              </div>
+            </article>
+            <article class="cs-ev" data-cat="Community">
+              <div class="cs-ph">
+                <img
+                  src="images/ESG-6.jpg"
+                  alt="Health Check-Up Camp"
+                  loading="lazy"
+                  onerror="
+                    var e = ['jpeg', 'png', 'webp'],
+                      k = +(this.dataset.n || 0);
+                    if (k < e.length) {
+                      this.dataset.n = k + 1;
+                      this.src = 'images/ESG-6.' + e[k];
+                    } else this.style.display = 'none';
+                  "
+                />
+              </div>
+              <div class="cs-bd">
+                <span class="cs-meta">Community &middot; Date to be added</span>
+                <h3>Health Check-Up Camp</h3>
+                <p>
+                  Free check-ups and health advice for workers and neighbours.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+    <!-- ===== Footer (same markup on every page) ===== -->
+    <footer class="foot" id="contact">
+      <div class="foot-top">
+        <h2>
+          For Discussing Custom Yarn Requirement Queries, Sample Requests, Or
+          Any Specific Inquiries. We Are Here For You.
+        </h2>
+        <a
+          class="qlink"
+          href="mailto:hello@yourbrand.example?subject=Quote request"
+          >Get a Quote <span aria-hidden="true">→</span></a
+        >
+      </div>
+      <div class="foot-grid">
+        <div class="brandcol">
+          <b
+            ><svg
+              width="52"
+              height="52"
+              viewBox="0 0 36 36"
+              fill="none"
+              stroke="#e50914"
+              stroke-width="2"
+              stroke-linecap="round"
+              aria-hidden="true"
+            >
+              <path
+                d="M9 31V10c0-9 18-7 18-1M9 18h13M5 26c8-9 18 8 27-3"
+              /></svg
+            >filora</b
+          ><span class="since">since 0000</span>
+          <ul class="reachlist">
+            <li>
+              <i class="fa-solid fa-location-dot" aria-hidden="true"></i
+              ><span
+                >Building and street, Area, City,<br />State, India, PIN
+                code</span
+              >
+            </li>
+            <li>
+              <i class="fa-solid fa-phone" aria-hidden="true"></i
+              ><a href="tel:+910000000000">+91 00000 00000</a>
+            </li>
+            <li>
+              <i class="fa-solid fa-envelope" aria-hidden="true"></i
+              ><a href="mailto:hello@yourbrand.example"
+                >hello@yourbrand.example</a
+              >
+            </li>
+          </ul>
+        </div>
+        <nav aria-label="Products">
+          <h3>Products</h3>
+          <ul>
+            <li><a href="products.html#cotton">Cotton Yarn</a></li>
+            <li><a href="products.html#polyester">Polyester Yarn</a></li>
+            <li><a href="products.html#viscose">Viscose Yarn</a></li>
+            <li><a href="products.html#blends">Blended Yarn</a></li>
+            <li><a href="products.html#nylon">Nylon Yarn</a></li>
+          </ul>
+        </nav>
+        <nav aria-label="About Us">
+          <h3>About Us</h3>
+          <ul>
+            <li><a href="group-companies.html">Group Companies</a></li>
+            <li><a href="about.html#journey">History</a></li>
+            <li><a href="people.html">People</a></li>
+          </ul>
+        </nav>
+        <nav aria-label="Infrastructure">
+          <h3>Infrastructure</h3>
+          <ul>
+            <li><a href="machinery-quality.html">Manufacturing</a></li>
+            <li><a href="machinery-quality.html#mq-machinery">Machinery</a></li>
+            <li><a href="capacity-rd.html#pc-capacity">Capacity</a></li>
+            <li>
+              <a href="machinery-quality.html#quality">Quality Control</a>
+            </li>
+            <li><a href="capacity-rd.html#rd">R&amp;D</a></li>
+            <li><a href="certifications.html">Certifications</a></li>
+          </ul>
+        </nav>
+        <nav aria-label="Other Links">
+          <h3>Other Links</h3>
+          <ul>
+            <li><a href="csr.html">CSR</a></li>
+            <li><a href="blogs.html">Blogs</a></li>
+            <li><a href="privacy-policy.html">Privacy Policy</a></li>
+            <li><a href="terms-of-service.html">Terms &amp; Service</a></li>
+            <li><a href="mailto:hello@yourbrand.example">Contact Us</a></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="foot-base">
+        <span>© 2026 Filora. All rights reserved.</span>
+        <div class="social">
+          <a
+            href="https://wa.me/910000000000"
+            aria-label="WhatsApp"
+            target="_blank"
+            rel="noopener"
+            ><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></a
+          ><a
+            href="https://youtube.com/"
+            aria-label="YouTube"
+            target="_blank"
+            rel="noopener"
+            ><i class="fa-brands fa-youtube" aria-hidden="true"></i></a
+          ><a
+            href="https://instagram.com/"
+            aria-label="Instagram"
+            target="_blank"
+            rel="noopener"
+            ><i class="fa-brands fa-instagram" aria-hidden="true"></i></a
+          ><a
+            href="https://linkedin.com/"
+            aria-label="LinkedIn"
+            target="_blank"
+            rel="noopener"
+            ><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></a
+          ><a
+            href="https://x.com/"
+            aria-label="X"
+            target="_blank"
+            rel="noopener"
+            ><i class="fa-brands fa-x-twitter" aria-hidden="true"></i></a
+          ><a
+            href="https://facebook.com/"
+            aria-label="Facebook"
+            target="_blank"
+            rel="noopener"
+            ><i class="fa-brands fa-facebook-f" aria-hidden="true"></i
+          ></a>
+        </div>
+        <span class="made"
+          ><svg
+            width="20"
+            height="20"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="#e50914"
+            stroke-width="1.5"
+            stroke-linecap="round"
+            aria-hidden="true"
+          >
+            <path
+              d="M12 1v22M12 5c-7 4-7 10 0 14 7-4 7-10 0-14M7 10l10 3M7.5 13.5l9 2.500M8 7.500l9 2.500"
+            /></svg
+          >Spindled Together By BS Studios</span
+        >
+      </div>
+    </footer>
+    <!-- ===== Scripts ===== -->
+    <script src="nav.js"></script>
+    <script src="csr.js"></script>
+  </body>
+</html>

@@ -1,0 +1,907 @@
+<!doctype html>
+<!--
+  Product Catalog | Filora
+
+  Shared styles : styles.css
+  Page styles   : catalog.css
+  Scripts       : nav.js, catalog.js
+
+  Sections, top to bottom:
+    #co-hero         Product Catalog
+    #ctl-intro       Our Yarns
+    #cotton          Cotton Yarn
+    #polyester       Polyester Yarn
+    #viscose         Viscose Yarn
+    #blends          Blended Yarn
+    #nylon           Nylon Yarn
+    #glance          At A Glance
+-->
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>Product Catalog | Filora</title>
+    <link rel="icon" href="favicon.ico" sizes="any" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@200;300;400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="catalog.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+  </head>
+  <body class="p-cat">
+    <!-- ===== Page content ===== -->
+    <main>
+      <!-- Product Catalog  (#co-hero) -->
+      <section id="co-hero" class="spot" aria-label="Product Catalog">
+        <div class="bgs">
+          <div class="bg on" style="--g: #7a0c12">
+            <img
+              src="images/Catalog-Hero.jpg"
+              alt="Product Catalog"
+              onerror="
+                var e = ['jpeg', 'png', 'webp'],
+                  k = +(this.dataset.n || 0);
+                if (k < e.length) {
+                  this.dataset.n = k + 1;
+                  this.src = 'images/Catalog-Hero.' + e[k];
+                } else this.style.display = 'none';
+              "
+            />
+          </div>
+        </div>
+        <div class="cols">
+          <div class="col on">
+            <h1>Product Catalog</h1>
+            <small>Every Yarn We Make</small>
+          </div>
+        </div>
+      </section>
+      <!-- Our Yarns  (#ctl-intro) -->
+      <section id="ctl-intro">
+        <div class="ctl-ix">
+          <div class="ix-l">
+            <h2 class="ix-h">Our Yarns</h2>
+            <p>
+              From natural cotton to strong nylon, our range covers the fibres
+              most used in clothing. Choose a fibre to see the yarn types we
+              make and where they are commonly used. Custom counts, blends and
+              colours can be made on request.
+            </p>
+            <p>
+              Every yarn is made with consistency in mind, so that the lot you
+              receive matches the one you approved. If you do not see the exact
+              yarn you need, our team can work with you on a specification of
+              your own.
+            </p>
+          </div>
+          <nav class="ix-r" aria-label="Fibres">
+            <a href="#cotton"
+              ><span class="ix-n">01</span><span class="ix-t">Cotton</span
+              ><span class="ix-d">Soft and breathable</span
+              ><span class="ix-a" aria-hidden="true">→</span></a
+            ><a href="#polyester"
+              ><span class="ix-n">02</span><span class="ix-t">Polyester</span
+              ><span class="ix-d">Strong and quick-drying</span
+              ><span class="ix-a" aria-hidden="true">→</span></a
+            ><a href="#viscose"
+              ><span class="ix-n">03</span><span class="ix-t">Viscose</span
+              ><span class="ix-d">Fluid and lustrous</span
+              ><span class="ix-a" aria-hidden="true">→</span></a
+            ><a href="#blends"
+              ><span class="ix-n">04</span><span class="ix-t">Blends</span
+              ><span class="ix-d">Texture and heathered colour</span
+              ><span class="ix-a" aria-hidden="true">→</span></a
+            ><a href="#nylon"
+              ><span class="ix-n">05</span><span class="ix-t">Nylon</span
+              ><span class="ix-d">Strong and stretchy</span
+              ><span class="ix-a" aria-hidden="true">→</span></a
+            >
+          </nav>
+        </div>
+      </section>
+      <!-- Cotton Yarn  (#cotton) -->
+      <section id="cotton" class="ctl-row">
+        <div class="ctl-wrap">
+          <div class="ctl-info">
+            <span class="ctl-no">01</span>
+            <h2>Cotton Yarn</h2>
+            <p class="ctl-d">
+              Soft, breathable and comfortable against the skin. A natural
+              choice for everyday clothing.
+            </p>
+            <div class="ctl-r">
+              <span>Fibre</span>
+              <ul>
+                <li>Natural fibre</li>
+                <li>Soft, breathable feel</li>
+              </ul>
+            </div>
+            <div class="ctl-r">
+              <span>Yarn Types</span>
+              <ul>
+                <li>Combed and carded cotton</li>
+                <li>Compact and ring-spun</li>
+                <li>Single and plied yarns</li>
+              </ul>
+            </div>
+            <div class="ctl-r">
+              <span>Common Uses</span>
+              <ul>
+                <li>T-shirts and knitwear</li>
+                <li>Shirting and denim</li>
+                <li>Home textiles</li>
+              </ul>
+            </div>
+            <div class="ctl-r">
+              <span>Available</span>
+              <ul>
+                <li>Raw white</li>
+                <li>Dyed to shade</li>
+              </ul>
+            </div>
+          </div>
+          <div class="ctl-gal">
+            <div class="ctl-main">
+              <span class="ctl-big"></span
+              ><button type="button" class="ctl-exp" aria-label="Expand photo">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5" />
+                </svg>
+              </button>
+            </div>
+            <div class="ctl-ths">
+              <button type="button" class="ctl-th on" aria-label="View photo 1">
+                <img
+                  src="images/Catalog-Cotton.jpg"
+                  alt="Cotton Yarn photo 1"
+                  loading="lazy"
+                  onerror="
+                    var e = ['jpeg', 'png', 'webp'],
+                      k = +(this.dataset.n || 0);
+                    if (k < e.length) {
+                      this.dataset.n = k + 1;
+                      this.src = 'images/Catalog-Cotton.' + e[k];
+                    } else this.style.display = 'none';
+                  "
+                /></button
+              ><button type="button" class="ctl-th" aria-label="View photo 2">
+                <img
+                  src="images/Catalog-Cotton-2.jpg"
+                  alt="Cotton Yarn photo 2"
+                  loading="lazy"
+                  onerror="
+                    var e = ['jpeg', 'png', 'webp'],
+                      k = +(this.dataset.n || 0);
+                    if (k < e.length) {
+                      this.dataset.n = k + 1;
+                      this.src = 'images/Catalog-Cotton-2.' + e[k];
+                    } else this.style.display = 'none';
+                  "
+                /></button
+              ><button type="button" class="ctl-th" aria-label="View photo 3">
+                <img
+                  src="images/Catalog-Cotton-3.jpg"
+                  alt="Cotton Yarn photo 3"
+                  loading="lazy"
+                  onerror="
+                    var e = ['jpeg', 'png', 'webp'],
+                      k = +(this.dataset.n || 0);
+                    if (k < e.length) {
+                      this.dataset.n = k + 1;
+                      this.src = 'images/Catalog-Cotton-3.' + e[k];
+                    } else this.style.display = 'none';
+                  "
+                /></button
+              ><button type="button" class="ctl-th" aria-label="View photo 4">
+                <img
+                  src="images/Catalog-Cotton-4.jpg"
+                  alt="Cotton Yarn photo 4"
+                  loading="lazy"
+                  onerror="
+                    var e = ['jpeg', 'png', 'webp'],
+                      k = +(this.dataset.n || 0);
+                    if (k < e.length) {
+                      this.dataset.n = k + 1;
+                      this.src = 'images/Catalog-Cotton-4.' + e[k];
+                    } else this.style.display = 'none';
+                  "
+                />
+              </button>
+            </div>
+          </div>
+        </div>
+        <div class="ctl-lnw">
+          <a class="plink ctl-ln" href="product-tfo.html"
+            >View Cotton Yarn Details <span aria-hidden="true">→</span></a
+          >
+        </div>
+      </section>
+      <!-- Polyester Yarn  (#polyester) -->
+      <section id="polyester" class="ctl-row rev">
+        <div class="ctl-wrap">
+          <div class="ctl-info">
+            <span class="ctl-no">02</span>
+            <h2>Polyester Yarn</h2>
+            <p class="ctl-d">
+              Hard-wearing, quick to dry and holds its shape. Suited to
+              sportswear and technical uses.
+            </p>
+            <div class="ctl-r">
+              <span>Fibre</span>
+              <ul>
+                <li>Synthetic fibre</li>
+                <li>Strong, quick-drying</li>
+              </ul>
+            </div>
+            <div class="ctl-r">
+              <span>Yarn Types</span>
+              <ul>
+                <li>Spun polyester</li>
+                <li>Twisted and TFO yarns</li>
+                <li>Recycled polyester options</li>
+              </ul>
+            </div>
+            <div class="ctl-r">
+              <span>Common Uses</span>
+              <ul>
+                <li>Sportswear and activewear</li>
+                <li>Uniforms and workwear</li>
+                <li>Upholstery and furnishing</li>
+              </ul>
+            </div>
+            <div class="ctl-r">
+              <span>Available</span>
+              <ul>
+                <li>Raw white</li>
+                <li>Dyed to shade</li>
+              </ul>
+            </div>
+          </div>
+          <div class="ctl-gal">
+            <div class="ctl-main">
+              <span class="ctl-big"></span
+              ><button type="button" class="ctl-exp" aria-label="Expand photo">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5" />
+                </svg>
+              </button>
+            </div>
+            <div class="ctl-ths">
+              <button type="button" class="ctl-th on" aria-label="View photo 1">
+                <img
+                  src="images/Catalog-Polyester.jpg"
+                  alt="Polyester Yarn photo 1"
+                  loading="lazy"
+                  onerror="
+                    var e = ['jpeg', 'png', 'webp'],
+                      k = +(this.dataset.n || 0);
+                    if (k < e.length) {
+                      this.dataset.n = k + 1;
+                      this.src = 'images/Catalog-Polyester.' + e[k];
+                    } else this.style.display = 'none';
+                  "
+                /></button
+              ><button type="button" class="ctl-th" aria-label="View photo 2">
+                <img
+                  src="images/Catalog-Polyester-2.jpg"
+                  alt="Polyester Yarn photo 2"
+                  loading="lazy"
+                  onerror="
+                    var e = ['jpeg', 'png', 'webp'],
+                      k = +(this.dataset.n || 0);
+                    if (k < e.length) {
+                      this.dataset.n = k + 1;
+                      this.src = 'images/Catalog-Polyester-2.' + e[k];
+                    } else this.style.display = 'none';
+                  "
+                /></button
+              ><button type="button" class="ctl-th" aria-label="View photo 3">
+                <img
+                  src="images/Catalog-Polyester-3.jpg"
+                  alt="Polyester Yarn photo 3"
+                  loading="lazy"
+                  onerror="
+                    var e = ['jpeg', 'png', 'webp'],
+                      k = +(this.dataset.n || 0);
+                    if (k < e.length) {
+                      this.dataset.n = k + 1;
+                      this.src = 'images/Catalog-Polyester-3.' + e[k];
+                    } else this.style.display = 'none';
+                  "
+                /></button
+              ><button type="button" class="ctl-th" aria-label="View photo 4">
+                <img
+                  src="images/Catalog-Polyester-4.jpg"
+                  alt="Polyester Yarn photo 4"
+                  loading="lazy"
+                  onerror="
+                    var e = ['jpeg', 'png', 'webp'],
+                      k = +(this.dataset.n || 0);
+                    if (k < e.length) {
+                      this.dataset.n = k + 1;
+                      this.src = 'images/Catalog-Polyester-4.' + e[k];
+                    } else this.style.display = 'none';
+                  "
+                />
+              </button>
+            </div>
+          </div>
+        </div>
+        <div class="ctl-lnw">
+          <a class="plink ctl-ln" href="product-tfo.html"
+            >View Polyester Yarn Details <span aria-hidden="true">→</span></a
+          >
+        </div>
+      </section>
+      <!-- Viscose Yarn  (#viscose) -->
+      <section id="viscose" class="ctl-row">
+        <div class="ctl-wrap">
+          <div class="ctl-info">
+            <span class="ctl-no">03</span>
+            <h2>Viscose Yarn</h2>
+            <p class="ctl-d">
+              A smooth, fluid yarn with a soft natural-feeling drape and a
+              gentle lustre.
+            </p>
+            <div class="ctl-r">
+              <span>Fibre</span>
+              <ul>
+                <li>Regenerated fibre</li>
+                <li>Fluid, lustrous feel</li>
+              </ul>
+            </div>
+            <div class="ctl-r">
+              <span>Yarn Types</span>
+              <ul>
+                <li>Ring-spun viscose</li>
+                <li>Twisted yarns</li>
+                <li>Slub and textured effects</li>
+              </ul>
+            </div>
+            <div class="ctl-r">
+              <span>Common Uses</span>
+              <ul>
+                <li>Dresses and blouses</li>
+                <li>Knitted fashion pieces</li>
+                <li>Scarves and shawls</li>
+              </ul>
+            </div>
+            <div class="ctl-r">
+              <span>Available</span>
+              <ul>
+                <li>Raw white</li>
+                <li>Dyed to shade</li>
+              </ul>
+            </div>
+          </div>
+          <div class="ctl-gal">
+            <div class="ctl-main">
+              <span class="ctl-big"></span
+              ><button type="button" class="ctl-exp" aria-label="Expand photo">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5" />
+                </svg>
+              </button>
+            </div>
+            <div class="ctl-ths">
+              <button type="button" class="ctl-th on" aria-label="View photo 1">
+                <img
+                  src="images/Catalog-Viscose.jpg"
+                  alt="Viscose Yarn photo 1"
+                  loading="lazy"
+                  onerror="
+                    var e = ['jpeg', 'png', 'webp'],
+                      k = +(this.dataset.n || 0);
+                    if (k < e.length) {
+                      this.dataset.n = k + 1;
+                      this.src = 'images/Catalog-Viscose.' + e[k];
+                    } else this.style.display = 'none';
+                  "
+                /></button
+              ><button type="button" class="ctl-th" aria-label="View photo 2">
+                <img
+                  src="images/Catalog-Viscose-2.jpg"
+                  alt="Viscose Yarn photo 2"
+                  loading="lazy"
+                  onerror="
+                    var e = ['jpeg', 'png', 'webp'],
+                      k = +(this.dataset.n || 0);
+                    if (k < e.length) {
+                      this.dataset.n = k + 1;
+                      this.src = 'images/Catalog-Viscose-2.' + e[k];
+                    } else this.style.display = 'none';
+                  "
+                /></button
+              ><button type="button" class="ctl-th" aria-label="View photo 3">
+                <img
+                  src="images/Catalog-Viscose-3.jpg"
+                  alt="Viscose Yarn photo 3"
+                  loading="lazy"
+                  onerror="
+                    var e = ['jpeg', 'png', 'webp'],
+                      k = +(this.dataset.n || 0);
+                    if (k < e.length) {
+                      this.dataset.n = k + 1;
+                      this.src = 'images/Catalog-Viscose-3.' + e[k];
+                    } else this.style.display = 'none';
+                  "
+                /></button
+              ><button type="button" class="ctl-th" aria-label="View photo 4">
+                <img
+                  src="images/Catalog-Viscose-4.jpg"
+                  alt="Viscose Yarn photo 4"
+                  loading="lazy"
+                  onerror="
+                    var e = ['jpeg', 'png', 'webp'],
+                      k = +(this.dataset.n || 0);
+                    if (k < e.length) {
+                      this.dataset.n = k + 1;
+                      this.src = 'images/Catalog-Viscose-4.' + e[k];
+                    } else this.style.display = 'none';
+                  "
+                />
+              </button>
+            </div>
+          </div>
+        </div>
+        <div class="ctl-lnw">
+          <a class="plink ctl-ln" href="product-tfo.html"
+            >View Viscose Yarn Details <span aria-hidden="true">→</span></a
+          >
+        </div>
+      </section>
+      <!-- Blended Yarn  (#blends) -->
+      <section id="blends" class="ctl-row rev">
+        <div class="ctl-wrap">
+          <div class="ctl-info">
+            <span class="ctl-no">04</span>
+            <h2>Blended Yarn</h2>
+            <p class="ctl-d">
+              Two or more fibres combined to bring together the best of each,
+              from feel to strength to colour.
+            </p>
+            <div class="ctl-r">
+              <span>Fibre</span>
+              <ul>
+                <li>Mixed fibres</li>
+                <li>Balanced, textured feel</li>
+              </ul>
+            </div>
+            <div class="ctl-r">
+              <span>Yarn Types</span>
+              <ul>
+                <li>Cotton and polyester</li>
+                <li>Polyester and viscose</li>
+                <li>Heathered and melange effects</li>
+              </ul>
+            </div>
+            <div class="ctl-r">
+              <span>Common Uses</span>
+              <ul>
+                <li>Casual and sports knits</li>
+                <li>Suiting and shirting</li>
+                <li>Fashion fabrics</li>
+              </ul>
+            </div>
+            <div class="ctl-r">
+              <span>Available</span>
+              <ul>
+                <li>Standard blends</li>
+                <li>Made to a customer blend</li>
+              </ul>
+            </div>
+          </div>
+          <div class="ctl-gal">
+            <div class="ctl-main">
+              <span class="ctl-big"></span
+              ><button type="button" class="ctl-exp" aria-label="Expand photo">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5" />
+                </svg>
+              </button>
+            </div>
+            <div class="ctl-ths">
+              <button type="button" class="ctl-th on" aria-label="View photo 1">
+                <img
+                  src="images/Catalog-Blends.jpg"
+                  alt="Blended Yarn photo 1"
+                  loading="lazy"
+                  onerror="
+                    var e = ['jpeg', 'png', 'webp'],
+                      k = +(this.dataset.n || 0);
+                    if (k < e.length) {
+                      this.dataset.n = k + 1;
+                      this.src = 'images/Catalog-Blends.' + e[k];
+                    } else this.style.display = 'none';
+                  "
+                /></button
+              ><button type="button" class="ctl-th" aria-label="View photo 2">
+                <img
+                  src="images/Catalog-Blends-2.jpg"
+                  alt="Blended Yarn photo 2"
+                  loading="lazy"
+                  onerror="
+                    var e = ['jpeg', 'png', 'webp'],
+                      k = +(this.dataset.n || 0);
+                    if (k < e.length) {
+                      this.dataset.n = k + 1;
+                      this.src = 'images/Catalog-Blends-2.' + e[k];
+                    } else this.style.display = 'none';
+                  "
+                /></button
+              ><button type="button" class="ctl-th" aria-label="View photo 3">
+                <img
+                  src="images/Catalog-Blends-3.jpg"
+                  alt="Blended Yarn photo 3"
+                  loading="lazy"
+                  onerror="
+                    var e = ['jpeg', 'png', 'webp'],
+                      k = +(this.dataset.n || 0);
+                    if (k < e.length) {
+                      this.dataset.n = k + 1;
+                      this.src = 'images/Catalog-Blends-3.' + e[k];
+                    } else this.style.display = 'none';
+                  "
+                /></button
+              ><button type="button" class="ctl-th" aria-label="View photo 4">
+                <img
+                  src="images/Catalog-Blends-4.jpg"
+                  alt="Blended Yarn photo 4"
+                  loading="lazy"
+                  onerror="
+                    var e = ['jpeg', 'png', 'webp'],
+                      k = +(this.dataset.n || 0);
+                    if (k < e.length) {
+                      this.dataset.n = k + 1;
+                      this.src = 'images/Catalog-Blends-4.' + e[k];
+                    } else this.style.display = 'none';
+                  "
+                />
+              </button>
+            </div>
+          </div>
+        </div>
+        <div class="ctl-lnw">
+          <a class="plink ctl-ln" href="product-tfo.html"
+            >View Blends Yarn Details <span aria-hidden="true">→</span></a
+          >
+        </div>
+      </section>
+      <!-- Nylon Yarn  (#nylon) -->
+      <section id="nylon" class="ctl-row">
+        <div class="ctl-wrap">
+          <div class="ctl-info">
+            <span class="ctl-no">05</span>
+            <h2>Nylon Yarn</h2>
+            <p class="ctl-d">
+              Strong, smooth and stretchy. A dependable yarn where durability
+              and recovery matter.
+            </p>
+            <div class="ctl-r">
+              <span>Fibre</span>
+              <ul>
+                <li>Synthetic fibre</li>
+                <li>Strong, stretchy feel</li>
+              </ul>
+            </div>
+            <div class="ctl-r">
+              <span>Yarn Types</span>
+              <ul>
+                <li>Spun nylon</li>
+                <li>Twisted and TFO yarns</li>
+                <li>Blended with other fibres</li>
+              </ul>
+            </div>
+            <div class="ctl-r">
+              <span>Common Uses</span>
+              <ul>
+                <li>Socks and hosiery</li>
+                <li>Activewear and stretch fabrics</li>
+                <li>Technical textiles</li>
+              </ul>
+            </div>
+            <div class="ctl-r">
+              <span>Available</span>
+              <ul>
+                <li>Raw white</li>
+                <li>Dyed to shade</li>
+              </ul>
+            </div>
+          </div>
+          <div class="ctl-gal">
+            <div class="ctl-main">
+              <span class="ctl-big"></span
+              ><button type="button" class="ctl-exp" aria-label="Expand photo">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5" />
+                </svg>
+              </button>
+            </div>
+            <div class="ctl-ths">
+              <button type="button" class="ctl-th on" aria-label="View photo 1">
+                <img
+                  src="images/Catalog-Nylon.jpg"
+                  alt="Nylon Yarn photo 1"
+                  loading="lazy"
+                  onerror="
+                    var e = ['jpeg', 'png', 'webp'],
+                      k = +(this.dataset.n || 0);
+                    if (k < e.length) {
+                      this.dataset.n = k + 1;
+                      this.src = 'images/Catalog-Nylon.' + e[k];
+                    } else this.style.display = 'none';
+                  "
+                /></button
+              ><button type="button" class="ctl-th" aria-label="View photo 2">
+                <img
+                  src="images/Catalog-Nylon-2.jpg"
+                  alt="Nylon Yarn photo 2"
+                  loading="lazy"
+                  onerror="
+                    var e = ['jpeg', 'png', 'webp'],
+                      k = +(this.dataset.n || 0);
+                    if (k < e.length) {
+                      this.dataset.n = k + 1;
+                      this.src = 'images/Catalog-Nylon-2.' + e[k];
+                    } else this.style.display = 'none';
+                  "
+                /></button
+              ><button type="button" class="ctl-th" aria-label="View photo 3">
+                <img
+                  src="images/Catalog-Nylon-3.jpg"
+                  alt="Nylon Yarn photo 3"
+                  loading="lazy"
+                  onerror="
+                    var e = ['jpeg', 'png', 'webp'],
+                      k = +(this.dataset.n || 0);
+                    if (k < e.length) {
+                      this.dataset.n = k + 1;
+                      this.src = 'images/Catalog-Nylon-3.' + e[k];
+                    } else this.style.display = 'none';
+                  "
+                /></button
+              ><button type="button" class="ctl-th" aria-label="View photo 4">
+                <img
+                  src="images/Catalog-Nylon-4.jpg"
+                  alt="Nylon Yarn photo 4"
+                  loading="lazy"
+                  onerror="
+                    var e = ['jpeg', 'png', 'webp'],
+                      k = +(this.dataset.n || 0);
+                    if (k < e.length) {
+                      this.dataset.n = k + 1;
+                      this.src = 'images/Catalog-Nylon-4.' + e[k];
+                    } else this.style.display = 'none';
+                  "
+                />
+              </button>
+            </div>
+          </div>
+        </div>
+        <div class="ctl-lnw">
+          <a class="plink ctl-ln" href="product-tfo.html"
+            >View Nylon Yarn Details <span aria-hidden="true">→</span></a
+          >
+        </div>
+      </section>
+      <!-- At A Glance  (#glance) -->
+      <section id="glance">
+        <div class="ctl-wrap1">
+          <h2 class="ctl-title">At A Glance</h2>
+          <div class="ctl-tw">
+            <table class="ctl-tb">
+              <thead>
+                <tr>
+                  <th>Yarn</th>
+                  <th>Fibre Type</th>
+                  <th>Character</th>
+                  <th>Best For</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row"><a href="#cotton">Cotton</a></th>
+                  <td>Natural</td>
+                  <td>Soft, breathable</td>
+                  <td>Everyday wear</td>
+                </tr>
+                <tr>
+                  <th scope="row"><a href="#polyester">Polyester</a></th>
+                  <td>Synthetic</td>
+                  <td>Strong, quick-drying</td>
+                  <td>Sport and workwear</td>
+                </tr>
+                <tr>
+                  <th scope="row"><a href="#viscose">Viscose</a></th>
+                  <td>Regenerated</td>
+                  <td>Fluid, lustrous</td>
+                  <td>Fashion and drape</td>
+                </tr>
+                <tr>
+                  <th scope="row"><a href="#blends">Blends</a></th>
+                  <td>Mixed fibres</td>
+                  <td>Balanced, textured</td>
+                  <td>All-round use</td>
+                </tr>
+                <tr>
+                  <th scope="row"><a href="#nylon">Nylon</a></th>
+                  <td>Synthetic</td>
+                  <td>Strong, stretchy</td>
+                  <td>Stretch and durability</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="ctl-end">
+            <a class="plink" href="people.html#contactus"
+              >Contact Us <span aria-hidden="true">→</span></a
+            >
+          </div>
+        </div>
+      </section>
+    </main>
+    <!-- ===== Footer (same markup on every page) ===== -->
+    <footer class="foot" id="contact">
+      <div class="foot-top">
+        <h2>
+          For Discussing Custom Yarn Requirement Queries, Sample Requests, Or
+          Any Specific Inquiries. We Are Here For You.
+        </h2>
+        <a
+          class="qlink"
+          href="mailto:hello@yourbrand.example?subject=Quote request"
+          >Get a Quote <span aria-hidden="true">→</span></a
+        >
+      </div>
+      <div class="foot-grid">
+        <div class="brandcol">
+          <b
+            ><svg
+              width="52"
+              height="52"
+              viewBox="0 0 36 36"
+              fill="none"
+              stroke="#e50914"
+              stroke-width="2"
+              stroke-linecap="round"
+              aria-hidden="true"
+            >
+              <path
+                d="M9 31V10c0-9 18-7 18-1M9 18h13M5 26c8-9 18 8 27-3"
+              /></svg
+            >filora</b
+          ><span class="since">since 0000</span>
+          <ul class="reachlist">
+            <li>
+              <i class="fa-solid fa-location-dot" aria-hidden="true"></i
+              ><span
+                >Building and street, Area, City,<br />State, India, PIN
+                code</span
+              >
+            </li>
+            <li>
+              <i class="fa-solid fa-phone" aria-hidden="true"></i
+              ><a href="tel:+910000000000">+91 00000 00000</a>
+            </li>
+            <li>
+              <i class="fa-solid fa-envelope" aria-hidden="true"></i
+              ><a href="mailto:hello@yourbrand.example"
+                >hello@yourbrand.example</a
+              >
+            </li>
+          </ul>
+        </div>
+        <nav aria-label="Products">
+          <h3>Products</h3>
+          <ul>
+            <li><a href="products.html#cotton">Cotton Yarn</a></li>
+            <li><a href="products.html#polyester">Polyester Yarn</a></li>
+            <li><a href="products.html#viscose">Viscose Yarn</a></li>
+            <li><a href="products.html#blends">Blended Yarn</a></li>
+            <li><a href="products.html#nylon">Nylon Yarn</a></li>
+          </ul>
+        </nav>
+        <nav aria-label="About Us">
+          <h3>About Us</h3>
+          <ul>
+            <li><a href="group-companies.html">Group Companies</a></li>
+            <li><a href="about.html#journey">History</a></li>
+            <li><a href="people.html">People</a></li>
+          </ul>
+        </nav>
+        <nav aria-label="Infrastructure">
+          <h3>Infrastructure</h3>
+          <ul>
+            <li><a href="machinery-quality.html">Manufacturing</a></li>
+            <li><a href="machinery-quality.html#mq-machinery">Machinery</a></li>
+            <li><a href="capacity-rd.html#pc-capacity">Capacity</a></li>
+            <li>
+              <a href="machinery-quality.html#quality">Quality Control</a>
+            </li>
+            <li><a href="capacity-rd.html#rd">R&amp;D</a></li>
+            <li><a href="certifications.html">Certifications</a></li>
+          </ul>
+        </nav>
+        <nav aria-label="Other Links">
+          <h3>Other Links</h3>
+          <ul>
+            <li><a href="csr.html">CSR</a></li>
+            <li><a href="blogs.html">Blogs</a></li>
+            <li><a href="privacy-policy.html">Privacy Policy</a></li>
+            <li><a href="terms-of-service.html">Terms &amp; Service</a></li>
+            <li><a href="mailto:hello@yourbrand.example">Contact Us</a></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="foot-base">
+        <span>© 2026 Filora. All rights reserved.</span>
+        <div class="social">
+          <a
+            href="https://wa.me/910000000000"
+            aria-label="WhatsApp"
+            target="_blank"
+            rel="noopener"
+            ><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></a
+          ><a
+            href="https://youtube.com/"
+            aria-label="YouTube"
+            target="_blank"
+            rel="noopener"
+            ><i class="fa-brands fa-youtube" aria-hidden="true"></i></a
+          ><a
+            href="https://instagram.com/"
+            aria-label="Instagram"
+            target="_blank"
+            rel="noopener"
+            ><i class="fa-brands fa-instagram" aria-hidden="true"></i></a
+          ><a
+            href="https://linkedin.com/"
+            aria-label="LinkedIn"
+            target="_blank"
+            rel="noopener"
+            ><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></a
+          ><a
+            href="https://x.com/"
+            aria-label="X"
+            target="_blank"
+            rel="noopener"
+            ><i class="fa-brands fa-x-twitter" aria-hidden="true"></i></a
+          ><a
+            href="https://facebook.com/"
+            aria-label="Facebook"
+            target="_blank"
+            rel="noopener"
+            ><i class="fa-brands fa-facebook-f" aria-hidden="true"></i
+          ></a>
+        </div>
+        <span class="made"
+          ><svg
+            width="20"
+            height="20"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="#e50914"
+            stroke-width="1.5"
+            stroke-linecap="round"
+            aria-hidden="true"
+          >
+            <path
+              d="M12 1v22M12 5c-7 4-7 10 0 14 7-4 7-10 0-14M7 10l10 3M7.5 13.5l9 2.500M8 7.500l9 2.500"
+            /></svg
+          >Spindled Together By BS Studios</span
+        >
+      </div>
+    </footer>
+    <!-- ===== Scripts ===== -->
+    <script src="nav.js"></script>
+    <script src="catalog.js"></script>
+  </body>
+</html>

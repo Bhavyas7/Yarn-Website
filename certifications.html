@@ -1,0 +1,545 @@
+<!doctype html>
+<!--
+  Certifications | Filora
+
+  Shared styles : styles.css
+  Page styles   : certifications.css
+  Scripts       : nav.js, page-flip.browser.js, certifications.js
+
+  Sections, top to bottom:
+    #co-hero         Certifications
+    #ct-intro        Certifications
+    #ct-grid         Our Certificates
+-->
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>Certifications | Filora</title>
+    <link rel="icon" href="favicon.ico" sizes="any" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@200;300;400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="certifications.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+  </head>
+  <body class="p-certs">
+    <!-- ===== Page content ===== -->
+    <main>
+      <!-- Certifications  (#co-hero) -->
+      <section id="co-hero" class="spot" aria-label="Certifications">
+        <div class="bgs">
+          <div class="bg on" style="--g: #7a0c12">
+            <img
+              src="images/Certifications-Hero.jpg"
+              alt="Certifications"
+              onerror="
+                var e = ['jpeg', 'png', 'webp'],
+                  k = +(this.dataset.n || 0);
+                if (k < e.length) {
+                  this.dataset.n = k + 1;
+                  this.src = 'images/Certifications-Hero.' + e[k];
+                } else this.style.display = 'none';
+              "
+            />
+          </div>
+        </div>
+        <div class="cols">
+          <div class="col on">
+            <h1>Certifications</h1>
+            <small>Our Standards</small>
+          </div>
+        </div>
+      </section>
+      <!-- Certifications  (#ct-intro) -->
+      <section id="ct-intro">
+        <div class="ct-wrap">
+          <h2 class="ct-title">Certifications</h2>
+          <div class="ct-cols">
+            <div>
+              <p>
+                Quality, safety and sustainability are part of how we work every
+                day, not just words on a page. Our certifications are one way we
+                show it.
+              </p>
+              <p>
+                We hold certifications from recognised bodies, covering quality
+                management, environmental care, workplace safety and the safety
+                of the products we make.
+              </p>
+              <p>
+                Each one is a reminder of the standard we aim to meet for our
+                customers.
+              </p>
+            </div>
+            <div>
+              <p>
+                The standards we follow include ISO 9001, ISO 14001 and ISO
+                45001, along with product standards such as OEKO-TEX, GRS and
+                GOTS.
+              </p>
+              <p>
+                These are checked by independent auditors, which helps customers
+                trust that our processes meet widely accepted benchmarks.
+              </p>
+              <p>
+                We review our practices regularly and keep working to maintain
+                and improve them, so that we can keep supplying yarn our
+                customers can rely on.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Our Certificates  (#ct-grid) -->
+      <section id="ct-grid">
+        <div class="ct-wrap">
+          <h2 class="ct-title">Our Certificates</h2>
+          <div class="cv-grid">
+            <article
+              class="cv"
+              data-title="ISO 9001:2015"
+              data-pages="images/cert-iso-9001.png"
+            >
+              <div class="cv-view">
+                <div class="cv-book">
+                  <img
+                    class="cv-first"
+                    src="images/cert-iso-9001.png"
+                    alt="ISO 9001:2015 certificate"
+                  />
+                </div>
+                <div class="cv-bar">
+                  <span class="cv-count">1/1</span
+                  ><button class="cv-zoom" type="button" aria-label="Zoom in">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                      <circle cx="12" cy="12" r="8" />
+                      <path d="M12 8v8M8 12h8" />
+                    </svg></button
+                  ><button
+                    class="cv-full"
+                    type="button"
+                    aria-label="Open full screen"
+                  >
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                      <path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5" />
+                    </svg>
+                  </button>
+                </div>
+              </div>
+              <h3>ISO 9001:2015</h3>
+              <p>Quality management</p>
+            </article>
+            <article
+              class="cv"
+              data-title="ISO 14001:2015"
+              data-pages="images/cert-iso-9001.png,images/cert-iso-45001.png"
+            >
+              <div class="cv-view">
+                <div class="cv-book">
+                  <img
+                    class="cv-first"
+                    src="images/cert-iso-9001.png"
+                    alt="ISO 14001:2015 certificate"
+                  />
+                </div>
+                <button
+                  class="cv-nav cv-p"
+                  type="button"
+                  aria-label="Previous page"
+                >
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M15 4l-8 8 8 8" />
+                  </svg></button
+                ><button
+                  class="cv-nav cv-n"
+                  type="button"
+                  aria-label="Next page"
+                >
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M9 4l8 8-8 8" />
+                  </svg>
+                </button>
+                <div class="cv-bar">
+                  <span class="cv-count">1/2</span
+                  ><button class="cv-zoom" type="button" aria-label="Zoom in">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                      <circle cx="12" cy="12" r="8" />
+                      <path d="M12 8v8M8 12h8" />
+                    </svg></button
+                  ><button
+                    class="cv-full"
+                    type="button"
+                    aria-label="Open full screen"
+                  >
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                      <path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5" />
+                    </svg>
+                  </button>
+                </div>
+              </div>
+              <h3>ISO 14001:2015</h3>
+              <p>Environmental management</p>
+            </article>
+            <article
+              class="cv"
+              data-title="ISO 45001:2018"
+              data-pages="images/cert-iso-45001.png,images/cert-oeko-tex.png,images/cert-iso-9001.png"
+            >
+              <div class="cv-view">
+                <div class="cv-book">
+                  <img
+                    class="cv-first"
+                    src="images/cert-iso-45001.png"
+                    alt="ISO 45001:2018 certificate"
+                  />
+                </div>
+                <button
+                  class="cv-nav cv-p"
+                  type="button"
+                  aria-label="Previous page"
+                >
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M15 4l-8 8 8 8" />
+                  </svg></button
+                ><button
+                  class="cv-nav cv-n"
+                  type="button"
+                  aria-label="Next page"
+                >
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M9 4l8 8-8 8" />
+                  </svg>
+                </button>
+                <div class="cv-bar">
+                  <span class="cv-count">1/3</span
+                  ><button class="cv-zoom" type="button" aria-label="Zoom in">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                      <circle cx="12" cy="12" r="8" />
+                      <path d="M12 8v8M8 12h8" />
+                    </svg></button
+                  ><button
+                    class="cv-full"
+                    type="button"
+                    aria-label="Open full screen"
+                  >
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                      <path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5" />
+                    </svg>
+                  </button>
+                </div>
+              </div>
+              <h3>ISO 45001:2018</h3>
+              <p>Occupational health and safety</p>
+            </article>
+            <article
+              class="cv"
+              data-title="OEKO-TEX Standard 100"
+              data-pages="images/cert-oeko-tex.png"
+            >
+              <div class="cv-view">
+                <div class="cv-book">
+                  <img
+                    class="cv-first"
+                    src="images/cert-oeko-tex.png"
+                    alt="OEKO-TEX Standard 100 certificate"
+                  />
+                </div>
+                <div class="cv-bar">
+                  <span class="cv-count">1/1</span
+                  ><button class="cv-zoom" type="button" aria-label="Zoom in">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                      <circle cx="12" cy="12" r="8" />
+                      <path d="M12 8v8M8 12h8" />
+                    </svg></button
+                  ><button
+                    class="cv-full"
+                    type="button"
+                    aria-label="Open full screen"
+                  >
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                      <path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5" />
+                    </svg>
+                  </button>
+                </div>
+              </div>
+              <h3>OEKO-TEX Standard 100</h3>
+              <p>Tested for harmful substances</p>
+            </article>
+            <article
+              class="cv"
+              data-title="Global Recycled Standard"
+              data-pages="images/cert-oeko-tex.png,images/cert-iso-9001.png"
+            >
+              <div class="cv-view">
+                <div class="cv-book">
+                  <img
+                    class="cv-first"
+                    src="images/cert-oeko-tex.png"
+                    alt="Global Recycled Standard certificate"
+                  />
+                </div>
+                <button
+                  class="cv-nav cv-p"
+                  type="button"
+                  aria-label="Previous page"
+                >
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M15 4l-8 8 8 8" />
+                  </svg></button
+                ><button
+                  class="cv-nav cv-n"
+                  type="button"
+                  aria-label="Next page"
+                >
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M9 4l8 8-8 8" />
+                  </svg>
+                </button>
+                <div class="cv-bar">
+                  <span class="cv-count">1/2</span
+                  ><button class="cv-zoom" type="button" aria-label="Zoom in">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                      <circle cx="12" cy="12" r="8" />
+                      <path d="M12 8v8M8 12h8" />
+                    </svg></button
+                  ><button
+                    class="cv-full"
+                    type="button"
+                    aria-label="Open full screen"
+                  >
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                      <path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5" />
+                    </svg>
+                  </button>
+                </div>
+              </div>
+              <h3>Global Recycled Standard</h3>
+              <p>Recycled content and responsible production</p>
+            </article>
+            <article
+              class="cv"
+              data-title="GOTS"
+              data-pages="images/cert-iso-9001.png,images/cert-iso-45001.png,images/cert-oeko-tex.png"
+            >
+              <div class="cv-view">
+                <div class="cv-book">
+                  <img
+                    class="cv-first"
+                    src="images/cert-iso-9001.png"
+                    alt="GOTS certificate"
+                  />
+                </div>
+                <button
+                  class="cv-nav cv-p"
+                  type="button"
+                  aria-label="Previous page"
+                >
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M15 4l-8 8 8 8" />
+                  </svg></button
+                ><button
+                  class="cv-nav cv-n"
+                  type="button"
+                  aria-label="Next page"
+                >
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M9 4l8 8-8 8" />
+                  </svg>
+                </button>
+                <div class="cv-bar">
+                  <span class="cv-count">1/3</span
+                  ><button class="cv-zoom" type="button" aria-label="Zoom in">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                      <circle cx="12" cy="12" r="8" />
+                      <path d="M12 8v8M8 12h8" />
+                    </svg></button
+                  ><button
+                    class="cv-full"
+                    type="button"
+                    aria-label="Open full screen"
+                  >
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                      <path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5" />
+                    </svg>
+                  </button>
+                </div>
+              </div>
+              <h3>GOTS</h3>
+              <p>Global Organic Textile Standard</p>
+            </article>
+          </div>
+          <div class="ct-end">
+            <a class="plink" href="people.html#contactus"
+              >Contact Us <span aria-hidden="true">→</span></a
+            >
+          </div>
+        </div>
+      </section>
+    </main>
+    <!-- ===== Footer (same markup on every page) ===== -->
+    <footer class="foot" id="contact">
+      <div class="foot-top">
+        <h2>
+          For Discussing Custom Yarn Requirement Queries, Sample Requests, Or
+          Any Specific Inquiries. We Are Here For You.
+        </h2>
+        <a
+          class="qlink"
+          href="mailto:hello@yourbrand.example?subject=Quote request"
+          >Get a Quote <span aria-hidden="true">→</span></a
+        >
+      </div>
+      <div class="foot-grid">
+        <div class="brandcol">
+          <b
+            ><svg
+              width="52"
+              height="52"
+              viewBox="0 0 36 36"
+              fill="none"
+              stroke="#e50914"
+              stroke-width="2"
+              stroke-linecap="round"
+              aria-hidden="true"
+            >
+              <path
+                d="M9 31V10c0-9 18-7 18-1M9 18h13M5 26c8-9 18 8 27-3"
+              /></svg
+            >filora</b
+          ><span class="since">since 0000</span>
+          <ul class="reachlist">
+            <li>
+              <i class="fa-solid fa-location-dot" aria-hidden="true"></i
+              ><span
+                >Building and street, Area, City,<br />State, India, PIN
+                code</span
+              >
+            </li>
+            <li>
+              <i class="fa-solid fa-phone" aria-hidden="true"></i
+              ><a href="tel:+910000000000">+91 00000 00000</a>
+            </li>
+            <li>
+              <i class="fa-solid fa-envelope" aria-hidden="true"></i
+              ><a href="mailto:hello@yourbrand.example"
+                >hello@yourbrand.example</a
+              >
+            </li>
+          </ul>
+        </div>
+        <nav aria-label="Products">
+          <h3>Products</h3>
+          <ul>
+            <li><a href="products.html#cotton">Cotton Yarn</a></li>
+            <li><a href="products.html#polyester">Polyester Yarn</a></li>
+            <li><a href="products.html#viscose">Viscose Yarn</a></li>
+            <li><a href="products.html#blends">Blended Yarn</a></li>
+            <li><a href="products.html#nylon">Nylon Yarn</a></li>
+          </ul>
+        </nav>
+        <nav aria-label="About Us">
+          <h3>About Us</h3>
+          <ul>
+            <li><a href="group-companies.html">Group Companies</a></li>
+            <li><a href="about.html#journey">History</a></li>
+            <li><a href="people.html">People</a></li>
+          </ul>
+        </nav>
+        <nav aria-label="Infrastructure">
+          <h3>Infrastructure</h3>
+          <ul>
+            <li><a href="machinery-quality.html">Manufacturing</a></li>
+            <li><a href="machinery-quality.html#mq-machinery">Machinery</a></li>
+            <li><a href="capacity-rd.html#pc-capacity">Capacity</a></li>
+            <li>
+              <a href="machinery-quality.html#quality">Quality Control</a>
+            </li>
+            <li><a href="capacity-rd.html#rd">R&amp;D</a></li>
+            <li><a href="certifications.html">Certifications</a></li>
+          </ul>
+        </nav>
+        <nav aria-label="Other Links">
+          <h3>Other Links</h3>
+          <ul>
+            <li><a href="csr.html">CSR</a></li>
+            <li><a href="blogs.html">Blogs</a></li>
+            <li><a href="privacy-policy.html">Privacy Policy</a></li>
+            <li><a href="terms-of-service.html">Terms &amp; Service</a></li>
+            <li><a href="mailto:hello@yourbrand.example">Contact Us</a></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="foot-base">
+        <span>© 2026 Filora. All rights reserved.</span>
+        <div class="social">
+          <a
+            href="https://wa.me/910000000000"
+            aria-label="WhatsApp"
+            target="_blank"
+            rel="noopener"
+            ><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></a
+          ><a
+            href="https://youtube.com/"
+            aria-label="YouTube"
+            target="_blank"
+            rel="noopener"
+            ><i class="fa-brands fa-youtube" aria-hidden="true"></i></a
+          ><a
+            href="https://instagram.com/"
+            aria-label="Instagram"
+            target="_blank"
+            rel="noopener"
+            ><i class="fa-brands fa-instagram" aria-hidden="true"></i></a
+          ><a
+            href="https://linkedin.com/"
+            aria-label="LinkedIn"
+            target="_blank"
+            rel="noopener"
+            ><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></a
+          ><a
+            href="https://x.com/"
+            aria-label="X"
+            target="_blank"
+            rel="noopener"
+            ><i class="fa-brands fa-x-twitter" aria-hidden="true"></i></a
+          ><a
+            href="https://facebook.com/"
+            aria-label="Facebook"
+            target="_blank"
+            rel="noopener"
+            ><i class="fa-brands fa-facebook-f" aria-hidden="true"></i
+          ></a>
+        </div>
+        <span class="made"
+          ><svg
+            width="20"
+            height="20"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="#e50914"
+            stroke-width="1.5"
+            stroke-linecap="round"
+            aria-hidden="true"
+          >
+            <path
+              d="M12 1v22M12 5c-7 4-7 10 0 14 7-4 7-10 0-14M7 10l10 3M7.5 13.5l9 2.500M8 7.500l9 2.500"
+            /></svg
+          >Spindled Together By BS Studios</span
+        >
+      </div>
+    </footer>
+    <!-- ===== Scripts ===== -->
+    <script src="nav.js"></script>
+    <script src="page-flip.browser.js"></script>
+    <script src="certifications.js"></script>
+  </body>
+</html>
